@@ -1,0 +1,3380 @@
+{
+  "$schema": "./schema.json",
+  "version": 1,
+  "meta": {
+    "title": "Constellations",
+    "subtitle": "An interactive map of how musicians, writers and filmmakers connect",
+    "headline": "Explore how artists connect",
+    "description": "Click any node to see its connections and how far everyone else is. Hover or click a line to read why two artists are linked — each connection can carry multiple reasons, and more (and stronger) reasons draw a thicker line.",
+    "suggestedPaths": [
+      [
+        "almond",
+        "branca"
+      ],
+      [
+        "sleazy",
+        "gira"
+      ],
+      [
+        "hayward",
+        "lydia"
+      ],
+      [
+        "cave",
+        "jarboe"
+      ],
+      [
+        "devendra",
+        "cosey"
+      ],
+      [
+        "burroughs",
+        "reznor"
+      ],
+      [
+        "hooper",
+        "tricky"
+      ],
+      [
+        "cobain",
+        "tg"
+      ]
+    ]
+  },
+  "nodeKinds": {
+    "person": {
+      "label": "Person",
+      "color": "#fbbf24"
+    },
+    "band": {
+      "label": "Band / project",
+      "color": "#fb7185"
+    },
+    "label": {
+      "label": "Label",
+      "color": "#22d3ee"
+    }
+  },
+  "reasonTypes": {
+    "member": {
+      "label": "Band membership",
+      "weight": 5,
+      "color": "#f43f5e"
+    },
+    "collaboration": {
+      "label": "Collaboration",
+      "weight": 4,
+      "color": "#f59e0b"
+    },
+    "personal": {
+      "label": "Personal relationship",
+      "weight": 4,
+      "color": "#ec4899"
+    },
+    "production": {
+      "label": "Production / engineering",
+      "weight": 3,
+      "color": "#a855f7"
+    },
+    "label": {
+      "label": "Record label",
+      "weight": 2,
+      "color": "#06b6d4"
+    },
+    "touring": {
+      "label": "Touring / shared scene",
+      "weight": 1.5,
+      "color": "#22c55e"
+    },
+    "influence": {
+      "label": "Influence / cover",
+      "weight": 1,
+      "color": "#94a3b8"
+    }
+  },
+  "nodes": [
+    {
+      "id": "swans",
+      "name": "Swans",
+      "kind": "band",
+      "note": "New York band formed 1982 by Michael Gira; from brutal no wave to sprawling, hypnotic epics.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ]
+    },
+    {
+      "id": "gira",
+      "name": "Michael Gira",
+      "kind": "person",
+      "note": "Founder, singer and songwriter of Swans and Angels of Light; runs Young God Records.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ],
+      "aliases": [
+        "M. Gira"
+      ]
+    },
+    {
+      "id": "jarboe",
+      "name": "Jarboe",
+      "kind": "person",
+      "note": "Singer/keyboardist of Swans from the mid-80s until 1997.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ]
+    },
+    {
+      "id": "westberg",
+      "name": "Norman Westberg",
+      "kind": "person",
+      "note": "Long-serving Swans guitarist.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ]
+    },
+    {
+      "id": "thor",
+      "name": "Thor Harris",
+      "kind": "person",
+      "note": "Multi-instrumentalist and percussionist in the reformed Swans.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ]
+    },
+    {
+      "id": "angels",
+      "name": "Angels of Light",
+      "kind": "band",
+      "note": "Michael Gira's post-Swans project (1998–2010s).",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ]
+    },
+    {
+      "id": "younggod",
+      "name": "Young God Records",
+      "kind": "label",
+      "note": "Label founded by Michael Gira in 1990.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ]
+    },
+    {
+      "id": "devendra",
+      "name": "Devendra Banhart",
+      "kind": "person",
+      "note": "Freak-folk singer discovered and released by Gira.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ]
+    },
+    {
+      "id": "akron",
+      "name": "Akron/Family",
+      "kind": "band",
+      "note": "Experimental folk band signed to Young God Records.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ]
+    },
+    {
+      "id": "sonicyouth",
+      "name": "Sonic Youth",
+      "kind": "band",
+      "note": "New York noise-rock band (1981–2011).",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ]
+    },
+    {
+      "id": "thurston",
+      "name": "Thurston Moore",
+      "kind": "person",
+      "note": "Guitarist/vocalist and co-founder of Sonic Youth.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ]
+    },
+    {
+      "id": "kim",
+      "name": "Kim Gordon",
+      "kind": "person",
+      "note": "Bassist/vocalist and co-founder of Sonic Youth; artist.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ]
+    },
+    {
+      "id": "lee",
+      "name": "Lee Ranaldo",
+      "kind": "person",
+      "note": "Guitarist/vocalist of Sonic Youth.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ]
+    },
+    {
+      "id": "shelley",
+      "name": "Steve Shelley",
+      "kind": "person",
+      "note": "Sonic Youth's drummer from 1985.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ]
+    },
+    {
+      "id": "branca",
+      "name": "Glenn Branca",
+      "kind": "person",
+      "note": "Composer of massed electric guitar symphonies; central No Wave figure (1948–2018).",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ]
+    },
+    {
+      "id": "neutral",
+      "name": "Neutral Records",
+      "kind": "label",
+      "note": "NYC label co-founded by Glenn Branca; early home of Sonic Youth and Swans.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ]
+    },
+    {
+      "id": "rhys",
+      "name": "Rhys Chatham",
+      "kind": "person",
+      "note": "Composer and pioneer of guitar-orchestra minimalism.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ]
+    },
+    {
+      "id": "theoreticalgirls",
+      "name": "Theoretical Girls",
+      "kind": "band",
+      "note": "No Wave band with Glenn Branca and Jeffrey Lohn.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ]
+    },
+    {
+      "id": "lydia",
+      "name": "Lydia Lunch",
+      "kind": "person",
+      "note": "No Wave singer, poet and spoken-word provocateur.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ]
+    },
+    {
+      "id": "tjj",
+      "name": "Teenage Jesus and the Jerks",
+      "kind": "band",
+      "note": "Lydia Lunch's seminal No Wave band (1976–79).",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ]
+    },
+    {
+      "id": "harrycrews",
+      "name": "Harry Crews",
+      "kind": "band",
+      "note": "Short-lived band of Lydia Lunch and Kim Gordon (1988–89).",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ]
+    },
+    {
+      "id": "thirlwell",
+      "name": "JG Thirlwell (Foetus)",
+      "kind": "person",
+      "note": "Australian-born composer/producer, recording as Foetus and many aliases.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ],
+      "aliases": [
+        "Foetus",
+        "Jim Foetus",
+        "Clint Ruin",
+        "Steroid Maximus"
+      ]
+    },
+    {
+      "id": "cave",
+      "name": "Nick Cave",
+      "kind": "person",
+      "note": "Singer of The Birthday Party and the Bad Seeds.",
+      "scene": "post-punk",
+      "tags": [
+        "post-punk",
+        "gothic",
+        "ethereal"
+      ]
+    },
+    {
+      "id": "rowland",
+      "name": "Rowland S. Howard",
+      "kind": "person",
+      "note": "Guitarist of The Birthday Party.",
+      "scene": "post-punk",
+      "tags": [
+        "post-punk",
+        "gothic",
+        "ethereal"
+      ]
+    },
+    {
+      "id": "birthday",
+      "name": "The Birthday Party",
+      "kind": "band",
+      "note": "Ferocious Australian post-punk band (1978–83).",
+      "scene": "post-punk",
+      "tags": [
+        "post-punk",
+        "gothic",
+        "ethereal"
+      ]
+    },
+    {
+      "id": "somebizzare",
+      "name": "Some Bizzare",
+      "kind": "label",
+      "note": "Stevo Pearce's UK label: Soft Cell, Swans, Foetus, Psychic TV, Coil and more.",
+      "scene": "uk-industrial",
+      "tags": [
+        "industrial",
+        "synth",
+        "uk"
+      ]
+    },
+    {
+      "id": "almond",
+      "name": "Marc Almond",
+      "kind": "person",
+      "note": "Singer of Soft Cell and Marc and the Mambas; acclaimed solo career.",
+      "scene": "uk-industrial",
+      "tags": [
+        "industrial",
+        "synth",
+        "uk"
+      ]
+    },
+    {
+      "id": "softcell",
+      "name": "Soft Cell",
+      "kind": "band",
+      "note": "Synth-pop duo of Marc Almond and Dave Ball.",
+      "scene": "uk-industrial",
+      "tags": [
+        "industrial",
+        "synth",
+        "uk"
+      ]
+    },
+    {
+      "id": "daveball",
+      "name": "Dave Ball",
+      "kind": "person",
+      "note": "Synth player of Soft Cell.",
+      "scene": "uk-industrial",
+      "tags": [
+        "industrial",
+        "synth",
+        "uk"
+      ]
+    },
+    {
+      "id": "mambas",
+      "name": "Marc and the Mambas",
+      "kind": "band",
+      "note": "Marc Almond's darker side project (1982–83).",
+      "scene": "uk-industrial",
+      "tags": [
+        "industrial",
+        "synth",
+        "uk"
+      ]
+    },
+    {
+      "id": "sleazy",
+      "name": "Peter Christopherson",
+      "kind": "person",
+      "note": "'Sleazy' — member of Throbbing Gristle, Psychic TV and Coil; Hipgnosis designer and video director (1955–2010).",
+      "scene": "uk-industrial",
+      "tags": [
+        "industrial",
+        "synth",
+        "uk"
+      ],
+      "aliases": [
+        "Sleazy"
+      ]
+    },
+    {
+      "id": "coil",
+      "name": "Coil",
+      "kind": "band",
+      "note": "Esoteric electronic duo of John Balance and Peter Christopherson.",
+      "scene": "uk-industrial",
+      "tags": [
+        "industrial",
+        "synth",
+        "uk"
+      ]
+    },
+    {
+      "id": "balance",
+      "name": "John Balance",
+      "kind": "person",
+      "note": "Co-founder and voice of Coil (1962–2004).",
+      "scene": "uk-industrial",
+      "tags": [
+        "industrial",
+        "synth",
+        "uk"
+      ],
+      "aliases": [
+        "Jhonn Balance"
+      ]
+    },
+    {
+      "id": "tg",
+      "name": "Throbbing Gristle",
+      "kind": "band",
+      "note": "Pioneers of industrial music (1975–81).",
+      "scene": "uk-industrial",
+      "tags": [
+        "industrial",
+        "synth",
+        "uk"
+      ]
+    },
+    {
+      "id": "genesis",
+      "name": "Genesis P-Orridge",
+      "kind": "person",
+      "note": "Founder of Throbbing Gristle and Psychic TV.",
+      "scene": "uk-industrial",
+      "tags": [
+        "industrial",
+        "synth",
+        "uk"
+      ],
+      "aliases": [
+        "Genesis Breyer P-Orridge"
+      ]
+    },
+    {
+      "id": "cosey",
+      "name": "Cosey Fanni Tutti",
+      "kind": "person",
+      "note": "Throbbing Gristle, Chris & Cosey, artist and author.",
+      "scene": "uk-industrial",
+      "tags": [
+        "industrial",
+        "synth",
+        "uk"
+      ]
+    },
+    {
+      "id": "carter",
+      "name": "Chris Carter",
+      "kind": "person",
+      "note": "Electronics in Throbbing Gristle; Chris & Cosey.",
+      "scene": "uk-industrial",
+      "tags": [
+        "industrial",
+        "synth",
+        "uk"
+      ]
+    },
+    {
+      "id": "ptv",
+      "name": "Psychic TV",
+      "kind": "band",
+      "note": "Post-TG group formed by Genesis P-Orridge and Peter Christopherson.",
+      "scene": "uk-industrial",
+      "tags": [
+        "industrial",
+        "synth",
+        "uk"
+      ]
+    },
+    {
+      "id": "hayward",
+      "name": "Charles Hayward",
+      "kind": "person",
+      "note": "Drummer of This Heat, Camberwell Now, Quiet Sun and Massacre.",
+      "scene": "uk-experimental",
+      "tags": [
+        "avant-prog",
+        "post-punk",
+        "london"
+      ]
+    },
+    {
+      "id": "thisheat",
+      "name": "This Heat",
+      "kind": "band",
+      "note": "London experimental rock trio (1976–82).",
+      "scene": "uk-experimental",
+      "tags": [
+        "avant-prog",
+        "post-punk",
+        "london"
+      ],
+      "aliases": [
+        "This Is Not This Heat"
+      ]
+    },
+    {
+      "id": "bullen",
+      "name": "Charles Bullen",
+      "kind": "person",
+      "note": "Guitarist/clarinetist of This Heat.",
+      "scene": "uk-experimental",
+      "tags": [
+        "avant-prog",
+        "post-punk",
+        "london"
+      ]
+    },
+    {
+      "id": "camberwell",
+      "name": "Camberwell Now",
+      "kind": "band",
+      "note": "Hayward's post-This Heat group.",
+      "scene": "uk-experimental",
+      "tags": [
+        "avant-prog",
+        "post-punk",
+        "london"
+      ]
+    },
+    {
+      "id": "quietsun",
+      "name": "Quiet Sun",
+      "kind": "band",
+      "note": "Progressive rock group fronted by Phil Manzanera.",
+      "scene": "uk-experimental",
+      "tags": [
+        "avant-prog",
+        "post-punk",
+        "london"
+      ]
+    },
+    {
+      "id": "manzanera",
+      "name": "Phil Manzanera",
+      "kind": "person",
+      "note": "Guitarist of Roxy Music and Quiet Sun.",
+      "scene": "uk-experimental",
+      "tags": [
+        "avant-prog",
+        "post-punk",
+        "london"
+      ]
+    },
+    {
+      "id": "massacre",
+      "name": "Massacre",
+      "kind": "band",
+      "note": "Avant-rock trio of Fred Frith and Bill Laswell.",
+      "scene": "uk-experimental",
+      "tags": [
+        "avant-prog",
+        "post-punk",
+        "london"
+      ]
+    },
+    {
+      "id": "frith",
+      "name": "Fred Frith",
+      "kind": "person",
+      "note": "Guitarist of Henry Cow, Massacre.",
+      "scene": "uk-experimental",
+      "tags": [
+        "avant-prog",
+        "post-punk",
+        "london"
+      ]
+    },
+    {
+      "id": "laswell",
+      "name": "Bill Laswell",
+      "kind": "person",
+      "note": "Bassist and prolific producer.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "noise-rock",
+        "nyc"
+      ]
+    },
+    {
+      "id": "burroughs",
+      "name": "William S. Burroughs",
+      "kind": "person",
+      "note": "American novelist and spoken-word artist; cut-up technique, Naked Lunch (1914–1997).",
+      "scene": "lit-film",
+      "tags": [
+        "cut-up",
+        "cinema",
+        "spoken-word"
+      ],
+      "aliases": [
+        "Old Bull Lee"
+      ]
+    },
+    {
+      "id": "lynch",
+      "name": "David Lynch",
+      "kind": "person",
+      "note": "Film director and musician (Twin Peaks, Blue Velvet, Mulholland Drive).",
+      "scene": "lit-film",
+      "tags": [
+        "cut-up",
+        "cinema",
+        "spoken-word"
+      ]
+    },
+    {
+      "id": "nirvana",
+      "name": "Nirvana",
+      "kind": "band",
+      "note": "Seattle grunge trio that broke into the mainstream with Nevermind (1987–1994).",
+      "scene": "us-alt",
+      "tags": [
+        "grunge",
+        "industrial-rock",
+        "experimental"
+      ]
+    },
+    {
+      "id": "cobain",
+      "name": "Kurt Cobain",
+      "kind": "person",
+      "note": "Singer, guitarist and songwriter of Nirvana (1967–1994).",
+      "scene": "us-alt",
+      "tags": [
+        "grunge",
+        "industrial-rock",
+        "experimental"
+      ]
+    },
+    {
+      "id": "novoselic",
+      "name": "Krist Novoselic",
+      "kind": "person",
+      "note": "Bassist of Nirvana.",
+      "scene": "us-alt",
+      "tags": [
+        "grunge",
+        "industrial-rock",
+        "experimental"
+      ]
+    },
+    {
+      "id": "grohl",
+      "name": "Dave Grohl",
+      "kind": "person",
+      "note": "Drummer of Nirvana, later frontman of Foo Fighters.",
+      "scene": "us-alt",
+      "tags": [
+        "grunge",
+        "industrial-rock",
+        "experimental"
+      ]
+    },
+    {
+      "id": "vig",
+      "name": "Butch Vig",
+      "kind": "person",
+      "note": "Producer of Nevermind, Sonic Youth's Dirty and Garbage's debut.",
+      "scene": "us-alt",
+      "tags": [
+        "grunge",
+        "industrial-rock",
+        "experimental"
+      ]
+    },
+    {
+      "id": "nin",
+      "name": "Nine Inch Nails",
+      "kind": "band",
+      "note": "Industrial rock project of Trent Reznor (1988–).",
+      "scene": "us-alt",
+      "tags": [
+        "grunge",
+        "industrial-rock",
+        "experimental"
+      ]
+    },
+    {
+      "id": "reznor",
+      "name": "Trent Reznor",
+      "kind": "person",
+      "note": "Founder, songwriter and producer of Nine Inch Nails; film composer.",
+      "scene": "us-alt",
+      "tags": [
+        "grunge",
+        "industrial-rock",
+        "experimental"
+      ]
+    },
+    {
+      "id": "deathgrips",
+      "name": "Death Grips",
+      "kind": "band",
+      "note": "Sacramento experimental hip-hop / noise trio (2010–2021, 2022–).",
+      "scene": "us-alt",
+      "tags": [
+        "grunge",
+        "industrial-rock",
+        "experimental"
+      ]
+    },
+    {
+      "id": "ride",
+      "name": "MC Ride",
+      "kind": "person",
+      "note": "Vocalist and lyricist of Death Grips.",
+      "scene": "us-alt",
+      "tags": [
+        "grunge",
+        "industrial-rock",
+        "experimental"
+      ],
+      "aliases": [
+        "Stefan Burnett"
+      ]
+    },
+    {
+      "id": "zachhill",
+      "name": "Zach Hill",
+      "kind": "person",
+      "note": "Drummer of Death Grips and Hella.",
+      "scene": "us-alt",
+      "tags": [
+        "grunge",
+        "industrial-rock",
+        "experimental"
+      ]
+    },
+    {
+      "id": "prodigy",
+      "name": "The Prodigy",
+      "kind": "band",
+      "note": "Essex big beat / electronic-rock act (1990–2019 as a group).",
+      "scene": "uk-electronic",
+      "tags": [
+        "trip-hop",
+        "big-beat",
+        "bristol"
+      ]
+    },
+    {
+      "id": "howlett",
+      "name": "Liam Howlett",
+      "kind": "person",
+      "note": "Founder, producer and main writer of The Prodigy.",
+      "scene": "uk-electronic",
+      "tags": [
+        "trip-hop",
+        "big-beat",
+        "bristol"
+      ]
+    },
+    {
+      "id": "flint",
+      "name": "Keith Flint",
+      "kind": "person",
+      "note": "Dancer and vocalist of The Prodigy (1969–2019).",
+      "scene": "uk-electronic",
+      "tags": [
+        "trip-hop",
+        "big-beat",
+        "bristol"
+      ]
+    },
+    {
+      "id": "chemical",
+      "name": "The Chemical Brothers",
+      "kind": "band",
+      "note": "British electronic duo, big beat pioneers (1989–).",
+      "scene": "uk-electronic",
+      "tags": [
+        "trip-hop",
+        "big-beat",
+        "bristol"
+      ],
+      "aliases": [
+        "The Dust Brothers (UK)",
+        "Chemical Bros."
+      ]
+    },
+    {
+      "id": "rowlands",
+      "name": "Tom Rowlands",
+      "kind": "person",
+      "note": "Half of The Chemical Brothers.",
+      "scene": "uk-electronic",
+      "tags": [
+        "trip-hop",
+        "big-beat",
+        "bristol"
+      ]
+    },
+    {
+      "id": "simons",
+      "name": "Ed Simons",
+      "kind": "person",
+      "note": "Half of The Chemical Brothers.",
+      "scene": "uk-electronic",
+      "tags": [
+        "trip-hop",
+        "big-beat",
+        "bristol"
+      ]
+    },
+    {
+      "id": "dcd",
+      "name": "Dead Can Dance",
+      "kind": "band",
+      "note": "Melbourne-born, London-based ethereal/world music duo (1981–1998, 2011–2012).",
+      "scene": "post-punk",
+      "tags": [
+        "post-punk",
+        "gothic",
+        "ethereal"
+      ]
+    },
+    {
+      "id": "perry",
+      "name": "Brendan Perry",
+      "kind": "person",
+      "note": "Co-founder and vocalist of Dead Can Dance.",
+      "scene": "post-punk",
+      "tags": [
+        "post-punk",
+        "gothic",
+        "ethereal"
+      ]
+    },
+    {
+      "id": "gerrard",
+      "name": "Lisa Gerrard",
+      "kind": "person",
+      "note": "Co-founder and vocalist of Dead Can Dance; film composer (Gladiator).",
+      "scene": "post-punk",
+      "tags": [
+        "post-punk",
+        "gothic",
+        "ethereal"
+      ]
+    },
+    {
+      "id": "jd",
+      "name": "Joy Division",
+      "kind": "band",
+      "note": "Manchester post-punk band (1976–1980).",
+      "scene": "post-punk",
+      "tags": [
+        "post-punk",
+        "gothic",
+        "ethereal"
+      ],
+      "aliases": [
+        "Warsaw"
+      ]
+    },
+    {
+      "id": "curtis",
+      "name": "Ian Curtis",
+      "kind": "person",
+      "note": "Singer and lyricist of Joy Division (1956–1980).",
+      "scene": "post-punk",
+      "tags": [
+        "post-punk",
+        "gothic",
+        "ethereal"
+      ]
+    },
+    {
+      "id": "hook",
+      "name": "Peter Hook",
+      "kind": "person",
+      "note": "Bassist of Joy Division and New Order.",
+      "scene": "post-punk",
+      "tags": [
+        "post-punk",
+        "gothic",
+        "ethereal"
+      ]
+    },
+    {
+      "id": "sumner",
+      "name": "Bernard Sumner",
+      "kind": "person",
+      "note": "Guitarist/vocalist of Joy Division and New Order.",
+      "scene": "post-punk",
+      "tags": [
+        "post-punk",
+        "gothic",
+        "ethereal"
+      ]
+    },
+    {
+      "id": "hannett",
+      "name": "Martin Hannett",
+      "kind": "person",
+      "note": "Producer and sonic architect of Joy Division's records; Factory's in-house producer.",
+      "scene": "post-punk",
+      "tags": [
+        "post-punk",
+        "gothic",
+        "ethereal"
+      ]
+    },
+    {
+      "id": "cure",
+      "name": "The Cure",
+      "kind": "band",
+      "note": "Crawley post-punk / gothic rock band led by Robert Smith (1978–).",
+      "scene": "post-punk",
+      "tags": [
+        "post-punk",
+        "gothic",
+        "ethereal"
+      ]
+    },
+    {
+      "id": "smith",
+      "name": "Robert Smith",
+      "kind": "person",
+      "note": "Singer, guitarist and leader of The Cure.",
+      "scene": "post-punk",
+      "tags": [
+        "post-punk",
+        "gothic",
+        "ethereal"
+      ]
+    },
+    {
+      "id": "factory",
+      "name": "Factory Records",
+      "kind": "label",
+      "note": "Manchester label run by Tony Wilson; home of Joy Division and New Order.",
+      "scene": "post-punk",
+      "tags": [
+        "post-punk",
+        "gothic",
+        "ethereal"
+      ]
+    },
+    {
+      "id": "4ad",
+      "name": "4AD",
+      "kind": "label",
+      "note": "London label known for ethereal and experimental acts such as Cocteau Twins and Dead Can Dance.",
+      "scene": "post-punk",
+      "tags": [
+        "post-punk",
+        "gothic",
+        "ethereal"
+      ]
+    },
+    {
+      "id": "wildbunch",
+      "name": "The Wild Bunch",
+      "kind": "band",
+      "note": "Bristol sound-system collective that became Massive Attack.",
+      "scene": "uk-electronic",
+      "tags": [
+        "trip-hop",
+        "big-beat",
+        "bristol"
+      ]
+    },
+    {
+      "id": "massive",
+      "name": "Massive Attack",
+      "kind": "band",
+      "note": "Bristol trip-hop pioneers (1988–).",
+      "scene": "uk-electronic",
+      "tags": [
+        "trip-hop",
+        "big-beat",
+        "bristol"
+      ]
+    },
+    {
+      "id": "delnaja",
+      "name": "Robert Del Naja (3D)",
+      "kind": "person",
+      "note": "Co-founder and rapper of Massive Attack.",
+      "scene": "uk-electronic",
+      "tags": [
+        "trip-hop",
+        "big-beat",
+        "bristol"
+      ],
+      "aliases": [
+        "3D",
+        "Robert Del Naja"
+      ]
+    },
+    {
+      "id": "tricky",
+      "name": "Tricky",
+      "kind": "person",
+      "note": "Bristol rapper and solo artist; considered a fourth member of Massive Attack on Blue Lines.",
+      "scene": "uk-electronic",
+      "tags": [
+        "trip-hop",
+        "big-beat",
+        "bristol"
+      ],
+      "aliases": [
+        "Adrian Thaws"
+      ]
+    },
+    {
+      "id": "hooper",
+      "name": "Nellee Hooper",
+      "kind": "person",
+      "note": "Bristol producer; Massive Attack's Blue Lines and Björk's Debut.",
+      "scene": "uk-electronic",
+      "tags": [
+        "trip-hop",
+        "big-beat",
+        "bristol"
+      ]
+    },
+    {
+      "id": "cherry",
+      "name": "Neneh Cherry",
+      "kind": "person",
+      "note": "Swedish-born singer and rapper ('Buffalo Stance', 'Manchild').",
+      "scene": "uk-electronic",
+      "tags": [
+        "trip-hop",
+        "big-beat",
+        "bristol"
+      ]
+    },
+    {
+      "id": "mccovey",
+      "name": "Cameron McVey",
+      "kind": "person",
+      "note": "Producer and writer, long-time partner of Neneh Cherry.",
+      "scene": "uk-electronic",
+      "tags": [
+        "trip-hop",
+        "big-beat",
+        "bristol"
+      ],
+      "aliases": [
+        "Booga Bear",
+        "Cameron McVey"
+      ]
+    },
+    {
+      "id": "portishead",
+      "name": "Portishead",
+      "kind": "band",
+      "note": "Bristol trip-hop group (1991–).",
+      "scene": "uk-electronic",
+      "tags": [
+        "trip-hop",
+        "big-beat",
+        "bristol"
+      ]
+    },
+    {
+      "id": "gibbons",
+      "name": "Beth Gibbons",
+      "kind": "person",
+      "note": "Singer of Portishead.",
+      "scene": "uk-electronic",
+      "tags": [
+        "trip-hop",
+        "big-beat",
+        "bristol"
+      ]
+    },
+    {
+      "id": "barrow",
+      "name": "Geoff Barrow",
+      "kind": "person",
+      "note": "Producer and multi-instrumentalist of Portishead and Beak>.",
+      "scene": "uk-electronic",
+      "tags": [
+        "trip-hop",
+        "big-beat",
+        "bristol"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "l1",
+      "source": "gira",
+      "target": "swans",
+      "reasons": [
+        {
+          "id": "r1",
+          "type": "member",
+          "text": "Founded Swans; singer, songwriter and sole constant member",
+          "year": "1982–1997, 2010–",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "source": "jarboe",
+      "target": "swans",
+      "reasons": [
+        {
+          "id": "r2",
+          "type": "member",
+          "text": "Vocals and keyboards",
+          "year": "1985–1997",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "source": "jarboe",
+      "target": "gira",
+      "reasons": [
+        {
+          "id": "r3",
+          "type": "collaboration",
+          "text": "Duo project Skin / World of Skin ('Blood, Women, Roses')",
+          "year": "1987",
+          "verified": true
+        },
+        {
+          "id": "r4",
+          "type": "personal",
+          "text": "Long-term romantic and creative partners",
+          "verified": true
+        },
+        {
+          "id": "r5",
+          "type": "collaboration",
+          "text": "Co-wrote much of Swans' late-80s and 90s material",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "source": "westberg",
+      "target": "swans",
+      "reasons": [
+        {
+          "id": "r6",
+          "type": "member",
+          "text": "Guitarist through the classic and reformed eras",
+          "year": "1983–1997, 2010–2017",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "source": "thor",
+      "target": "swans",
+      "reasons": [
+        {
+          "id": "r7",
+          "type": "member",
+          "text": "Percussion, vibraphone and more in reformed Swans",
+          "year": "2010–2016",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "source": "gira",
+      "target": "angels",
+      "reasons": [
+        {
+          "id": "r8",
+          "type": "member",
+          "text": "Founded Angels of Light after disbanding Swans",
+          "year": "1998",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "source": "gira",
+      "target": "younggod",
+      "reasons": [
+        {
+          "id": "r9",
+          "type": "label",
+          "text": "Founded and runs Young God Records",
+          "year": "1990",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "source": "swans",
+      "target": "younggod",
+      "reasons": [
+        {
+          "id": "r10",
+          "type": "label",
+          "text": "Swans' later catalogue released on Young God",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "source": "devendra",
+      "target": "younggod",
+      "reasons": [
+        {
+          "id": "r11",
+          "type": "label",
+          "text": "'Oh Me Oh My...' and 'Rejoicing in the Hands' released on Young God",
+          "year": "2002–2004",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "source": "devendra",
+      "target": "gira",
+      "reasons": [
+        {
+          "id": "r12",
+          "type": "production",
+          "text": "Gira discovered Banhart and oversaw his early records",
+          "year": "2002",
+          "verified": true
+        },
+        {
+          "id": "r13",
+          "type": "touring",
+          "text": "Banhart opened for and toured with Gira",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "source": "akron",
+      "target": "younggod",
+      "reasons": [
+        {
+          "id": "r14",
+          "type": "label",
+          "text": "Debut album released on Young God Records",
+          "year": "2005",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "source": "akron",
+      "target": "angels",
+      "reasons": [
+        {
+          "id": "r15",
+          "type": "collaboration",
+          "text": "Split album 'Akron/Family & Angels of Light'",
+          "year": "2005",
+          "verified": true
+        },
+        {
+          "id": "r16",
+          "type": "touring",
+          "text": "Akron/Family served as Gira's backing band on tour",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "source": "akron",
+      "target": "gira",
+      "reasons": [
+        {
+          "id": "r17",
+          "type": "production",
+          "text": "Gira produced Akron/Family's early recordings",
+          "year": "2005",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "source": "swans",
+      "target": "neutral",
+      "reasons": [
+        {
+          "id": "r18",
+          "type": "label",
+          "text": "'Filth' released on Neutral Records",
+          "year": "1983",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "source": "swans",
+      "target": "somebizzare",
+      "reasons": [
+        {
+          "id": "r19",
+          "type": "label",
+          "text": "Released records in the UK via Some Bizzare / K.422",
+          "year": "mid-1980s",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "source": "swans",
+      "target": "laswell",
+      "reasons": [
+        {
+          "id": "r20",
+          "type": "production",
+          "text": "Bill Laswell produced 'The Burning World'",
+          "year": "1989",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l17",
+      "source": "gira",
+      "target": "laswell",
+      "reasons": [
+        {
+          "id": "r21",
+          "type": "production",
+          "text": "Worked together on 'The Burning World' sessions",
+          "year": "1989",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l18",
+      "source": "swans",
+      "target": "sonicyouth",
+      "reasons": [
+        {
+          "id": "r22",
+          "type": "touring",
+          "text": "Fellow travellers in the early-80s NYC noise / no wave scene, shared bills and the Neutral label",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "l19",
+      "source": "thurston",
+      "target": "sonicyouth",
+      "reasons": [
+        {
+          "id": "r23",
+          "type": "member",
+          "text": "Co-founder, guitar and vocals",
+          "year": "1981–2011",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l20",
+      "source": "kim",
+      "target": "sonicyouth",
+      "reasons": [
+        {
+          "id": "r24",
+          "type": "member",
+          "text": "Co-founder, bass, guitar and vocals",
+          "year": "1981–2011",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l21",
+      "source": "lee",
+      "target": "sonicyouth",
+      "reasons": [
+        {
+          "id": "r25",
+          "type": "member",
+          "text": "Guitar and vocals",
+          "year": "1981–2011",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l22",
+      "source": "shelley",
+      "target": "sonicyouth",
+      "reasons": [
+        {
+          "id": "r26",
+          "type": "member",
+          "text": "Drums",
+          "year": "1985–2011",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l23",
+      "source": "thurston",
+      "target": "kim",
+      "reasons": [
+        {
+          "id": "r27",
+          "type": "personal",
+          "text": "Married",
+          "year": "1984–2011",
+          "verified": true
+        },
+        {
+          "id": "r28",
+          "type": "collaboration",
+          "text": "Co-founded Sonic Youth; side projects incl. Ciccone Youth",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l24",
+      "source": "thurston",
+      "target": "lee",
+      "reasons": [
+        {
+          "id": "r29",
+          "type": "collaboration",
+          "text": "Twin guitar partnership in Sonic Youth",
+          "verified": true
+        },
+        {
+          "id": "r30",
+          "type": "collaboration",
+          "text": "Both played in Glenn Branca's guitar ensemble before/while forming Sonic Youth",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l25",
+      "source": "thurston",
+      "target": "shelley",
+      "reasons": [
+        {
+          "id": "r31",
+          "type": "collaboration",
+          "text": "Shelley drums on several Thurston Moore solo records",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l26",
+      "source": "thurston",
+      "target": "branca",
+      "reasons": [
+        {
+          "id": "r32",
+          "type": "member",
+          "text": "Played guitar in the Glenn Branca Ensemble",
+          "year": "early 1980s",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l27",
+      "source": "lee",
+      "target": "branca",
+      "reasons": [
+        {
+          "id": "r33",
+          "type": "member",
+          "text": "Guitarist in the Glenn Branca Ensemble",
+          "verified": true
+        },
+        {
+          "id": "r34",
+          "type": "collaboration",
+          "text": "Plays on 'The Ascension' and Symphony No. 1",
+          "year": "1981–82",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l28",
+      "source": "sonicyouth",
+      "target": "neutral",
+      "reasons": [
+        {
+          "id": "r35",
+          "type": "label",
+          "text": "Debut EP 'Sonic Youth' and 'Confusion Is Sex' released on Neutral",
+          "year": "1982–83",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l29",
+      "source": "branca",
+      "target": "neutral",
+      "reasons": [
+        {
+          "id": "r36",
+          "type": "label",
+          "text": "Co-founded Neutral Records",
+          "year": "1981",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l30",
+      "source": "sonicyouth",
+      "target": "branca",
+      "reasons": [
+        {
+          "id": "r37",
+          "type": "influence",
+          "text": "Branca's alternate tunings and massed guitars shaped early Sonic Youth",
+          "directed": true,
+          "verified": true
+        },
+        {
+          "id": "r38",
+          "type": "label",
+          "text": "Branca's label put out their first records",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l31",
+      "source": "branca",
+      "target": "theoreticalgirls",
+      "reasons": [
+        {
+          "id": "r39",
+          "type": "member",
+          "text": "Co-founded Theoretical Girls with Jeffrey Lohn",
+          "year": "1977",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l32",
+      "source": "branca",
+      "target": "rhys",
+      "reasons": [
+        {
+          "id": "r40",
+          "type": "collaboration",
+          "text": "Played in Chatham's guitar ensembles; parallel guitar-orchestra pioneers",
+          "year": "late 1970s",
+          "verified": true
+        },
+        {
+          "id": "r41",
+          "type": "touring",
+          "text": "Both central to the downtown NYC new music scene",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l33",
+      "source": "lydia",
+      "target": "tjj",
+      "reasons": [
+        {
+          "id": "r42",
+          "type": "member",
+          "text": "Founder, singer and guitarist",
+          "year": "1976–1979",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l34",
+      "source": "lydia",
+      "target": "sonicyouth",
+      "reasons": [
+        {
+          "id": "r43",
+          "type": "collaboration",
+          "text": "Co-wrote and sang 'Death Valley '69'",
+          "year": "1984",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Death Valley '69 single (Iridescence / Homestead, 1984)",
+              "url": "https://en.wikipedia.org/wiki/Death_Valley_%2769"
+            }
+          ]
+        },
+        {
+          "id": "r44",
+          "type": "touring",
+          "text": "Shared NYC no wave lineage",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "l35",
+      "source": "lydia",
+      "target": "thurston",
+      "reasons": [
+        {
+          "id": "r45",
+          "type": "collaboration",
+          "text": "Thurston played on Lydia Lunch's 'In Limbo'",
+          "year": "1984",
+          "verified": true
+        },
+        {
+          "id": "r46",
+          "type": "collaboration",
+          "text": "Appears on 'Honeymoon in Red'",
+          "year": "1987",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l36",
+      "source": "lydia",
+      "target": "kim",
+      "reasons": [
+        {
+          "id": "r47",
+          "type": "collaboration",
+          "text": "Formed the band Harry Crews together",
+          "year": "1988",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l37",
+      "source": "lydia",
+      "target": "harrycrews",
+      "reasons": [
+        {
+          "id": "r48",
+          "type": "member",
+          "text": "Vocals / guitar",
+          "year": "1988–1989",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l38",
+      "source": "kim",
+      "target": "harrycrews",
+      "reasons": [
+        {
+          "id": "r49",
+          "type": "member",
+          "text": "Bass",
+          "year": "1988–1989",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l39",
+      "source": "lydia",
+      "target": "thirlwell",
+      "reasons": [
+        {
+          "id": "r50",
+          "type": "collaboration",
+          "text": "'Stinkfist' and other joint recordings",
+          "year": "1987",
+          "verified": true
+        },
+        {
+          "id": "r51",
+          "type": "personal",
+          "text": "Partners during the 1980s",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l40",
+      "source": "lydia",
+      "target": "cave",
+      "reasons": [
+        {
+          "id": "r52",
+          "type": "collaboration",
+          "text": "Nick Cave sings on 'Honeymoon in Red'",
+          "year": "1987",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l41",
+      "source": "lydia",
+      "target": "rowland",
+      "reasons": [
+        {
+          "id": "r53",
+          "type": "collaboration",
+          "text": "'Some Velvet Morning' duet single",
+          "year": "1982",
+          "verified": true
+        },
+        {
+          "id": "r54",
+          "type": "collaboration",
+          "text": "'Shotgun Wedding' album",
+          "year": "1991",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l42",
+      "source": "lydia",
+      "target": "birthday",
+      "reasons": [
+        {
+          "id": "r55",
+          "type": "collaboration",
+          "text": "Split release 'The Agony Is the Ecstasy / Drunk on the Pope's Blood'",
+          "year": "1982",
+          "verified": true
+        },
+        {
+          "id": "r56",
+          "type": "collaboration",
+          "text": "'Honeymoon in Red' recorded with Birthday Party members",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l43",
+      "source": "cave",
+      "target": "birthday",
+      "reasons": [
+        {
+          "id": "r57",
+          "type": "member",
+          "text": "Singer",
+          "year": "1978–1983",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l44",
+      "source": "rowland",
+      "target": "birthday",
+      "reasons": [
+        {
+          "id": "r58",
+          "type": "member",
+          "text": "Guitarist",
+          "year": "1978–1983",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l45",
+      "source": "cave",
+      "target": "rowland",
+      "reasons": [
+        {
+          "id": "r59",
+          "type": "collaboration",
+          "text": "Bandmates; Howard wrote 'Shivers' sung by Cave",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l46",
+      "source": "almond",
+      "target": "softcell",
+      "reasons": [
+        {
+          "id": "r60",
+          "type": "member",
+          "text": "Singer",
+          "year": "1979–1984, 2001–",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l47",
+      "source": "daveball",
+      "target": "softcell",
+      "reasons": [
+        {
+          "id": "r61",
+          "type": "member",
+          "text": "Synths and production",
+          "year": "1979–1984, 2001–",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l48",
+      "source": "almond",
+      "target": "daveball",
+      "reasons": [
+        {
+          "id": "r62",
+          "type": "collaboration",
+          "text": "Creative duo behind 'Tainted Love' and 'Non-Stop Erotic Cabaret'",
+          "year": "1981",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Tainted Love releases (Some Bizzare, 1981 / 1985)",
+              "url": "https://en.wikipedia.org/wiki/Tainted_Love"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l49",
+      "source": "almond",
+      "target": "mambas",
+      "reasons": [
+        {
+          "id": "r63",
+          "type": "member",
+          "text": "Founded his darker side project",
+          "year": "1982",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l50",
+      "source": "thirlwell",
+      "target": "mambas",
+      "reasons": [
+        {
+          "id": "r64",
+          "type": "collaboration",
+          "text": "Contributed to Marc and the Mambas recordings",
+          "year": "1982–83",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l51",
+      "source": "thirlwell",
+      "target": "almond",
+      "reasons": [
+        {
+          "id": "r65",
+          "type": "collaboration",
+          "text": "Worked together during the Mambas era",
+          "verified": true
+        },
+        {
+          "id": "r66",
+          "type": "label",
+          "text": "Labelmates on Some Bizzare",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l52",
+      "source": "softcell",
+      "target": "somebizzare",
+      "reasons": [
+        {
+          "id": "r67",
+          "type": "label",
+          "text": "Signed to Some Bizzare; the label's biggest act",
+          "year": "1981",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l53",
+      "source": "thirlwell",
+      "target": "somebizzare",
+      "reasons": [
+        {
+          "id": "r68",
+          "type": "label",
+          "text": "Foetus records released via Some Bizzare",
+          "year": "1980s",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l54",
+      "source": "ptv",
+      "target": "somebizzare",
+      "reasons": [
+        {
+          "id": "r69",
+          "type": "label",
+          "text": "'Force the Hand of Chance' issued via Some Bizzare",
+          "year": "1982",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l55",
+      "source": "coil",
+      "target": "somebizzare",
+      "reasons": [
+        {
+          "id": "r70",
+          "type": "label",
+          "text": "'Scatology' released via Some Bizzare / Force & Form",
+          "year": "1984",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l56",
+      "source": "almond",
+      "target": "sleazy",
+      "reasons": [
+        {
+          "id": "r71",
+          "type": "collaboration",
+          "text": "Almond appears in Coil's 'Tainted Love' video, directed by Christopherson",
+          "year": "1985",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Tainted Love releases (Some Bizzare, 1981 / 1985)",
+              "url": "https://en.wikipedia.org/wiki/Tainted_Love"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l57",
+      "source": "coil",
+      "target": "softcell",
+      "reasons": [
+        {
+          "id": "r72",
+          "type": "influence",
+          "text": "Coil recorded a funereal cover of Soft Cell's hit 'Tainted Love' (AIDS benefit)",
+          "year": "1985",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Tainted Love releases (Some Bizzare, 1981 / 1985)",
+              "url": "https://en.wikipedia.org/wiki/Tainted_Love"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l58",
+      "source": "thirlwell",
+      "target": "coil",
+      "reasons": [
+        {
+          "id": "r73",
+          "type": "production",
+          "text": "Co-produced Coil's debut album 'Scatology'",
+          "year": "1984",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l59",
+      "source": "sleazy",
+      "target": "coil",
+      "reasons": [
+        {
+          "id": "r74",
+          "type": "member",
+          "text": "Co-founder",
+          "year": "1982–2010",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l60",
+      "source": "balance",
+      "target": "coil",
+      "reasons": [
+        {
+          "id": "r75",
+          "type": "member",
+          "text": "Co-founder and vocalist",
+          "year": "1982–2004",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l61",
+      "source": "balance",
+      "target": "sleazy",
+      "reasons": [
+        {
+          "id": "r76",
+          "type": "personal",
+          "text": "Life partners for many years",
+          "verified": true
+        },
+        {
+          "id": "r77",
+          "type": "collaboration",
+          "text": "Coil's core creative duo",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l62",
+      "source": "sleazy",
+      "target": "tg",
+      "reasons": [
+        {
+          "id": "r78",
+          "type": "member",
+          "text": "Founding member",
+          "year": "1975–1981, 2004–2010",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l63",
+      "source": "genesis",
+      "target": "tg",
+      "reasons": [
+        {
+          "id": "r79",
+          "type": "member",
+          "text": "Founder, vocals and bass",
+          "year": "1975–1981",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l64",
+      "source": "cosey",
+      "target": "tg",
+      "reasons": [
+        {
+          "id": "r80",
+          "type": "member",
+          "text": "Founding member",
+          "year": "1975–1981",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l65",
+      "source": "carter",
+      "target": "tg",
+      "reasons": [
+        {
+          "id": "r81",
+          "type": "member",
+          "text": "Founding member, electronics",
+          "year": "1975–1981",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l66",
+      "source": "cosey",
+      "target": "carter",
+      "reasons": [
+        {
+          "id": "r82",
+          "type": "personal",
+          "text": "Partners, later married",
+          "verified": true
+        },
+        {
+          "id": "r83",
+          "type": "collaboration",
+          "text": "Chris & Cosey, Carter Tutti",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l67",
+      "source": "sleazy",
+      "target": "ptv",
+      "reasons": [
+        {
+          "id": "r84",
+          "type": "member",
+          "text": "Co-founder",
+          "year": "1981–1983",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l68",
+      "source": "genesis",
+      "target": "ptv",
+      "reasons": [
+        {
+          "id": "r85",
+          "type": "member",
+          "text": "Founder and leader",
+          "year": "1981–",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l69",
+      "source": "balance",
+      "target": "ptv",
+      "reasons": [
+        {
+          "id": "r86",
+          "type": "member",
+          "text": "Early contributor before forming Coil",
+          "year": "1982–83",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l70",
+      "source": "sleazy",
+      "target": "genesis",
+      "reasons": [
+        {
+          "id": "r87",
+          "type": "collaboration",
+          "text": "Bandmates in Throbbing Gristle and Psychic TV",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l71",
+      "source": "hayward",
+      "target": "thisheat",
+      "reasons": [
+        {
+          "id": "r88",
+          "type": "member",
+          "text": "Founding drummer/vocalist",
+          "year": "1976–1982, 2016–2019",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l72",
+      "source": "bullen",
+      "target": "thisheat",
+      "reasons": [
+        {
+          "id": "r89",
+          "type": "member",
+          "text": "Founding guitarist",
+          "year": "1976–1982, 2016–2019",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l73",
+      "source": "hayward",
+      "target": "bullen",
+      "reasons": [
+        {
+          "id": "r90",
+          "type": "collaboration",
+          "text": "Core This Heat duo",
+          "verified": true
+        },
+        {
+          "id": "r91",
+          "type": "collaboration",
+          "text": "Reunited as 'This Is Not This Heat'",
+          "year": "2016–2019",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l74",
+      "source": "hayward",
+      "target": "camberwell",
+      "reasons": [
+        {
+          "id": "r92",
+          "type": "member",
+          "text": "Founded after This Heat split",
+          "year": "1982",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l75",
+      "source": "hayward",
+      "target": "quietsun",
+      "reasons": [
+        {
+          "id": "r93",
+          "type": "member",
+          "text": "Drummer",
+          "year": "early 1970s, 1975",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l76",
+      "source": "manzanera",
+      "target": "quietsun",
+      "reasons": [
+        {
+          "id": "r94",
+          "type": "member",
+          "text": "Guitarist and leader",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l77",
+      "source": "hayward",
+      "target": "manzanera",
+      "reasons": [
+        {
+          "id": "r95",
+          "type": "collaboration",
+          "text": "Bandmates in Quiet Sun; 'Mainstream' album",
+          "year": "1975",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l78",
+      "source": "hayward",
+      "target": "massacre",
+      "reasons": [
+        {
+          "id": "r96",
+          "type": "member",
+          "text": "Drummer in the reformed Massacre",
+          "year": "1998–",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l79",
+      "source": "frith",
+      "target": "massacre",
+      "reasons": [
+        {
+          "id": "r97",
+          "type": "member",
+          "text": "Guitarist, co-founder",
+          "year": "1980–",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l80",
+      "source": "laswell",
+      "target": "massacre",
+      "reasons": [
+        {
+          "id": "r98",
+          "type": "member",
+          "text": "Bassist, co-founder",
+          "year": "1980–",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l81",
+      "source": "frith",
+      "target": "laswell",
+      "reasons": [
+        {
+          "id": "r99",
+          "type": "collaboration",
+          "text": "Massacre and many downtown NYC projects",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l82",
+      "source": "hayward",
+      "target": "thurston",
+      "reasons": [
+        {
+          "id": "r100",
+          "type": "collaboration",
+          "text": "Duo album 'Improvisations'",
+          "year": "2017",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Improvisations LP (Care in the Community, 2017)",
+              "url": "https://en.wikipedia.org/wiki/Improvisations_(Charles_Hayward_and_Thurston_Moore_album)"
+            }
+          ]
+        },
+        {
+          "id": "r101",
+          "type": "touring",
+          "text": "Moore guested at This Is Not This Heat shows",
+          "year": "2016–2019",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l83",
+      "source": "thisheat",
+      "target": "thurston",
+      "reasons": [
+        {
+          "id": "r102",
+          "type": "collaboration",
+          "text": "Guest guitarist at This Is Not This Heat reunion gigs",
+          "year": "2016–2019",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l84",
+      "source": "thisheat",
+      "target": "sonicyouth",
+      "reasons": [
+        {
+          "id": "r103",
+          "type": "influence",
+          "text": "Critics cite This Heat as an influence on Sonic Youth",
+          "directed": true,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "l85",
+      "source": "thisheat",
+      "target": "swans",
+      "reasons": [
+        {
+          "id": "r104",
+          "type": "influence",
+          "text": "Critics cite This Heat as an influence on Swans",
+          "directed": true,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "l86",
+      "source": "burroughs",
+      "target": "cobain",
+      "reasons": [
+        {
+          "id": "r105",
+          "type": "collaboration",
+          "text": "Spoken-word track 'The \"Priest\" They Called Him' with Cobain's noise guitar",
+          "year": "1992–1993",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The \"Priest\" They Called Him 10\" (Tim/Kerr, 1993)",
+              "url": "https://en.wikipedia.org/wiki/The_%22Priest%22_They_Called_Him"
+            }
+          ]
+        },
+        {
+          "id": "r106",
+          "type": "influence",
+          "text": "Cobain discovered Burroughs in high school; the writing shaped his lyrics",
+          "directed": true,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l87",
+      "source": "burroughs",
+      "target": "tg",
+      "reasons": [
+        {
+          "id": "r107",
+          "type": "influence",
+          "text": "Cut-up method and Burroughs' ideas of control and language feed the industrial sound",
+          "directed": true,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l88",
+      "source": "lynch",
+      "target": "reznor",
+      "reasons": [
+        {
+          "id": "r108",
+          "type": "production",
+          "text": "Reznor produced the Lost Highway soundtrack for Lynch's film",
+          "year": "1997",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Lost Highway soundtrack credits (Nothing/Interscope, 1997)",
+              "url": "https://en.wikipedia.org/wiki/Lost_Highway_(soundtrack)"
+            }
+          ]
+        },
+        {
+          "id": "r109",
+          "type": "collaboration",
+          "text": "Wrote 'The Perfect Drug' and 'Driver Down' for the film",
+          "year": "1997",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Lost Highway soundtrack credits (Nothing/Interscope, 1997)",
+              "url": "https://en.wikipedia.org/wiki/Lost_Highway_(soundtrack)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l89",
+      "source": "cobain",
+      "target": "nirvana",
+      "reasons": [
+        {
+          "id": "r110",
+          "type": "member",
+          "text": "Singer, guitarist, songwriter",
+          "year": "1987–1994",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l90",
+      "source": "novoselic",
+      "target": "nirvana",
+      "reasons": [
+        {
+          "id": "r111",
+          "type": "member",
+          "text": "Bass",
+          "year": "1987–1994",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l91",
+      "source": "grohl",
+      "target": "nirvana",
+      "reasons": [
+        {
+          "id": "r112",
+          "type": "member",
+          "text": "Drums",
+          "year": "1990–1994",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l92",
+      "source": "vig",
+      "target": "nirvana",
+      "reasons": [
+        {
+          "id": "r113",
+          "type": "production",
+          "text": "Produced Nevermind",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Nevermind album credits (DGC, 1991)",
+              "url": "https://en.wikipedia.org/wiki/Nevermind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l93",
+      "source": "vig",
+      "target": "sonicyouth",
+      "reasons": [
+        {
+          "id": "r114",
+          "type": "production",
+          "text": "Produced Sonic Youth's Dirty",
+          "year": "1992",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l94",
+      "source": "nirvana",
+      "target": "sonicyouth",
+      "reasons": [
+        {
+          "id": "r115",
+          "type": "label",
+          "text": "Both recorded for DGC / Geffen in the early 90s",
+          "year": "1990–1992",
+          "verified": true
+        },
+        {
+          "id": "r116",
+          "type": "influence",
+          "text": "Cobain was a Sonic Youth fan; the two bands shared an alt-rock moment",
+          "directed": true,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l95",
+      "source": "reznor",
+      "target": "nin",
+      "reasons": [
+        {
+          "id": "r117",
+          "type": "member",
+          "text": "Founder and principal songwriter",
+          "year": "1988–",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l96",
+      "source": "reznor",
+      "target": "sleazy",
+      "reasons": [
+        {
+          "id": "r118",
+          "type": "collaboration",
+          "text": "'Videodrones; Questions' on the Lost Highway soundtrack credits Reznor featuring Peter Christopherson",
+          "year": "1997",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Lost Highway soundtrack credits (Nothing/Interscope, 1997)",
+              "url": "https://en.wikipedia.org/wiki/Lost_Highway_(soundtrack)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l97",
+      "source": "reznor",
+      "target": "tg",
+      "reasons": [
+        {
+          "id": "r119",
+          "type": "influence",
+          "text": "Critics often trace Nine Inch Nails' industrial sound back to Throbbing Gristle",
+          "directed": true,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "l98",
+      "source": "ride",
+      "target": "deathgrips",
+      "reasons": [
+        {
+          "id": "r120",
+          "type": "member",
+          "text": "Vocals and lyrics",
+          "year": "2010–",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l99",
+      "source": "zachhill",
+      "target": "deathgrips",
+      "reasons": [
+        {
+          "id": "r121",
+          "type": "member",
+          "text": "Drums",
+          "year": "2010–",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l100",
+      "source": "deathgrips",
+      "target": "swans",
+      "reasons": [
+        {
+          "id": "r122",
+          "type": "influence",
+          "text": "Critics compare the abrasive, confrontational sound to Swans",
+          "directed": true,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "l101",
+      "source": "deathgrips",
+      "target": "tg",
+      "reasons": [
+        {
+          "id": "r123",
+          "type": "influence",
+          "text": "Often described as heirs to Throbbing Gristle's confrontational noise",
+          "directed": true,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "l102",
+      "source": "deathgrips",
+      "target": "prodigy",
+      "reasons": [
+        {
+          "id": "r124",
+          "type": "influence",
+          "text": "Shared punk-attitude electronic aggression; often compared to The Prodigy",
+          "directed": true,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "l103",
+      "source": "howlett",
+      "target": "prodigy",
+      "reasons": [
+        {
+          "id": "r125",
+          "type": "member",
+          "text": "Founder, producer",
+          "year": "1990–2019",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l104",
+      "source": "flint",
+      "target": "prodigy",
+      "reasons": [
+        {
+          "id": "r126",
+          "type": "member",
+          "text": "Vocals and dance",
+          "year": "1990–2019",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l105",
+      "source": "prodigy",
+      "target": "chemical",
+      "reasons": [
+        {
+          "id": "r127",
+          "type": "touring",
+          "text": "Big beat scene peers; shared festival bills and the 90s UK rave/rock crossover",
+          "year": "1990s",
+          "verified": false
+        },
+        {
+          "id": "r_bridge_3",
+          "type": "collaboration",
+          "text": "The Chemical Brothers remixed The Prodigy's single 'Voodoo People' and supported them at Brixton Academy",
+          "year": "1995",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Voodoo People single credits (XL Recordings, 1995)",
+              "url": "https://en.wikipedia.org/wiki/Voodoo_People"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l106",
+      "source": "rowlands",
+      "target": "chemical",
+      "reasons": [
+        {
+          "id": "r128",
+          "type": "member",
+          "text": "Founder",
+          "year": "1989–",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l107",
+      "source": "simons",
+      "target": "chemical",
+      "reasons": [
+        {
+          "id": "r129",
+          "type": "member",
+          "text": "Founder",
+          "year": "1989–",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l108",
+      "source": "perry",
+      "target": "dcd",
+      "reasons": [
+        {
+          "id": "r130",
+          "type": "member",
+          "text": "Co-founder, vocals",
+          "year": "1981–1998",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l109",
+      "source": "gerrard",
+      "target": "dcd",
+      "reasons": [
+        {
+          "id": "r131",
+          "type": "member",
+          "text": "Co-founder, vocals",
+          "year": "1981–1998",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l110",
+      "source": "perry",
+      "target": "gerrard",
+      "reasons": [
+        {
+          "id": "r132",
+          "type": "collaboration",
+          "text": "Founded Dead Can Dance together",
+          "year": "1981",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l111",
+      "source": "dcd",
+      "target": "4ad",
+      "reasons": [
+        {
+          "id": "r133",
+          "type": "label",
+          "text": "Released their records on 4AD",
+          "year": "1984–1990s",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l112",
+      "source": "dcd",
+      "target": "portishead",
+      "reasons": [
+        {
+          "id": "r134",
+          "type": "influence",
+          "text": "Trip-hop critics cite Dead Can Dance's atmospheric vocals as an influence",
+          "directed": true,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "l113",
+      "source": "curtis",
+      "target": "jd",
+      "reasons": [
+        {
+          "id": "r135",
+          "type": "member",
+          "text": "Singer and lyricist",
+          "year": "1976–1980",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l114",
+      "source": "hook",
+      "target": "jd",
+      "reasons": [
+        {
+          "id": "r136",
+          "type": "member",
+          "text": "Bass",
+          "year": "1976–1980",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l115",
+      "source": "sumner",
+      "target": "jd",
+      "reasons": [
+        {
+          "id": "r137",
+          "type": "member",
+          "text": "Guitar and vocals",
+          "year": "1976–1980",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l116",
+      "source": "hannett",
+      "target": "jd",
+      "reasons": [
+        {
+          "id": "r138",
+          "type": "production",
+          "text": "Produced Unknown Pleasures and Closer",
+          "year": "1979–1980",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l117",
+      "source": "jd",
+      "target": "factory",
+      "reasons": [
+        {
+          "id": "r139",
+          "type": "label",
+          "text": "Signed to Factory Records",
+          "year": "1978–1980",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l118",
+      "source": "hannett",
+      "target": "factory",
+      "reasons": [
+        {
+          "id": "r140",
+          "type": "label",
+          "text": "Factory's in-house producer",
+          "year": "1978–",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l119",
+      "source": "smith",
+      "target": "cure",
+      "reasons": [
+        {
+          "id": "r141",
+          "type": "member",
+          "text": "Singer, guitarist and principal songwriter",
+          "year": "1978–",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l120",
+      "source": "cure",
+      "target": "jd",
+      "reasons": [
+        {
+          "id": "r142",
+          "type": "touring",
+          "text": "Shared bills in London (Marquee Club, 1979–80)",
+          "year": "1979–1980",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Marquee Club London bill (4 March 1979)",
+              "url": "https://faroutmagazine.co.uk/the-night-joy-division-opened-for-the-cure/"
+            }
+          ]
+        },
+        {
+          "id": "r143",
+          "type": "influence",
+          "text": "Robert Smith has called Joy Division 'the best thing I'd seen' and cites them as a key influence",
+          "directed": true,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l121",
+      "source": "delnaja",
+      "target": "massive",
+      "reasons": [
+        {
+          "id": "r144",
+          "type": "member",
+          "text": "Co-founder, rapper and producer",
+          "year": "1988–",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l122",
+      "source": "tricky",
+      "target": "massive",
+      "reasons": [
+        {
+          "id": "r145",
+          "type": "member",
+          "text": "Rapper on Blue Lines and Protection",
+          "year": "1991–1995",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Blue Lines credits (Wild Bunch / Virgin, 1991)",
+              "url": "https://en.wikipedia.org/wiki/Blue_Lines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l123",
+      "source": "delnaja",
+      "target": "wildbunch",
+      "reasons": [
+        {
+          "id": "r146",
+          "type": "member",
+          "text": "Part of the Bristol collective",
+          "year": "1980s",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l124",
+      "source": "hooper",
+      "target": "wildbunch",
+      "reasons": [
+        {
+          "id": "r147",
+          "type": "member",
+          "text": "DJ and producer",
+          "year": "1980s",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l125",
+      "source": "hooper",
+      "target": "massive",
+      "reasons": [
+        {
+          "id": "r148",
+          "type": "production",
+          "text": "Produced Blue Lines (1991)",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Blue Lines credits (Wild Bunch / Virgin, 1991)",
+              "url": "https://en.wikipedia.org/wiki/Blue_Lines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l126",
+      "source": "mccovey",
+      "target": "massive",
+      "reasons": [
+        {
+          "id": "r149",
+          "type": "production",
+          "text": "Co-produced Blue Lines with the band",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Blue Lines credits (Wild Bunch / Virgin, 1991)",
+              "url": "https://en.wikipedia.org/wiki/Blue_Lines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l127",
+      "source": "hooper",
+      "target": "cherry",
+      "reasons": [
+        {
+          "id": "r150",
+          "type": "collaboration",
+          "text": "Co-wrote 'Manchild' with Cherry, McVey and 3D",
+          "year": "1989",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Raw Like Sushi liner notes (Circa, 1989)",
+              "url": "https://en.wikipedia.org/wiki/Raw_Like_Sushi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l128",
+      "source": "cherry",
+      "target": "mccovey",
+      "reasons": [
+        {
+          "id": "r151",
+          "type": "personal",
+          "text": "Married; co-wrote and produced Raw Like Sushi",
+          "year": "1989",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Raw Like Sushi liner notes (Circa, 1989)",
+              "url": "https://en.wikipedia.org/wiki/Raw_Like_Sushi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l129",
+      "source": "cherry",
+      "target": "massive",
+      "reasons": [
+        {
+          "id": "r152",
+          "type": "collaboration",
+          "text": "Part of the Wild Bunch circle; Daddy G credits her with pushing the band into the studio",
+          "year": "1990–1991",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l130",
+      "source": "portishead",
+      "target": "gibbons",
+      "reasons": [
+        {
+          "id": "r153",
+          "type": "member",
+          "text": "Vocals",
+          "year": "1991–",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l131",
+      "source": "portishead",
+      "target": "barrow",
+      "reasons": [
+        {
+          "id": "r154",
+          "type": "member",
+          "text": "Founder and producer",
+          "year": "1991–",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l132",
+      "source": "portishead",
+      "target": "massive",
+      "reasons": [
+        {
+          "id": "r155",
+          "type": "touring",
+          "text": "Bristol trip-hop peers; both made defining mid-90s records in the city",
+          "year": "1991–1998",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "l133",
+      "source": "tricky",
+      "target": "portishead",
+      "reasons": [
+        {
+          "id": "r156",
+          "type": "touring",
+          "text": "Bristol trip-hop scene",
+          "year": "1990s",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "l_bridge_1",
+      "source": "nin",
+      "target": "jd",
+      "reasons": [
+        {
+          "id": "r_bridge_1",
+          "type": "influence",
+          "text": "Nine Inch Nails recorded a cover of Joy Division's 'Dead Souls' for The Crow soundtrack",
+          "year": "1994",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "The Crow: Original Motion Picture Soundtrack (1994)",
+              "url": "https://en.wikipedia.org/wiki/The_Crow:_Original_Motion_Picture_Soundtrack"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l_bridge_2",
+      "source": "reznor",
+      "target": "cure",
+      "reasons": [
+        {
+          "id": "r_bridge_2",
+          "type": "influence",
+          "text": "Trent Reznor inducted The Cure into the Rock & Roll Hall of Fame, citing The Head on the Door as formative",
+          "year": "2019",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Rock & Roll Hall of Fame Induction (2019)",
+              "url": "https://en.wikipedia.org/wiki/The_Cure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l_bridge_4",
+      "source": "massive",
+      "target": "chemical",
+      "reasons": [
+        {
+          "id": "r_bridge_4",
+          "type": "touring",
+          "text": "90s UK electronic festival headliners and Virgin/Astralwerks label peers",
+          "year": "1995–1999",
+          "verified": false
+        }
+      ]
+    }
+  ],
+  "scenes": {
+    "nyc-nowave": {
+      "label": "NYC No Wave & Noise",
+      "color": "#f43f5e"
+    },
+    "uk-industrial": {
+      "label": "UK Industrial & Esoteric",
+      "color": "#a855f7"
+    },
+    "uk-experimental": {
+      "label": "UK Avant-Rock",
+      "color": "#22c55e"
+    },
+    "post-punk": {
+      "label": "Post-Punk & 4AD",
+      "color": "#38bdf8"
+    },
+    "us-alt": {
+      "label": "US Grunge & Industrial",
+      "color": "#f59e0b"
+    },
+    "uk-electronic": {
+      "label": "Bristol Trip-Hop & Big Beat",
+      "color": "#14b8a6"
+    },
+    "lit-film": {
+      "label": "Literature & Cinema",
+      "color": "#eab308"
+    }
+  }
+}

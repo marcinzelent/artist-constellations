@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Constellations Graph Dataset",
+  "description": "External JSON format for artist/entity relationship graphs. Only `nodes` and `links` are required; link/reason IDs, metadata, scenes, nodeKinds, and reasonTypes are optional.",
+  "type": "object",
+  "required": ["nodes", "links"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "version": { "type": "integer", "minimum": 1 },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "subtitle": { "type": "string" },
+        "headline": { "type": "string" },
+        "description": { "type": "string" },
+        "suggestedPaths": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": { "type": "string" }
+          }
+        }
+      }
+    },
+    "nodeKinds": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["label", "color"],
+        "properties": {
+          "label": { "type": "string" },
+          "color": { "type": "string" }
+        }
+      }
+    },
+    "scenes": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["label", "color"],
+        "properties": {
+          "label": { "type": "string" },
+          "color": { "type": "string" }
+        }
+      }
+    },
+    "reasonTypes": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["label", "weight", "color"],
+        "properties": {
+          "label": { "type": "string" },
+          "weight": { "type": "number", "minimum": 0 },
+          "color": { "type": "string" },
+          "pattern": { "type": "string" }
+        }
+      }
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "kind": { "type": "string", "default": "person" },
+          "note": { "type": "string" },
+          "scene": { "type": "string" },
+          "tags": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "aliases": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    },
+    "links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source", "target", "reasons"],
+        "properties": {
+          "id": { "type": "string" },
+          "source": { "type": "string", "minLength": 1 },
+          "target": { "type": "string", "minLength": 1 },
+          "reasons": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["text"],
+              "properties": {
+                "id": { "type": "string" },
+                "type": { "type": "string", "default": "collaboration" },
+                "text": { "type": "string", "minLength": 1 },
+                "year": { "type": ["string", "number"] },
+                "verified": { "type": "boolean" },
+                "directed": { "type": "boolean" },
+                "sources": {
+                  "type": "array",
+                  "items": {
+                    "oneOf": [
+                      { "type": "string" },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "label": { "type": "string" },
+                          "url": { "type": "string" }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
