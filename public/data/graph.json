@@ -1432,18 +1432,6 @@
               "url": "https://younggodrecords.com/blogs/press"
             }
           ]
-        },
-        {
-          "id": "r13",
-          "type": "touring",
-          "text": "Played in Angels of Light's revolving live line-up",
-          "verified": false,
-          "sources": [
-            {
-              "label": "Angels of Light — revolving line-up included Devendra Banhart",
-              "url": "https://en.wikipedia.org/wiki/Angels_of_Light"
-            }
-          ]
         }
       ]
     },
@@ -1614,29 +1602,6 @@
             {
               "label": "The Burning World (album) — Wikipedia",
               "url": "https://en.wikipedia.org/wiki/The_Burning_World_(album)"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "l18",
-      "source": "swans",
-      "target": "sonicyouth",
-      "reasons": [
-        {
-          "id": "r22",
-          "type": "touring",
-          "text": "Fellow travellers in the early-80s NYC no wave scene; toured together in 1982",
-          "verified": false,
-          "sources": [
-            {
-              "label": "Sonic Youth — Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Sonic_Youth"
-            },
-            {
-              "label": "Jonathan Kane on Swans' first tour with Sonic Youth, 1982 (Young God Records press archive)",
-              "url": "https://younggodrecords.com/blogs/press/13026405-jonathan-kane-and-swans"
             }
           ]
         }
@@ -3363,46 +3328,6 @@
       ]
     },
     {
-      "id": "l84",
-      "source": "thisheat",
-      "target": "sonicyouth",
-      "reasons": [
-        {
-          "id": "r103",
-          "type": "influence",
-          "text": "Critics note This Heat's influence on Sonic Youth",
-          "directed": true,
-          "verified": false,
-          "sources": [
-            {
-              "label": "This Heat — Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/This_Heat"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "l85",
-      "source": "thisheat",
-      "target": "swans",
-      "reasons": [
-        {
-          "id": "r104",
-          "type": "influence",
-          "text": "Critics note This Heat's influence on Swans",
-          "directed": true,
-          "verified": false,
-          "sources": [
-            {
-              "label": "This Heat — Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/This_Heat"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "l86",
       "source": "burroughs",
       "target": "cobain",
@@ -3702,30 +3627,6 @@
       ]
     },
     {
-      "id": "l97",
-      "source": "reznor",
-      "target": "tg",
-      "reasons": [
-        {
-          "id": "r119",
-          "type": "influence",
-          "text": "Reznor names Throbbing Gristle as an early inspiration for Nine Inch Nails",
-          "directed": true,
-          "verified": false,
-          "sources": [
-            {
-              "label": "Trent Reznor, Fresh Air interview (NPR, 2011) — \"heavily inspired by bands like Throbbing Gristle\"",
-              "url": "https://www.npr.org/templates/transcript/transcript.php?storyId=143834396"
-            },
-            {
-              "label": "Trent Reznor on Coil and Nine Inch Nails (The Quietus)",
-              "url": "https://thequietus.com/interviews/trent-reznor-interview-coil-nine-inch-nails/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "l98",
       "source": "ride",
       "target": "deathgrips",
@@ -3768,78 +3669,6 @@
             {
               "label": "Zach Hill — Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Zach_Hill"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "l100",
-      "source": "deathgrips",
-      "target": "swans",
-      "reasons": [
-        {
-          "id": "r122",
-          "type": "influence",
-          "text": "Critics connect the abrasive, confrontational sound to Swans",
-          "directed": true,
-          "verified": false,
-          "sources": [
-            {
-              "label": "Death Grips review citing Swans and Nine Inch Nails as touchstones (Sputnikmusic)",
-              "url": "https://www.sputnikmusic.com/review/73850/Death-Grips-Bottomless-Pit/"
-            },
-            {
-              "label": "Death Grips — Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Death_Grips"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "l101",
-      "source": "deathgrips",
-      "target": "tg",
-      "reasons": [
-        {
-          "id": "r123",
-          "type": "influence",
-          "text": "Reviewed as Throbbing Gristle's closest modern descendants in confrontational noise",
-          "directed": true,
-          "verified": false,
-          "sources": [
-            {
-              "label": "BBC review of The Money Store — \"imagine Throbbing Gristle in a grinder\"",
-              "url": "https://www.bbc.co.uk/music/reviews/9bcg/"
-            },
-            {
-              "label": "Death Grips — Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Death_Grips"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "l102",
-      "source": "deathgrips",
-      "target": "prodigy",
-      "reasons": [
-        {
-          "id": "r124",
-          "type": "influence",
-          "text": "Shared punk-attitude electronic aggression; often compared to The Prodigy",
-          "directed": true,
-          "verified": false,
-          "sources": [
-            {
-              "label": "Death Grips live review (The Skinny) — \"could rival The Prodigy\"",
-              "url": "https://www.theskinny.co.uk/music/live-music/reviews/death-grips-swg3-30-april"
-            },
-            {
-              "label": "Death Grips live review (The Philadelphia Inquirer) — pulls from the Prodigy",
-              "url": "https://www.inquirer.com/philly/entertainment/20150713_Review__Death_Grips_at_Union_Transfer.html"
             }
           ]
         }
@@ -3898,23 +3727,6 @@
       "source": "prodigy",
       "target": "chemical",
       "reasons": [
-        {
-          "id": "r127",
-          "type": "touring",
-          "text": "Big beat era peers who shared festival bills in the mid-90s",
-          "year": "1990s",
-          "verified": false,
-          "sources": [
-            {
-              "label": "Big beat — genre overview",
-              "url": "https://en.wikipedia.org/wiki/Big_beat"
-            },
-            {
-              "label": "The Prodigy — Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/The_Prodigy"
-            }
-          ]
-        },
         {
           "id": "r_bridge_3",
           "type": "collaboration",
@@ -4069,26 +3881,6 @@
             {
               "label": "4AD — Wikipedia",
               "url": "https://en.wikipedia.org/wiki/4AD"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "l112",
-      "source": "dcd",
-      "target": "portishead",
-      "reasons": [
-        {
-          "id": "r134",
-          "type": "influence",
-          "text": "Portishead's dark, cavernous sound is often discussed alongside Dead Can Dance",
-          "directed": true,
-          "verified": false,
-          "sources": [
-            {
-              "label": "Portishead's Third reviewed alongside Dead Can Dance (Salon, 2008)",
-              "url": "https://www.salon.com/2008/04/17/portishead/"
             }
           ]
         }
@@ -4594,23 +4386,6 @@
       "target": "massive",
       "reasons": [
         {
-          "id": "r155",
-          "type": "touring",
-          "text": "Bristol trip-hop peers; both made defining mid-90s records in the city",
-          "year": "1991–1998",
-          "verified": false,
-          "sources": [
-            {
-              "label": "Trip hop — Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Trip_hop"
-            },
-            {
-              "label": "Blue Lines: Massive Attack's blueprint (The Guardian)",
-              "url": "https://www.theguardian.com/music/2012/oct/28/massive-attack-blue-lines-remaster"
-            }
-          ]
-        },
-        {
           "id": "r185",
           "type": "collaboration",
           "text": "Portishead remixed Massive Attack's 'Karmacoma' as the 'Portishead Experience Mix'",
@@ -4711,30 +4486,6 @@
             {
               "label": "Trent Reznor inducts the Cure at Rock Hall 2019 (Pitchfork)",
               "url": "https://pitchfork.com/news/read-trent-reznors-speech-inducting-the-cure-at-rock-hall-2019/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "l_bridge_4",
-      "source": "massive",
-      "target": "chemical",
-      "reasons": [
-        {
-          "id": "r_bridge_4",
-          "type": "touring",
-          "text": "90s UK electronic festival headliners whose bills regularly overlapped",
-          "year": "1995–1999",
-          "verified": false,
-          "sources": [
-            {
-              "label": "Glastonbury 1995 bill: Massive Attack, Portishead, The Prodigy, The Chemical Brothers",
-              "url": "https://www.myconcertarchive.com/en/artist/159-the_chemical_brothers"
-            },
-            {
-              "label": "Chemical Brothers on Féile 95 with Massive Attack and the Prodigy (Irish Examiner)",
-              "url": "https://www.irishexaminer.com/lifestyle/artsandculture/arid-40877270.html"
             }
           ]
         }
@@ -5311,6 +5062,54 @@
             {
               "label": "The Chemical Brothers — Wikipedia",
               "url": "https://en.wikipedia.org/wiki/The_Chemical_Brothers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l156",
+      "source": "massive",
+      "target": "chemical",
+      "reasons": [
+        {
+          "id": "r189",
+          "type": "touring",
+          "text": "Both played Féile '95 in Cork in August 1995: The Prodigy headlined the main stage while Massive Attack and The Chemical Brothers played the Groove Stage (Massive Attack had also opened Glastonbury's first Dance Tent that June)",
+          "year": "1995",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Féile '95: Did Cork festival have Ireland's greatest ever line-up? — Irish Examiner",
+              "url": "https://www.irishexaminer.com/lifestyle/artsandculture/arid-40024772.html"
+            },
+            {
+              "label": "Glastonbury Festival 1995 — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Glastonbury_Festival_1995"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l157",
+      "source": "deathgrips",
+      "target": "nin",
+      "reasons": [
+        {
+          "id": "r190",
+          "type": "touring",
+          "text": "Announced as the opening act on Nine Inch Nails and Soundgarden's 2014 North American co-headline tour; they split and dropped off weeks before it began, and Reznor responded publicly",
+          "year": "2014",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Nine Inch Nails and Soundgarden announce tour — Billboard (2014)",
+              "url": "https://www.billboard.com/music/music-news/nine-inch-nails-soundgarden-summer-tour-dates-2014-5937569/"
+            },
+            {
+              "label": "Trent Reznor on Death Grips — NME (2014)",
+              "url": "https://www.nme.com/news/music/nine-inch-nails-20-1241095"
             }
           ]
         }
