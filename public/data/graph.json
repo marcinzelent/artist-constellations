@@ -1194,7 +1194,17 @@
           "type": "member",
           "text": "Founded Swans; singer, songwriter and sole constant member",
           "year": "1982–1997, 2010–",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Swans (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Swans_(band)"
+            },
+            {
+              "label": "Michael Gira — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Michael_Gira"
+            }
+          ]
         }
       ]
     },
@@ -1208,7 +1218,13 @@
           "type": "member",
           "text": "Vocals and keyboards",
           "year": "1985–1997",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Jarboe — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Jarboe"
+            }
+          ]
         }
       ]
     },
@@ -1222,19 +1238,41 @@
           "type": "collaboration",
           "text": "Duo project Skin / World of Skin ('Blood, Women, Roses')",
           "year": "1987",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "The World of Skin — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_World_of_Skin"
+            }
+          ]
         },
         {
           "id": "r4",
           "type": "personal",
           "text": "Long-term romantic and creative partners",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Swans interview (Lollipop Magazine, 1997) — Jarboe described as Gira's partner since 1985",
+              "url": "https://lollipopmagazine.com/1997/05/swans-soundtracks-for-the-blind-interview/"
+            },
+            {
+              "label": "Jarboe — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Jarboe"
+            }
+          ]
         },
         {
           "id": "r5",
           "type": "collaboration",
           "text": "Co-wrote much of Swans' late-80s and 90s material",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Swans (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Swans_(band)"
+            }
+          ]
         }
       ]
     },
@@ -1248,7 +1286,17 @@
           "type": "member",
           "text": "Guitarist through the classic and reformed eras",
           "year": "1983–1997, 2010–2017",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Norman Westberg — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Norman_Westberg"
+            },
+            {
+              "label": "Filth (Swans album) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Filth_(Swans_album)"
+            }
+          ]
         }
       ]
     },
@@ -1262,7 +1310,17 @@
           "type": "member",
           "text": "Percussion, vibraphone and more in reformed Swans",
           "year": "2010–2016",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Thor Harris — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Thor_Harris"
+            },
+            {
+              "label": "Swans (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Swans_(band)"
+            }
+          ]
         }
       ]
     },
@@ -1276,7 +1334,13 @@
           "type": "member",
           "text": "Founded Angels of Light after disbanding Swans",
           "year": "1998",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Angels of Light — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Angels_of_Light"
+            }
+          ]
         }
       ]
     },
@@ -1290,7 +1354,17 @@
           "type": "label",
           "text": "Founded and runs Young God Records",
           "year": "1990",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Young God Records — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Young_God_Records"
+            },
+            {
+              "label": "Michael Gira — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Michael_Gira"
+            }
+          ]
         }
       ]
     },
@@ -1303,7 +1377,17 @@
           "id": "r10",
           "type": "label",
           "text": "Swans' later catalogue released on Young God",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Young God Records — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Young_God_Records"
+            },
+            {
+              "label": "Swans (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Swans_(band)"
+            }
+          ]
         }
       ]
     },
@@ -1317,7 +1401,13 @@
           "type": "label",
           "text": "'Oh Me Oh My...' and 'Rejoicing in the Hands' released on Young God",
           "year": "2002–2004",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Devendra Banhart — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Devendra_Banhart"
+            }
+          ]
         }
       ]
     },
@@ -1331,13 +1421,29 @@
           "type": "production",
           "text": "Gira discovered Banhart and oversaw his early records",
           "year": "2002",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Devendra Banhart — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Devendra_Banhart"
+            },
+            {
+              "label": "Young God Records newsletter, Oct/Nov 2002 — Gira announces his discovery of Banhart",
+              "url": "https://younggodrecords.com/blogs/press"
+            }
+          ]
         },
         {
           "id": "r13",
           "type": "touring",
-          "text": "Banhart opened for and toured with Gira",
-          "verified": true
+          "text": "Played in Angels of Light's revolving live line-up",
+          "verified": false,
+          "sources": [
+            {
+              "label": "Angels of Light — revolving line-up included Devendra Banhart",
+              "url": "https://en.wikipedia.org/wiki/Angels_of_Light"
+            }
+          ]
         }
       ]
     },
@@ -1351,7 +1457,17 @@
           "type": "label",
           "text": "Debut album released on Young God Records",
           "year": "2005",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Akron/Family — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Akron/Family"
+            },
+            {
+              "label": "Young God Records — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Young_God_Records"
+            }
+          ]
         }
       ]
     },
@@ -1365,13 +1481,25 @@
           "type": "collaboration",
           "text": "Split album 'Akron/Family & Angels of Light'",
           "year": "2005",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Akron / Family & Angels of Light — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Akron_/_Family_&_Angels_of_Light"
+            }
+          ]
         },
         {
           "id": "r16",
           "type": "touring",
           "text": "Akron/Family served as Gira's backing band on tour",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Akron/Family — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Akron/Family"
+            }
+          ]
         }
       ]
     },
@@ -1385,7 +1513,17 @@
           "type": "production",
           "text": "Gira produced Akron/Family's early recordings",
           "year": "2005",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Akron/Family — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Akron/Family"
+            },
+            {
+              "label": "Young God Records — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Young_God_Records"
+            }
+          ]
         }
       ]
     },
@@ -1399,7 +1537,17 @@
           "type": "label",
           "text": "'Filth' released on Neutral Records",
           "year": "1983",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Filth (Swans album) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Filth_(Swans_album)"
+            },
+            {
+              "label": "Neutral Records — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Neutral_Records"
+            }
+          ]
         }
       ]
     },
@@ -1413,7 +1561,17 @@
           "type": "label",
           "text": "Released records in the UK via Some Bizzare / K.422",
           "year": "mid-1980s",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Swans (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Swans_(band)"
+            },
+            {
+              "label": "Some Bizzare Records — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Some_Bizzare_Records"
+            }
+          ]
         }
       ]
     },
@@ -1427,7 +1585,17 @@
           "type": "production",
           "text": "Bill Laswell produced 'The Burning World'",
           "year": "1989",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Burning World (album) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Burning_World_(album)"
+            },
+            {
+              "label": "Bill Laswell — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bill_Laswell"
+            }
+          ]
         }
       ]
     },
@@ -1441,7 +1609,13 @@
           "type": "production",
           "text": "Worked together on 'The Burning World' sessions",
           "year": "1989",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Burning World (album) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Burning_World_(album)"
+            }
+          ]
         }
       ]
     },
@@ -1453,8 +1627,18 @@
         {
           "id": "r22",
           "type": "touring",
-          "text": "Fellow travellers in the early-80s NYC noise / no wave scene, shared bills and the Neutral label",
-          "verified": false
+          "text": "Fellow travellers in the early-80s NYC no wave scene; toured together in 1982",
+          "verified": false,
+          "sources": [
+            {
+              "label": "Sonic Youth — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sonic_Youth"
+            },
+            {
+              "label": "Jonathan Kane on Swans' first tour with Sonic Youth, 1982 (Young God Records press archive)",
+              "url": "https://younggodrecords.com/blogs/press/13026405-jonathan-kane-and-swans"
+            }
+          ]
         }
       ]
     },
@@ -1468,7 +1652,17 @@
           "type": "member",
           "text": "Co-founder, guitar and vocals",
           "year": "1981–2011",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Thurston Moore — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Thurston_Moore"
+            },
+            {
+              "label": "Sonic Youth — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sonic_Youth"
+            }
+          ]
         }
       ]
     },
@@ -1482,7 +1676,17 @@
           "type": "member",
           "text": "Co-founder, bass, guitar and vocals",
           "year": "1981–2011",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Kim Gordon — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kim_Gordon"
+            },
+            {
+              "label": "Sonic Youth — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sonic_Youth"
+            }
+          ]
         }
       ]
     },
@@ -1496,7 +1700,17 @@
           "type": "member",
           "text": "Guitar and vocals",
           "year": "1981–2011",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Lee Ranaldo — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Lee_Ranaldo"
+            },
+            {
+              "label": "Sonic Youth — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sonic_Youth"
+            }
+          ]
         }
       ]
     },
@@ -1510,7 +1724,17 @@
           "type": "member",
           "text": "Drums",
           "year": "1985–2011",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Steve Shelley — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Steve_Shelley"
+            },
+            {
+              "label": "Sonic Youth — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sonic_Youth"
+            }
+          ]
         }
       ]
     },
@@ -1524,13 +1748,29 @@
           "type": "personal",
           "text": "Married",
           "year": "1984–2011",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Kim Gordon — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kim_Gordon"
+            }
+          ]
         },
         {
           "id": "r28",
           "type": "collaboration",
           "text": "Co-founded Sonic Youth; side projects incl. Ciccone Youth",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Thurston Moore — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Thurston_Moore"
+            },
+            {
+              "label": "Sonic Youth — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sonic_Youth"
+            }
+          ]
         }
       ]
     },
@@ -1543,13 +1783,29 @@
           "id": "r29",
           "type": "collaboration",
           "text": "Twin guitar partnership in Sonic Youth",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Sonic Youth — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sonic_Youth"
+            }
+          ]
         },
         {
           "id": "r30",
           "type": "collaboration",
           "text": "Both played in Glenn Branca's guitar ensemble before/while forming Sonic Youth",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Thurston Moore — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Thurston_Moore"
+            },
+            {
+              "label": "Glenn Branca — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Glenn_Branca"
+            }
+          ]
         }
       ]
     },
@@ -1562,7 +1818,13 @@
           "id": "r31",
           "type": "collaboration",
           "text": "Shelley drums on several Thurston Moore solo records",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Steve Shelley — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Steve_Shelley"
+            }
+          ]
         }
       ]
     },
@@ -1576,7 +1838,17 @@
           "type": "member",
           "text": "Played guitar in the Glenn Branca Ensemble",
           "year": "early 1980s",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Thurston Moore — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Thurston_Moore"
+            },
+            {
+              "label": "Glenn Branca — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Glenn_Branca"
+            }
+          ]
         }
       ]
     },
@@ -1589,14 +1861,34 @@
           "id": "r33",
           "type": "member",
           "text": "Guitarist in the Glenn Branca Ensemble",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Lee Ranaldo — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Lee_Ranaldo"
+            },
+            {
+              "label": "Glenn Branca — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Glenn_Branca"
+            }
+          ]
         },
         {
           "id": "r34",
           "type": "collaboration",
           "text": "Plays on 'The Ascension' and Symphony No. 1",
           "year": "1981–82",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Ascension (Glenn Branca album) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Ascension_(Glenn_Branca_album)"
+            },
+            {
+              "label": "Lee Ranaldo — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Lee_Ranaldo"
+            }
+          ]
         }
       ]
     },
@@ -1610,7 +1902,17 @@
           "type": "label",
           "text": "Debut EP 'Sonic Youth' and 'Confusion Is Sex' released on Neutral",
           "year": "1982–83",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Neutral Records — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Neutral_Records"
+            },
+            {
+              "label": "Sonic Youth — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sonic_Youth"
+            }
+          ]
         }
       ]
     },
@@ -1624,7 +1926,17 @@
           "type": "label",
           "text": "Co-founded Neutral Records",
           "year": "1981",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Neutral Records — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Neutral_Records"
+            },
+            {
+              "label": "Glenn Branca — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Glenn_Branca"
+            }
+          ]
         }
       ]
     },
@@ -1638,13 +1950,29 @@
           "type": "influence",
           "text": "Branca's alternate tunings and massed guitars shaped early Sonic Youth",
           "directed": true,
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Glenn Branca — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Glenn_Branca"
+            },
+            {
+              "label": "Sonic Youth — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sonic_Youth"
+            }
+          ]
         },
         {
           "id": "r38",
           "type": "label",
           "text": "Branca's label put out their first records",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Neutral Records — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Neutral_Records"
+            }
+          ]
         }
       ]
     },
@@ -1658,7 +1986,13 @@
           "type": "member",
           "text": "Co-founded Theoretical Girls with Jeffrey Lohn",
           "year": "1977",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Theoretical Girls — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Theoretical_Girls"
+            }
+          ]
         }
       ]
     },
@@ -1672,13 +2006,29 @@
           "type": "collaboration",
           "text": "Played in Chatham's guitar ensembles; parallel guitar-orchestra pioneers",
           "year": "late 1970s",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Glenn Branca — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Glenn_Branca"
+            },
+            {
+              "label": "Rhys Chatham — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Rhys_Chatham"
+            }
+          ]
         },
         {
           "id": "r41",
           "type": "touring",
           "text": "Both central to the downtown NYC new music scene",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Rhys Chatham — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Rhys_Chatham"
+            }
+          ]
         }
       ]
     },
@@ -1692,7 +2042,17 @@
           "type": "member",
           "text": "Founder, singer and guitarist",
           "year": "1976–1979",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Teenage Jesus and the Jerks — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Teenage_Jesus_and_the_Jerks"
+            },
+            {
+              "label": "Lydia Lunch — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Lydia_Lunch"
+            }
+          ]
         }
       ]
     },
@@ -1709,7 +2069,7 @@
           "verified": true,
           "sources": [
             {
-              "label": "Death Valley '69 single (Iridescence / Homestead, 1984)",
+              "label": "Death Valley '69 — Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Death_Valley_%2769"
             }
           ]
@@ -1718,7 +2078,13 @@
           "id": "r44",
           "type": "touring",
           "text": "Shared NYC no wave lineage",
-          "verified": false
+          "verified": false,
+          "sources": [
+            {
+              "label": "No wave — New York scene overview",
+              "url": "https://en.wikipedia.org/wiki/No_wave"
+            }
+          ]
         }
       ]
     },
@@ -1732,14 +2098,26 @@
           "type": "collaboration",
           "text": "Thurston played on Lydia Lunch's 'In Limbo'",
           "year": "1984",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "In Limbo (EP) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/In_Limbo_(EP)"
+            }
+          ]
         },
         {
           "id": "r46",
           "type": "collaboration",
           "text": "Appears on 'Honeymoon in Red'",
           "year": "1987",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Honeymoon in Red — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Honeymoon_in_Red"
+            }
+          ]
         }
       ]
     },
@@ -1753,7 +2131,13 @@
           "type": "collaboration",
           "text": "Formed the band Harry Crews together",
           "year": "1988",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Harry Crews (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Harry_Crews_(band)"
+            }
+          ]
         }
       ]
     },
@@ -1767,7 +2151,13 @@
           "type": "member",
           "text": "Vocals / guitar",
           "year": "1988–1989",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Harry Crews (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Harry_Crews_(band)"
+            }
+          ]
         }
       ]
     },
@@ -1781,7 +2171,13 @@
           "type": "member",
           "text": "Bass",
           "year": "1988–1989",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Harry Crews (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Harry_Crews_(band)"
+            }
+          ]
         }
       ]
     },
@@ -1795,13 +2191,25 @@
           "type": "collaboration",
           "text": "'Stinkfist' and other joint recordings",
           "year": "1987",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Stinkfist (EP) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Stinkfist_(EP)"
+            }
+          ]
         },
         {
           "id": "r51",
           "type": "personal",
           "text": "Partners during the 1980s",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Stinkfist (EP) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Stinkfist_(EP)"
+            }
+          ]
         }
       ]
     },
@@ -1815,7 +2223,13 @@
           "type": "collaboration",
           "text": "Nick Cave sings on 'Honeymoon in Red'",
           "year": "1987",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Honeymoon in Red — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Honeymoon_in_Red"
+            }
+          ]
         }
       ]
     },
@@ -1829,14 +2243,26 @@
           "type": "collaboration",
           "text": "'Some Velvet Morning' duet single",
           "year": "1982",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Some Velvet Morning — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Some_Velvet_Morning"
+            }
+          ]
         },
         {
           "id": "r54",
           "type": "collaboration",
           "text": "'Shotgun Wedding' album",
           "year": "1991",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Shotgun Wedding (album) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Shotgun_Wedding_(album)"
+            }
+          ]
         }
       ]
     },
@@ -1850,13 +2276,25 @@
           "type": "collaboration",
           "text": "Split release 'The Agony Is the Ecstasy / Drunk on the Pope's Blood'",
           "year": "1982",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Drunk on the Pope's Blood/The Agony Is the Ecstacy — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Drunk_on_the_Pope%27s_Blood/The_Agony_Is_the_Ecstacy"
+            }
+          ]
         },
         {
           "id": "r56",
           "type": "collaboration",
           "text": "'Honeymoon in Red' recorded with Birthday Party members",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Honeymoon in Red — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Honeymoon_in_Red"
+            }
+          ]
         }
       ]
     },
@@ -1870,7 +2308,13 @@
           "type": "member",
           "text": "Singer",
           "year": "1978–1983",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Birthday Party (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Birthday_Party_(band)"
+            }
+          ]
         }
       ]
     },
@@ -1884,7 +2328,17 @@
           "type": "member",
           "text": "Guitarist",
           "year": "1978–1983",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Birthday Party (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Birthday_Party_(band)"
+            },
+            {
+              "label": "Rowland S. Howard — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Rowland_S._Howard"
+            }
+          ]
         }
       ]
     },
@@ -1897,7 +2351,17 @@
           "id": "r59",
           "type": "collaboration",
           "text": "Bandmates; Howard wrote 'Shivers' sung by Cave",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Shivers (The Boys Next Door song) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Shivers_(The_Boys_Next_Door_song)"
+            },
+            {
+              "label": "The Birthday Party (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Birthday_Party_(band)"
+            }
+          ]
         }
       ]
     },
@@ -1911,7 +2375,17 @@
           "type": "member",
           "text": "Singer",
           "year": "1979–1984, 2001–",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Soft Cell — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Soft_Cell"
+            },
+            {
+              "label": "Marc Almond — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marc_Almond"
+            }
+          ]
         }
       ]
     },
@@ -1925,7 +2399,17 @@
           "type": "member",
           "text": "Synths and production",
           "year": "1979–1984, 2001–",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Soft Cell — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Soft_Cell"
+            },
+            {
+              "label": "David Ball (electronic musician) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/David_Ball_(electronic_musician)"
+            }
+          ]
         }
       ]
     },
@@ -1942,7 +2426,11 @@
           "verified": true,
           "sources": [
             {
-              "label": "Tainted Love releases (Some Bizzare, 1981 / 1985)",
+              "label": "Non-Stop Erotic Cabaret — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Non-Stop_Erotic_Cabaret"
+            },
+            {
+              "label": "Tainted Love — Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Tainted_Love"
             }
           ]
@@ -1959,7 +2447,13 @@
           "type": "member",
           "text": "Founded his darker side project",
           "year": "1982",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Marc and the Mambas — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marc_and_the_Mambas"
+            }
+          ]
         }
       ]
     },
@@ -1973,7 +2467,17 @@
           "type": "collaboration",
           "text": "Contributed to Marc and the Mambas recordings",
           "year": "1982–83",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Marc and the Mambas — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marc_and_the_Mambas"
+            },
+            {
+              "label": "Marc Almond, the Mambas and Torment and Toreros (Dangerous Minds)",
+              "url": "https://dangerousminds.net/movies/marc-almond-the-mambas-and-the-1983-soundtrack-for-a-broken-heart/"
+            }
+          ]
         }
       ]
     },
@@ -1986,13 +2490,25 @@
           "id": "r65",
           "type": "collaboration",
           "text": "Worked together during the Mambas era",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "JG Thirlwell interview (The Quietus) — the Mambas and Immaculate Consumptive years",
+              "url": "https://thequietus.com/interviews/strange-world-of/jg-thirlwell-interview/"
+            }
+          ]
         },
         {
           "id": "r66",
           "type": "label",
           "text": "Labelmates on Some Bizzare",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Some Bizzare Records — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Some_Bizzare_Records"
+            }
+          ]
         }
       ]
     },
@@ -2006,7 +2522,17 @@
           "type": "label",
           "text": "Signed to Some Bizzare; the label's biggest act",
           "year": "1981",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Some Bizzare Records — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Some_Bizzare_Records"
+            },
+            {
+              "label": "Soft Cell — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Soft_Cell"
+            }
+          ]
         }
       ]
     },
@@ -2020,7 +2546,17 @@
           "type": "label",
           "text": "Foetus records released via Some Bizzare",
           "year": "1980s",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "JG Thirlwell biography — signed to Some Bizzare in 1983",
+              "url": "https://www.foetus.org/content/press/biography/"
+            },
+            {
+              "label": "Nail (album) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nail_(album)"
+            }
+          ]
         }
       ]
     },
@@ -2034,7 +2570,13 @@
           "type": "label",
           "text": "'Force the Hand of Chance' issued via Some Bizzare",
           "year": "1982",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Force the Hand of Chance — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Force_the_Hand_of_Chance"
+            }
+          ]
         }
       ]
     },
@@ -2048,7 +2590,17 @@
           "type": "label",
           "text": "'Scatology' released via Some Bizzare / Force & Form",
           "year": "1984",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Scatology (album) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Scatology_(album)"
+            },
+            {
+              "label": "Panic/Tainted Love — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Panic/Tainted_Love"
+            }
+          ]
         }
       ]
     },
@@ -2065,8 +2617,8 @@
           "verified": true,
           "sources": [
             {
-              "label": "Tainted Love releases (Some Bizzare, 1981 / 1985)",
-              "url": "https://en.wikipedia.org/wiki/Tainted_Love"
+              "label": "Panic/Tainted Love — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Panic/Tainted_Love"
             }
           ]
         }
@@ -2086,8 +2638,12 @@
           "verified": true,
           "sources": [
             {
-              "label": "Tainted Love releases (Some Bizzare, 1981 / 1985)",
-              "url": "https://en.wikipedia.org/wiki/Tainted_Love"
+              "label": "Panic/Tainted Love — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Panic/Tainted_Love"
+            },
+            {
+              "label": "Soft Cell — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Soft_Cell"
             }
           ]
         }
@@ -2103,7 +2659,13 @@
           "type": "production",
           "text": "Co-produced Coil's debut album 'Scatology'",
           "year": "1984",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Scatology (album) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Scatology_(album)"
+            }
+          ]
         }
       ]
     },
@@ -2117,7 +2679,17 @@
           "type": "member",
           "text": "Co-founder",
           "year": "1982–2010",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Coil (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Coil_(band)"
+            },
+            {
+              "label": "Peter Christopherson — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Peter_Christopherson"
+            }
+          ]
         }
       ]
     },
@@ -2131,7 +2703,17 @@
           "type": "member",
           "text": "Co-founder and vocalist",
           "year": "1982–2004",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Coil (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Coil_(band)"
+            },
+            {
+              "label": "John Balance — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/John_Balance"
+            }
+          ]
         }
       ]
     },
@@ -2144,13 +2726,29 @@
           "id": "r76",
           "type": "personal",
           "text": "Life partners for many years",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Coil (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Coil_(band)"
+            }
+          ]
         },
         {
           "id": "r77",
           "type": "collaboration",
           "text": "Coil's core creative duo",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Coil (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Coil_(band)"
+            },
+            {
+              "label": "John Balance — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/John_Balance"
+            }
+          ]
         }
       ]
     },
@@ -2164,7 +2762,17 @@
           "type": "member",
           "text": "Founding member",
           "year": "1975–1981, 2004–2010",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Coil (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Coil_(band)"
+            },
+            {
+              "label": "Throbbing Gristle — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Throbbing_Gristle"
+            }
+          ]
         }
       ]
     },
@@ -2178,7 +2786,17 @@
           "type": "member",
           "text": "Founder, vocals and bass",
           "year": "1975–1981",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Throbbing Gristle — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Throbbing_Gristle"
+            },
+            {
+              "label": "Genesis P-Orridge — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Genesis_P-Orridge"
+            }
+          ]
         }
       ]
     },
@@ -2192,7 +2810,17 @@
           "type": "member",
           "text": "Founding member",
           "year": "1975–1981",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Throbbing Gristle — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Throbbing_Gristle"
+            },
+            {
+              "label": "Cosey Fanni Tutti — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Cosey_Fanni_Tutti"
+            }
+          ]
         }
       ]
     },
@@ -2206,7 +2834,17 @@
           "type": "member",
           "text": "Founding member, electronics",
           "year": "1975–1981",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Throbbing Gristle — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Throbbing_Gristle"
+            },
+            {
+              "label": "Chris Carter (British musician) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Chris_Carter_(British_musician)"
+            }
+          ]
         }
       ]
     },
@@ -2219,13 +2857,29 @@
           "id": "r82",
           "type": "personal",
           "text": "Partners, later married",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Chris & Cosey — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Chris_%26_Cosey"
+            },
+            {
+              "label": "Cosey Fanni Tutti — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Cosey_Fanni_Tutti"
+            }
+          ]
         },
         {
           "id": "r83",
           "type": "collaboration",
           "text": "Chris & Cosey, Carter Tutti",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Chris & Cosey — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Chris_%26_Cosey"
+            }
+          ]
         }
       ]
     },
@@ -2239,7 +2893,17 @@
           "type": "member",
           "text": "Co-founder",
           "year": "1981–1983",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Psychic TV — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Psychic_TV"
+            },
+            {
+              "label": "Peter Christopherson — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Peter_Christopherson"
+            }
+          ]
         }
       ]
     },
@@ -2253,7 +2917,17 @@
           "type": "member",
           "text": "Founder and leader",
           "year": "1981–",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Psychic TV — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Psychic_TV"
+            },
+            {
+              "label": "Genesis P-Orridge — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Genesis_P-Orridge"
+            }
+          ]
         }
       ]
     },
@@ -2267,7 +2941,17 @@
           "type": "member",
           "text": "Early contributor before forming Coil",
           "year": "1982–83",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Coil (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Coil_(band)"
+            },
+            {
+              "label": "Psychic TV — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Psychic_TV"
+            }
+          ]
         }
       ]
     },
@@ -2280,7 +2964,17 @@
           "id": "r87",
           "type": "collaboration",
           "text": "Bandmates in Throbbing Gristle and Psychic TV",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Throbbing Gristle — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Throbbing_Gristle"
+            },
+            {
+              "label": "Psychic TV — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Psychic_TV"
+            }
+          ]
         }
       ]
     },
@@ -2294,7 +2988,17 @@
           "type": "member",
           "text": "Founding drummer/vocalist",
           "year": "1976–1982, 2016–2019",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "This Heat — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/This_Heat"
+            },
+            {
+              "label": "Charles Hayward (drummer) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Charles_Hayward_(drummer)"
+            }
+          ]
         }
       ]
     },
@@ -2308,7 +3012,13 @@
           "type": "member",
           "text": "Founding guitarist",
           "year": "1976–1982, 2016–2019",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "This Heat — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/This_Heat"
+            }
+          ]
         }
       ]
     },
@@ -2321,14 +3031,26 @@
           "id": "r90",
           "type": "collaboration",
           "text": "Core This Heat duo",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "This Heat — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/This_Heat"
+            }
+          ]
         },
         {
           "id": "r91",
           "type": "collaboration",
           "text": "Reunited as 'This Is Not This Heat'",
           "year": "2016–2019",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "This Heat — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/This_Heat"
+            }
+          ]
         }
       ]
     },
@@ -2342,7 +3064,13 @@
           "type": "member",
           "text": "Founded after This Heat split",
           "year": "1982",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Camberwell Now — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Camberwell_Now"
+            }
+          ]
         }
       ]
     },
@@ -2356,7 +3084,17 @@
           "type": "member",
           "text": "Drummer",
           "year": "early 1970s, 1975",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Quiet Sun — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Quiet_Sun"
+            },
+            {
+              "label": "Charles Hayward (drummer) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Charles_Hayward_(drummer)"
+            }
+          ]
         }
       ]
     },
@@ -2369,7 +3107,17 @@
           "id": "r94",
           "type": "member",
           "text": "Guitarist and leader",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Quiet Sun — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Quiet_Sun"
+            },
+            {
+              "label": "Phil Manzanera — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Phil_Manzanera"
+            }
+          ]
         }
       ]
     },
@@ -2383,7 +3131,13 @@
           "type": "collaboration",
           "text": "Bandmates in Quiet Sun; 'Mainstream' album",
           "year": "1975",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Quiet Sun — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Quiet_Sun"
+            }
+          ]
         }
       ]
     },
@@ -2397,7 +3151,13 @@
           "type": "member",
           "text": "Drummer in the reformed Massacre",
           "year": "1998–",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Massacre (experimental band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Massacre_(experimental_band)"
+            }
+          ]
         }
       ]
     },
@@ -2411,7 +3171,17 @@
           "type": "member",
           "text": "Guitarist, co-founder",
           "year": "1980–",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Massacre (experimental band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Massacre_(experimental_band)"
+            },
+            {
+              "label": "Fred Frith — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fred_Frith"
+            }
+          ]
         }
       ]
     },
@@ -2425,7 +3195,17 @@
           "type": "member",
           "text": "Bassist, co-founder",
           "year": "1980–",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Massacre (experimental band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Massacre_(experimental_band)"
+            },
+            {
+              "label": "Bill Laswell — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bill_Laswell"
+            }
+          ]
         }
       ]
     },
@@ -2438,7 +3218,13 @@
           "id": "r99",
           "type": "collaboration",
           "text": "Massacre and many downtown NYC projects",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Massacre (experimental band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Massacre_(experimental_band)"
+            }
+          ]
         }
       ]
     },
@@ -2455,7 +3241,7 @@
           "verified": true,
           "sources": [
             {
-              "label": "Improvisations LP (Care in the Community, 2017)",
+              "label": "Improvisations (Charles Hayward and Thurston Moore album) — Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Improvisations_(Charles_Hayward_and_Thurston_Moore_album)"
             }
           ]
@@ -2465,7 +3251,13 @@
           "type": "touring",
           "text": "Moore guested at This Is Not This Heat shows",
           "year": "2016–2019",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "This Heat — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/This_Heat"
+            }
+          ]
         }
       ]
     },
@@ -2479,7 +3271,13 @@
           "type": "collaboration",
           "text": "Guest guitarist at This Is Not This Heat reunion gigs",
           "year": "2016–2019",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "This Heat — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/This_Heat"
+            }
+          ]
         }
       ]
     },
@@ -2491,9 +3289,15 @@
         {
           "id": "r103",
           "type": "influence",
-          "text": "Critics cite This Heat as an influence on Sonic Youth",
+          "text": "Critics note This Heat's influence on Sonic Youth",
           "directed": true,
-          "verified": false
+          "verified": false,
+          "sources": [
+            {
+              "label": "This Heat — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/This_Heat"
+            }
+          ]
         }
       ]
     },
@@ -2505,9 +3309,15 @@
         {
           "id": "r104",
           "type": "influence",
-          "text": "Critics cite This Heat as an influence on Swans",
+          "text": "Critics note This Heat's influence on Swans",
           "directed": true,
-          "verified": false
+          "verified": false,
+          "sources": [
+            {
+              "label": "This Heat — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/This_Heat"
+            }
+          ]
         }
       ]
     },
@@ -2524,7 +3334,7 @@
           "verified": true,
           "sources": [
             {
-              "label": "The \"Priest\" They Called Him 10\" (Tim/Kerr, 1993)",
+              "label": "The \"Priest\" They Called Him — Wikipedia",
               "url": "https://en.wikipedia.org/wiki/The_%22Priest%22_They_Called_Him"
             }
           ]
@@ -2534,7 +3344,17 @@
           "type": "influence",
           "text": "Cobain discovered Burroughs in high school; the writing shaped his lyrics",
           "directed": true,
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "The \"Priest\" They Called Him — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_%22Priest%22_They_Called_Him"
+            },
+            {
+              "label": "Kurt Cobain — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kurt_Cobain"
+            }
+          ]
         }
       ]
     },
@@ -2548,7 +3368,17 @@
           "type": "influence",
           "text": "Cut-up method and Burroughs' ideas of control and language feed the industrial sound",
           "directed": true,
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Throbbing Gristle — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Throbbing_Gristle"
+            },
+            {
+              "label": "William S. Burroughs — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/William_S._Burroughs"
+            }
+          ]
         }
       ]
     },
@@ -2565,7 +3395,7 @@
           "verified": true,
           "sources": [
             {
-              "label": "Lost Highway soundtrack credits (Nothing/Interscope, 1997)",
+              "label": "Lost Highway (soundtrack) — Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Lost_Highway_(soundtrack)"
             }
           ]
@@ -2578,7 +3408,7 @@
           "verified": true,
           "sources": [
             {
-              "label": "Lost Highway soundtrack credits (Nothing/Interscope, 1997)",
+              "label": "Lost Highway (soundtrack) — Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Lost_Highway_(soundtrack)"
             }
           ]
@@ -2595,7 +3425,17 @@
           "type": "member",
           "text": "Singer, guitarist, songwriter",
           "year": "1987–1994",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Nirvana (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nirvana_(band)"
+            },
+            {
+              "label": "Kurt Cobain — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kurt_Cobain"
+            }
+          ]
         }
       ]
     },
@@ -2609,7 +3449,17 @@
           "type": "member",
           "text": "Bass",
           "year": "1987–1994",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Nirvana (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nirvana_(band)"
+            },
+            {
+              "label": "Krist Novoselic — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Krist_Novoselic"
+            }
+          ]
         }
       ]
     },
@@ -2623,7 +3473,17 @@
           "type": "member",
           "text": "Drums",
           "year": "1990–1994",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Nirvana (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nirvana_(band)"
+            },
+            {
+              "label": "Dave Grohl — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dave_Grohl"
+            }
+          ]
         }
       ]
     },
@@ -2640,8 +3500,12 @@
           "verified": true,
           "sources": [
             {
-              "label": "Nevermind album credits (DGC, 1991)",
+              "label": "Nevermind — Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Nevermind"
+            },
+            {
+              "label": "Butch Vig — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Butch_Vig"
             }
           ]
         }
@@ -2657,7 +3521,17 @@
           "type": "production",
           "text": "Produced Sonic Youth's Dirty",
           "year": "1992",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Dirty credits (DGC, 1992) — produced and recorded by Butch Vig with Sonic Youth",
+              "url": "https://www.discogs.com/release/371040-Sonic-Youth-Dirty"
+            },
+            {
+              "label": "Sonic Youth discography — Dirty",
+              "url": "https://www.sonicyouth.com/mustang/lp/lp9.html"
+            }
+          ]
         }
       ]
     },
@@ -2671,14 +3545,30 @@
           "type": "label",
           "text": "Both recorded for DGC / Geffen in the early 90s",
           "year": "1990–1992",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Nirvana (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nirvana_(band)"
+            },
+            {
+              "label": "Nevermind — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nevermind"
+            }
+          ]
         },
         {
           "id": "r116",
           "type": "influence",
           "text": "Cobain was a Sonic Youth fan; the two bands shared an alt-rock moment",
           "directed": true,
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Sonic Youth recommended Nirvana to DGC (The Independent, 2024)",
+              "url": "https://www.the-independent.com/arts-entertainment/music/features/sonic-youth-walls-have-ears-nirvana-b2491505.html"
+            }
+          ]
         }
       ]
     },
@@ -2692,7 +3582,17 @@
           "type": "member",
           "text": "Founder and principal songwriter",
           "year": "1988–",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Nine Inch Nails — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nine_Inch_Nails"
+            },
+            {
+              "label": "Trent Reznor — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Trent_Reznor"
+            }
+          ]
         }
       ]
     },
@@ -2709,8 +3609,12 @@
           "verified": true,
           "sources": [
             {
-              "label": "Lost Highway soundtrack credits (Nothing/Interscope, 1997)",
+              "label": "Lost Highway (soundtrack) — Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Lost_Highway_(soundtrack)"
+            },
+            {
+              "label": "Videodrones; Questions — nin.wiki",
+              "url": "https://nin.wiki/Videodrones;_Questions"
             }
           ]
         }
@@ -2724,9 +3628,19 @@
         {
           "id": "r119",
           "type": "influence",
-          "text": "Critics often trace Nine Inch Nails' industrial sound back to Throbbing Gristle",
+          "text": "Reznor names Throbbing Gristle as an early inspiration for Nine Inch Nails",
           "directed": true,
-          "verified": false
+          "verified": false,
+          "sources": [
+            {
+              "label": "Trent Reznor, Fresh Air interview (NPR, 2011) — \"heavily inspired by bands like Throbbing Gristle\"",
+              "url": "https://www.npr.org/templates/transcript/transcript.php?storyId=143834396"
+            },
+            {
+              "label": "Trent Reznor on Coil and Nine Inch Nails (The Quietus)",
+              "url": "https://thequietus.com/interviews/trent-reznor-interview-coil-nine-inch-nails/"
+            }
+          ]
         }
       ]
     },
@@ -2740,7 +3654,17 @@
           "type": "member",
           "text": "Vocals and lyrics",
           "year": "2010–",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Death Grips — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Death_Grips"
+            },
+            {
+              "label": "MC Ride — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/MC_Ride"
+            }
+          ]
         }
       ]
     },
@@ -2754,7 +3678,17 @@
           "type": "member",
           "text": "Drums",
           "year": "2010–",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Death Grips — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Death_Grips"
+            },
+            {
+              "label": "Zach Hill — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Zach_Hill"
+            }
+          ]
         }
       ]
     },
@@ -2766,9 +3700,19 @@
         {
           "id": "r122",
           "type": "influence",
-          "text": "Critics compare the abrasive, confrontational sound to Swans",
+          "text": "Critics connect the abrasive, confrontational sound to Swans",
           "directed": true,
-          "verified": false
+          "verified": false,
+          "sources": [
+            {
+              "label": "Death Grips review citing Swans and Nine Inch Nails as touchstones (Sputnikmusic)",
+              "url": "https://www.sputnikmusic.com/review/73850/Death-Grips-Bottomless-Pit/"
+            },
+            {
+              "label": "Death Grips — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Death_Grips"
+            }
+          ]
         }
       ]
     },
@@ -2780,9 +3724,19 @@
         {
           "id": "r123",
           "type": "influence",
-          "text": "Often described as heirs to Throbbing Gristle's confrontational noise",
+          "text": "Reviewed as Throbbing Gristle's closest modern descendants in confrontational noise",
           "directed": true,
-          "verified": false
+          "verified": false,
+          "sources": [
+            {
+              "label": "BBC review of The Money Store — \"imagine Throbbing Gristle in a grinder\"",
+              "url": "https://www.bbc.co.uk/music/reviews/9bcg/"
+            },
+            {
+              "label": "Death Grips — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Death_Grips"
+            }
+          ]
         }
       ]
     },
@@ -2796,7 +3750,17 @@
           "type": "influence",
           "text": "Shared punk-attitude electronic aggression; often compared to The Prodigy",
           "directed": true,
-          "verified": false
+          "verified": false,
+          "sources": [
+            {
+              "label": "Death Grips live review (The Skinny) — \"could rival The Prodigy\"",
+              "url": "https://www.theskinny.co.uk/music/live-music/reviews/death-grips-swg3-30-april"
+            },
+            {
+              "label": "Death Grips live review (The Philadelphia Inquirer) — pulls from the Prodigy",
+              "url": "https://www.inquirer.com/philly/entertainment/20150713_Review__Death_Grips_at_Union_Transfer.html"
+            }
+          ]
         }
       ]
     },
@@ -2810,7 +3774,17 @@
           "type": "member",
           "text": "Founder, producer",
           "year": "1990–2019",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Prodigy — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Prodigy"
+            },
+            {
+              "label": "Liam Howlett — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Liam_Howlett"
+            }
+          ]
         }
       ]
     },
@@ -2824,7 +3798,17 @@
           "type": "member",
           "text": "Vocals and dance",
           "year": "1990–2019",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Prodigy — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Prodigy"
+            },
+            {
+              "label": "Keith Flint — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Keith_Flint"
+            }
+          ]
         }
       ]
     },
@@ -2836,9 +3820,19 @@
         {
           "id": "r127",
           "type": "touring",
-          "text": "Big beat scene peers; shared festival bills and the 90s UK rave/rock crossover",
+          "text": "Big beat era peers who shared festival bills in the mid-90s",
           "year": "1990s",
-          "verified": false
+          "verified": false,
+          "sources": [
+            {
+              "label": "Big beat — genre overview",
+              "url": "https://en.wikipedia.org/wiki/Big_beat"
+            },
+            {
+              "label": "The Prodigy — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Prodigy"
+            }
+          ]
         },
         {
           "id": "r_bridge_3",
@@ -2848,8 +3842,12 @@
           "verified": true,
           "sources": [
             {
-              "label": "Voodoo People single credits (XL Recordings, 1995)",
-              "url": "https://en.wikipedia.org/wiki/Voodoo_People"
+              "label": "Voodoo People 12\" (1995) — Chemical Brothers remix credits",
+              "url": "https://www.discogs.com/release/26653-The-Prodigy-Voodoo-People"
+            },
+            {
+              "label": "The Chemical Brothers supported the Prodigy at Brixton Academy, 1995",
+              "url": "https://en.wikipedia.org/wiki/The_Chemical_Brothers"
             }
           ]
         }
@@ -2865,7 +3863,17 @@
           "type": "member",
           "text": "Founder",
           "year": "1989–",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Chemical Brothers — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Chemical_Brothers"
+            },
+            {
+              "label": "Tom Rowlands — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tom_Rowlands"
+            }
+          ]
         }
       ]
     },
@@ -2879,7 +3887,17 @@
           "type": "member",
           "text": "Founder",
           "year": "1989–",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Chemical Brothers — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Chemical_Brothers"
+            },
+            {
+              "label": "Ed Simons — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Ed_Simons"
+            }
+          ]
         }
       ]
     },
@@ -2893,7 +3911,17 @@
           "type": "member",
           "text": "Co-founder, vocals",
           "year": "1981–1998",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Dead Can Dance — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dead_Can_Dance"
+            },
+            {
+              "label": "Brendan Perry — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Brendan_Perry"
+            }
+          ]
         }
       ]
     },
@@ -2907,7 +3935,17 @@
           "type": "member",
           "text": "Co-founder, vocals",
           "year": "1981–1998",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Dead Can Dance — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dead_Can_Dance"
+            },
+            {
+              "label": "Lisa Gerrard — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Lisa_Gerrard"
+            }
+          ]
         }
       ]
     },
@@ -2921,7 +3959,13 @@
           "type": "collaboration",
           "text": "Founded Dead Can Dance together",
           "year": "1981",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Dead Can Dance — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dead_Can_Dance"
+            }
+          ]
         }
       ]
     },
@@ -2935,7 +3979,17 @@
           "type": "label",
           "text": "Released their records on 4AD",
           "year": "1984–1990s",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Dead Can Dance — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dead_Can_Dance"
+            },
+            {
+              "label": "4AD — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/4AD"
+            }
+          ]
         }
       ]
     },
@@ -2947,9 +4001,15 @@
         {
           "id": "r134",
           "type": "influence",
-          "text": "Trip-hop critics cite Dead Can Dance's atmospheric vocals as an influence",
+          "text": "Portishead's dark, cavernous sound is often discussed alongside Dead Can Dance",
           "directed": true,
-          "verified": false
+          "verified": false,
+          "sources": [
+            {
+              "label": "Portishead's Third reviewed alongside Dead Can Dance (Salon, 2008)",
+              "url": "https://www.salon.com/2008/04/17/portishead/"
+            }
+          ]
         }
       ]
     },
@@ -2963,7 +4023,17 @@
           "type": "member",
           "text": "Singer and lyricist",
           "year": "1976–1980",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Joy Division — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Joy_Division"
+            },
+            {
+              "label": "Ian Curtis — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Ian_Curtis"
+            }
+          ]
         }
       ]
     },
@@ -2977,7 +4047,17 @@
           "type": "member",
           "text": "Bass",
           "year": "1976–1980",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Joy Division — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Joy_Division"
+            },
+            {
+              "label": "Peter Hook — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Peter_Hook"
+            }
+          ]
         }
       ]
     },
@@ -2991,7 +4071,17 @@
           "type": "member",
           "text": "Guitar and vocals",
           "year": "1976–1980",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Joy Division — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Joy_Division"
+            },
+            {
+              "label": "Bernard Sumner — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bernard_Sumner"
+            }
+          ]
         }
       ]
     },
@@ -3005,7 +4095,21 @@
           "type": "production",
           "text": "Produced Unknown Pleasures and Closer",
           "year": "1979–1980",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Joy Division — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Joy_Division"
+            },
+            {
+              "label": "Martin Hannett — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Martin_Hannett"
+            },
+            {
+              "label": "Unknown Pleasures — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Unknown_Pleasures"
+            }
+          ]
         }
       ]
     },
@@ -3019,7 +4123,17 @@
           "type": "label",
           "text": "Signed to Factory Records",
           "year": "1978–1980",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Joy Division — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Joy_Division"
+            },
+            {
+              "label": "Factory Records — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Factory_Records"
+            }
+          ]
         }
       ]
     },
@@ -3033,7 +4147,17 @@
           "type": "label",
           "text": "Factory's in-house producer",
           "year": "1978–",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Factory Records — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Factory_Records"
+            },
+            {
+              "label": "Martin Hannett — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Martin_Hannett"
+            }
+          ]
         }
       ]
     },
@@ -3047,7 +4171,17 @@
           "type": "member",
           "text": "Singer, guitarist and principal songwriter",
           "year": "1978–",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Cure — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Cure"
+            },
+            {
+              "label": "Robert Smith (musician) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Robert_Smith_(musician)"
+            }
+          ]
         }
       ]
     },
@@ -3064,8 +4198,12 @@
           "verified": true,
           "sources": [
             {
-              "label": "Marquee Club London bill (4 March 1979)",
+              "label": "Joy Division at the Marquee Club, 4 March 1979 (Far Out Magazine)",
               "url": "https://faroutmagazine.co.uk/the-night-joy-division-opened-for-the-cure/"
+            },
+            {
+              "label": "When Joy Division opened for The Cure (Post-Punk.com)",
+              "url": "https://post-punk.com/when-joy-division-opened-for-the-cure/"
             }
           ]
         },
@@ -3074,7 +4212,17 @@
           "type": "influence",
           "text": "Robert Smith has called Joy Division 'the best thing I'd seen' and cites them as a key influence",
           "directed": true,
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Robert Smith on Joy Division — \"the best thing I'd seen\" (Clash, 2024)",
+              "url": "https://www.clashmusic.com/news/the-cures-robert-smith-on-joy-division-new-order/"
+            },
+            {
+              "label": "The band Robert Smith said was too hard to follow (Far Out Magazine)",
+              "url": "https://faroutmagazine.co.uk/band-robert-smith-said-was-too-hard-to-follow/"
+            }
+          ]
         }
       ]
     },
@@ -3088,7 +4236,17 @@
           "type": "member",
           "text": "Co-founder, rapper and producer",
           "year": "1988–",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Massive Attack — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Massive_Attack"
+            },
+            {
+              "label": "Robert Del Naja — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Robert_Del_Naja"
+            }
+          ]
         }
       ]
     },
@@ -3105,8 +4263,12 @@
           "verified": true,
           "sources": [
             {
-              "label": "Blue Lines credits (Wild Bunch / Virgin, 1991)",
-              "url": "https://en.wikipedia.org/wiki/Blue_Lines"
+              "label": "Massive Attack — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Massive_Attack"
+            },
+            {
+              "label": "Tricky (rapper) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tricky_(rapper)"
             }
           ]
         }
@@ -3122,7 +4284,17 @@
           "type": "member",
           "text": "Part of the Bristol collective",
           "year": "1980s",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Wild Bunch (sound system) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Wild_Bunch_(sound_system)"
+            },
+            {
+              "label": "Robert Del Naja — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Robert_Del_Naja"
+            }
+          ]
         }
       ]
     },
@@ -3136,7 +4308,17 @@
           "type": "member",
           "text": "DJ and producer",
           "year": "1980s",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Wild Bunch (sound system) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Wild_Bunch_(sound_system)"
+            },
+            {
+              "label": "Nellee Hooper — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nellee_Hooper"
+            }
+          ]
         }
       ]
     },
@@ -3148,13 +4330,17 @@
         {
           "id": "r148",
           "type": "production",
-          "text": "Produced Blue Lines (1991)",
+          "text": "Wild Bunch alumnus; advised on Blue Lines, co-produced Protection (1994)",
           "year": "1991",
           "verified": true,
           "sources": [
             {
-              "label": "Blue Lines credits (Wild Bunch / Virgin, 1991)",
-              "url": "https://en.wikipedia.org/wiki/Blue_Lines"
+              "label": "Blue Lines: Massive Attack's blueprint (The Guardian)",
+              "url": "https://www.theguardian.com/music/2012/oct/28/massive-attack-blue-lines-remaster"
+            },
+            {
+              "label": "Protection credits (Wild Bunch/Virgin, 1994) — produced and mixed by Massive Attack and Nellee Hooper",
+              "url": "https://www.discogs.com/release/2290435-Massive-Attack-Protection"
             }
           ]
         }
@@ -3173,7 +4359,11 @@
           "verified": true,
           "sources": [
             {
-              "label": "Blue Lines credits (Wild Bunch / Virgin, 1991)",
+              "label": "Blue Lines: Massive Attack's blueprint (The Guardian)",
+              "url": "https://www.theguardian.com/music/2012/oct/28/massive-attack-blue-lines-remaster"
+            },
+            {
+              "label": "Blue Lines — Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Blue_Lines"
             }
           ]
@@ -3188,13 +4378,17 @@
         {
           "id": "r150",
           "type": "collaboration",
-          "text": "Co-wrote 'Manchild' with Cherry, McVey and 3D",
+          "text": "Built 'Manchild' with Cherry, McVey and 3D",
           "year": "1989",
           "verified": true,
           "sources": [
             {
-              "label": "Raw Like Sushi liner notes (Circa, 1989)",
-              "url": "https://en.wikipedia.org/wiki/Raw_Like_Sushi"
+              "label": "Manchild (Neneh Cherry song) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Manchild_(Neneh_Cherry_song)"
+            },
+            {
+              "label": "\"How we made Manchild\" (The Guardian, 2021)",
+              "url": "https://www.theguardian.com/culture/2021/dec/06/i-used-every-chord-on-the-casio-how-we-made-manchild-by-neneh-cherry"
             }
           ]
         }
@@ -3213,7 +4407,15 @@
           "verified": true,
           "sources": [
             {
-              "label": "Raw Like Sushi liner notes (Circa, 1989)",
+              "label": "Neneh Cherry — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Neneh_Cherry"
+            },
+            {
+              "label": "Cameron McVey — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Cameron_McVey"
+            },
+            {
+              "label": "Raw Like Sushi — Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Raw_Like_Sushi"
             }
           ]
@@ -3230,7 +4432,17 @@
           "type": "collaboration",
           "text": "Part of the Wild Bunch circle; Daddy G credits her with pushing the band into the studio",
           "year": "1990–1991",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Blue Lines: Massive Attack's blueprint (The Guardian)",
+              "url": "https://www.theguardian.com/music/2012/oct/28/massive-attack-blue-lines-remaster"
+            },
+            {
+              "label": "Neneh Cherry — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Neneh_Cherry"
+            }
+          ]
         }
       ]
     },
@@ -3244,7 +4456,17 @@
           "type": "member",
           "text": "Vocals",
           "year": "1991–",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Portishead (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Portishead_(band)"
+            },
+            {
+              "label": "Beth Gibbons — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Beth_Gibbons"
+            }
+          ]
         }
       ]
     },
@@ -3258,7 +4480,17 @@
           "type": "member",
           "text": "Founder and producer",
           "year": "1991–",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Portishead (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Portishead_(band)"
+            },
+            {
+              "label": "Geoff Barrow — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Geoff_Barrow"
+            }
+          ]
         }
       ]
     },
@@ -3272,7 +4504,17 @@
           "type": "touring",
           "text": "Bristol trip-hop peers; both made defining mid-90s records in the city",
           "year": "1991–1998",
-          "verified": false
+          "verified": false,
+          "sources": [
+            {
+              "label": "Trip hop — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Trip_hop"
+            },
+            {
+              "label": "Blue Lines: Massive Attack's blueprint (The Guardian)",
+              "url": "https://www.theguardian.com/music/2012/oct/28/massive-attack-blue-lines-remaster"
+            }
+          ]
         }
       ]
     },
@@ -3286,7 +4528,13 @@
           "type": "touring",
           "text": "Bristol trip-hop scene",
           "year": "1990s",
-          "verified": true
+          "verified": true,
+          "sources": [
+            {
+              "label": "Trip hop — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Trip_hop"
+            }
+          ]
         }
       ]
     },
@@ -3304,7 +4552,11 @@
           "directed": true,
           "sources": [
             {
-              "label": "The Crow: Original Motion Picture Soundtrack (1994)",
+              "label": "Dead Souls (song) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dead_Souls_(song)"
+            },
+            {
+              "label": "The Crow: Original Motion Picture Soundtrack — Wikipedia",
               "url": "https://en.wikipedia.org/wiki/The_Crow:_Original_Motion_Picture_Soundtrack"
             }
           ]
@@ -3325,8 +4577,12 @@
           "directed": true,
           "sources": [
             {
-              "label": "Rock & Roll Hall of Fame Induction (2019)",
-              "url": "https://en.wikipedia.org/wiki/The_Cure"
+              "label": "Read Trent Reznor's Rock Hall induction speech for the Cure (Rolling Stone, 2019)",
+              "url": "https://www.rollingstone.com/music/music-news/trent-reznor-cure-induction-speech-rock-and-roll-hall-of-fame-813617/"
+            },
+            {
+              "label": "Trent Reznor inducts the Cure at Rock Hall 2019 (Pitchfork)",
+              "url": "https://pitchfork.com/news/read-trent-reznors-speech-inducting-the-cure-at-rock-hall-2019/"
             }
           ]
         }
@@ -3340,9 +4596,19 @@
         {
           "id": "r_bridge_4",
           "type": "touring",
-          "text": "90s UK electronic festival headliners and Virgin/Astralwerks label peers",
+          "text": "90s UK electronic festival headliners whose bills regularly overlapped",
           "year": "1995–1999",
-          "verified": false
+          "verified": false,
+          "sources": [
+            {
+              "label": "Glastonbury 1995 bill: Massive Attack, Portishead, The Prodigy, The Chemical Brothers",
+              "url": "https://www.myconcertarchive.com/en/artist/159-the_chemical_brothers"
+            },
+            {
+              "label": "Chemical Brothers on Féile 95 with Massive Attack and the Prodigy (Irish Examiner)",
+              "url": "https://www.irishexaminer.com/lifestyle/artsandculture/arid-40877270.html"
+            }
+          ]
         }
       ]
     }
