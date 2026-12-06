@@ -2064,25 +2064,59 @@
         {
           "id": "r43",
           "type": "collaboration",
-          "text": "Co-wrote and sang 'Death Valley '69'",
-          "year": "1984",
+          "text": "Credited co-writer and duet vocalist on 'Death Valley '69' (issued as Sonic Youth featuring Lydia Lunch); she co-wrote the lyrics and sings them with Thurston Moore on Bad Moon Rising",
+          "year": "1984–1985",
           "verified": true,
           "sources": [
             {
               "label": "Death Valley '69 — Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Death_Valley_%2769"
+              "url": "https://en.wikipedia.org/wiki/Death_Valley_'69"
+            },
+            {
+              "label": "Sonic Youth — Bad Moon Rising discography notes",
+              "url": "http://www.sonicyouth.com/mustang/lp/lp3.html"
+            },
+            {
+              "label": "Sonic Youth: More Than Meets the Ear — Los Angeles Times (1985)",
+              "url": "https://www.latimes.com/archives/la-xpm-1985-01-04-ca-6695-story.html"
             }
           ]
         },
         {
           "id": "r44",
-          "type": "touring",
-          "text": "Shared NYC no wave lineage",
-          "verified": false,
+          "type": "collaboration",
+          "text": "Co-wrote the lyrics for the EVOL track 'Marilyn Moore' (1986), her second appearance on a Sonic Youth record after 'Death Valley '69'",
+          "verified": true,
           "sources": [
             {
-              "label": "No wave — New York scene overview",
-              "url": "https://en.wikipedia.org/wiki/No_wave"
+              "label": "EVOL (Sonic Youth album) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/EVOL_(Sonic_Youth_album)"
+            },
+            {
+              "label": "Sonic Youth — EVOL (Blast First, 1986) — Discogs credits",
+              "url": "https://www.discogs.com/release/18546391-Sonic-Youth-EVOL"
+            },
+            {
+              "label": "Sonic Youth — EVOL discography notes",
+              "url": "http://www.sonicyouth.com/mustang/lp/lp4.html"
+            }
+          ],
+          "year": "1986"
+        },
+        {
+          "id": "r187",
+          "type": "collaboration",
+          "text": "The 1985 'Death Valley '69' 12-inch reissue kept her featured billing: 'Sonic Youth featuring Lydia Lunch'",
+          "year": "1985",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Death Valley '69 — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Death_Valley_'69"
+            },
+            {
+              "label": "Sonic Youth — Bad Moon Rising / Death Valley '69 discography notes",
+              "url": "http://www.sonicyouth.com/mustang/lp/lp3.html"
             }
           ]
         }
@@ -2109,13 +2143,38 @@
         {
           "id": "r46",
           "type": "collaboration",
-          "text": "Appears on 'Honeymoon in Red'",
+          "text": "Played guitar and co-wrote 'So Your Heart' for 'Honeymoon in Red', which Thirlwell remixed from the shelved 1982 sessions",
           "year": "1987",
           "verified": true,
           "sources": [
             {
               "label": "Honeymoon in Red — Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Honeymoon_in_Red"
+            },
+            {
+              "label": "Lydia Lunch — Honeymoon in Red (Widowspeak, 1988) — Discogs credits",
+              "url": "https://www.discogs.com/release/1107670-Lydia-Lunch-Honeymoon-In-Red"
+            }
+          ]
+        },
+        {
+          "id": "r188",
+          "type": "collaboration",
+          "text": "The Crumb: credited as Lydia Lunch / Thurston Moore / Clint Ruin, with 'Done Dun' as the B-side",
+          "year": "1987",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Honeymoon in Red — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Honeymoon_in_Red"
+            },
+            {
+              "label": "Lydia Lunch — Trouser Press",
+              "url": "https://trouserpress.com/reviews/lydia-lunch/"
+            },
+            {
+              "label": "Lydia Lunch with Sonic Youth — discography",
+              "url": "https://www.fromthearchives.com/ll/discography9.html"
             }
           ]
         }
@@ -2287,14 +2346,19 @@
         {
           "id": "r56",
           "type": "collaboration",
-          "text": "'Honeymoon in Red' recorded with Birthday Party members",
+          "text": "'Honeymoon in Red' was cut in 1982 with Rowland S. Howard and other Birthday Party members, including Nick Cave on 'Done Dun'",
           "verified": true,
           "sources": [
             {
               "label": "Honeymoon in Red — Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Honeymoon_in_Red"
+            },
+            {
+              "label": "Lydia Lunch — Honeymoon in Red (Widowspeak, 1988) — Discogs credits",
+              "url": "https://www.discogs.com/release/1107670-Lydia-Lunch-Honeymoon-In-Red"
             }
-          ]
+          ],
+          "year": "1982–1988"
         }
       ]
     },
