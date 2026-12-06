@@ -2509,6 +2509,23 @@
               "url": "https://en.wikipedia.org/wiki/Some_Bizzare_Records"
             }
           ]
+        },
+        {
+          "id": "r183",
+          "type": "collaboration",
+          "text": "Flesh Volcano: the 'Slut' EP, written and performed as a duo and produced by Thirlwell",
+          "year": "1987",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Slut (EP) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Slut_(EP)"
+            },
+            {
+              "label": "The Flesh Volcano: Slut — JG Thirlwell discography",
+              "url": "https://www.foetus.org/content/discography/releases/the-flesh-volcano-slut/"
+            }
+          ]
         }
       ]
     },
@@ -4271,6 +4288,19 @@
               "url": "https://en.wikipedia.org/wiki/Tricky_(rapper)"
             }
           ]
+        },
+        {
+          "id": "r186",
+          "type": "collaboration",
+          "text": "Reworked 'Karmacoma' as 'Overcome' on his debut 'Maxinquaye'",
+          "year": "1995",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Karmacoma — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Karmacoma"
+            }
+          ]
         }
       ]
     },
@@ -4515,6 +4545,23 @@
               "url": "https://www.theguardian.com/music/2012/oct/28/massive-attack-blue-lines-remaster"
             }
           ]
+        },
+        {
+          "id": "r185",
+          "type": "collaboration",
+          "text": "Portishead remixed Massive Attack's 'Karmacoma' as the 'Portishead Experience Mix'",
+          "year": "1995",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Karmacoma — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Karmacoma"
+            },
+            {
+              "label": "The Rebirth of Cool Phive (1995) — Discogs",
+              "url": "https://discogs.com/release/69248"
+            }
+          ]
         }
       ]
     },
@@ -4533,6 +4580,23 @@
             {
               "label": "Trip hop — Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Trip_hop"
+            }
+          ]
+        },
+        {
+          "id": "r184",
+          "type": "collaboration",
+          "text": "Barrow co-wrote, produced and mixed 'Nothing's Clear' (1991), Tricky's first solo credit, before Portishead had a name",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Various — The Hard Sell (1991) — Discogs",
+              "url": "https://www.discogs.com/release/895368-Various-The-Hard-Sell"
+            },
+            {
+              "label": "Geoff Barrow — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Geoff_Barrow"
             }
           ]
         }
@@ -4607,6 +4671,582 @@
             {
               "label": "Chemical Brothers on Féile 95 with Massive Attack and the Prodigy (Irish Examiner)",
               "url": "https://www.irishexaminer.com/lifestyle/artsandculture/arid-40877270.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l134",
+      "source": "genesis",
+      "target": "cosey",
+      "reasons": [
+        {
+          "id": "r157",
+          "type": "personal",
+          "text": "Partners and creative collaborators from COUM Transmissions onwards; Tutti dates their break-up to 1978 and later said Throbbing Gristle split because the two of them did",
+          "year": "1970–1978",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Cosey Fanni Tutti interview — The Guardian (2022)",
+              "url": "https://www.theguardian.com/artanddesign/2022/aug/13/cosey-fanni-tutti-throbbing-gristle-coum-interview-re-sisters-memoir"
+            },
+            {
+              "label": "Throbbing Gristle — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Throbbing_Gristle"
+            }
+          ]
+        },
+        {
+          "id": "r158",
+          "type": "collaboration",
+          "text": "Co-founded COUM Transmissions and then Throbbing Gristle together",
+          "year": "1969–1981",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Throbbing Gristle — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Throbbing_Gristle"
+            },
+            {
+              "label": "Genesis P-Orridge — The Guardian",
+              "url": "https://www.theguardian.com/music/2018/dec/10/genesis-p-orridge-throbbing-gristle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l135",
+      "source": "almond",
+      "target": "cave",
+      "reasons": [
+        {
+          "id": "r159",
+          "type": "collaboration",
+          "text": "The Immaculate Consumptive: a three-night collaborative revue with Lydia Lunch and JG Thirlwell",
+          "year": "1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Immaculate Consumptive — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Immaculate_Consumptive"
+            },
+            {
+              "label": "Fugitive Soul: The Strange World Of JG Thirlwell — The Quietus",
+              "url": "https://thequietus.com/interviews/strange-world-of/jg-thirlwell-interview/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l136",
+      "source": "lydia",
+      "target": "almond",
+      "reasons": [
+        {
+          "id": "r160",
+          "type": "collaboration",
+          "text": "Lunch assembled The Immaculate Consumptive and shared bills with Almond (and Nick Cave and JG Thirlwell)",
+          "year": "1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Immaculate Consumptive — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Immaculate_Consumptive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l137",
+      "source": "cave",
+      "target": "thirlwell",
+      "reasons": [
+        {
+          "id": "r161",
+          "type": "collaboration",
+          "text": "Co-wrote 'Wings Off Flies' and played on early Nick Cave and the Bad Seeds sessions",
+          "year": "1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Fugitive Soul: The Strange World Of JG Thirlwell — The Quietus",
+              "url": "https://thequietus.com/interviews/strange-world-of/jg-thirlwell-interview/"
+            }
+          ]
+        },
+        {
+          "id": "r162",
+          "type": "collaboration",
+          "text": "Shared The Immaculate Consumptive stage with Nick Cave",
+          "year": "1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Immaculate Consumptive — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Immaculate_Consumptive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l138",
+      "source": "jarboe",
+      "target": "younggod",
+      "reasons": [
+        {
+          "id": "r163",
+          "type": "label",
+          "text": "'Sacrificial Cake' (1995) and its UK edition issued by Young God Records",
+          "year": "1995",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Jarboe — Sacrificial Cake (Young God, 1995) — Discogs",
+              "url": "https://www.discogs.com/release/1355971-Jarboe-Sacrificial-Cake"
+            },
+            {
+              "label": "Sacrificial Cake — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sacrificial_Cake"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l139",
+      "source": "burroughs",
+      "target": "sonicyouth",
+      "reasons": [
+        {
+          "id": "r164",
+          "type": "collaboration",
+          "text": "Sonic Youth supplied the music for 'William's Welcome', 'Dr. Benway's House' and 'The Lord's Prayer' on Burroughs' album 'Dead City Radio'",
+          "year": "1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Dead City Radio — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dead_City_Radio"
+            },
+            {
+              "label": "Sonic Youth discography — Dead City Radio",
+              "url": "http://www.sonicyouth.com/mustang/lp/misc2.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l140",
+      "source": "burroughs",
+      "target": "laswell",
+      "reasons": [
+        {
+          "id": "r165",
+          "type": "collaboration",
+          "text": "Material's 'Seven Souls' (1989): Burroughs reads from 'The Western Lands' over Laswell's production, later remixed as 'The Road to the Western Lands'",
+          "year": "1989",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Seven Souls — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Seven_Souls_(album)"
+            },
+            {
+              "label": "The Western Lands — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Western_Lands"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l141",
+      "source": "lynch",
+      "target": "nin",
+      "reasons": [
+        {
+          "id": "r166",
+          "type": "collaboration",
+          "text": "Lynch directed the video for 'Came Back Haunted', the lead single from 'Hesitation Marks'",
+          "year": "2013",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Came Back Haunted — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Came_Back_Haunted"
+            },
+            {
+              "label": "Watch Nine Inch Nails' 'Came Back Haunted' video — Rolling Stone",
+              "url": "https://www.rollingstone.com/music/music-news/nine-inch-nails-and-david-lynch-lurk-in-came-back-haunted-229739/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l142",
+      "source": "coil",
+      "target": "nin",
+      "reasons": [
+        {
+          "id": "r167",
+          "type": "production",
+          "text": "Coil remixed Nine Inch Nails across 'Fixed' ('Gave Up', 1992), the 'Closer to God' single ('Closer (Precursor)', 1994) and 'Further Down the Spiral' (1995)",
+          "year": "1992–1995",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Nine Inch Nails — Coil — nin.wiki",
+              "url": "https://www.nin.wiki/Coil"
+            },
+            {
+              "label": "Fixed (EP) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fixed_(EP)"
+            }
+          ]
+        },
+        {
+          "id": "r168",
+          "type": "influence",
+          "text": "Reznor named his side project How to Destroy Angels after Coil's 1984 debut EP, with Christopherson's blessing",
+          "year": "2010",
+          "verified": true,
+          "sources": [
+            {
+              "label": "How to Destroy Angels (Coil EP) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/How_to_Destroy_Angels_(Coil_EP)"
+            },
+            {
+              "label": "Trent Reznor on Coil & Nine Inch Nails — The Quietus",
+              "url": "https://thequietus.com/interviews/trent-reznor-interview-coil-nine-inch-nails/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l143",
+      "source": "vig",
+      "target": "nin",
+      "reasons": [
+        {
+          "id": "r169",
+          "type": "production",
+          "text": "Remixed 'Last' for the 'Fixed' EP; Reznor kept only the ending, which became 'Throw This Away'",
+          "year": "1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Fixed (EP) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fixed_(EP)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l144",
+      "source": "thirlwell",
+      "target": "nin",
+      "reasons": [
+        {
+          "id": "r170",
+          "type": "production",
+          "text": "Remixed 'Wish' and 'Suck' for the 'Fixed' EP, including 'Fist Fuck'",
+          "year": "1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Fixed (EP) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fixed_(EP)"
+            },
+            {
+              "label": "Nine Inch Nails — Fixed — nin.wiki",
+              "url": "https://www.nin.wiki/Fixed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l145",
+      "source": "grohl",
+      "target": "nin",
+      "reasons": [
+        {
+          "id": "r171",
+          "type": "collaboration",
+          "text": "Played drums and percussion on several 'With Teeth' tracks",
+          "year": "2005",
+          "verified": true,
+          "sources": [
+            {
+              "label": "With Teeth — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/With_Teeth"
+            },
+            {
+              "label": "Nine Inch Nails — With Teeth — nin.wiki",
+              "url": "https://www.nin.wiki/With_Teeth_(halo)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l146",
+      "source": "thisheat",
+      "target": "camberwell",
+      "reasons": [
+        {
+          "id": "r172",
+          "type": "collaboration",
+          "text": "Hayward formed Camberwell Now from This Heat's remnants, with later This Heat bassist Trefor Goronwy and tape operator Stephen Rickard",
+          "year": "1982",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Camberwell Now — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Camberwell_Now"
+            },
+            {
+              "label": "Camberwell Now — All's Well (ReR Megacorp) sleevenotes",
+              "url": "https://www.soundohm.com/product/all-s-well"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l147",
+      "source": "birthday",
+      "target": "4ad",
+      "reasons": [
+        {
+          "id": "r173",
+          "type": "label",
+          "text": "'Prayers on Fire' (1981), 'Junkyard' (1982) and the 'The Bad Seed' EP released on 4AD",
+          "year": "1981–1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Birthday Party — 4AD",
+              "url": "https://shopusa.4ad.com/pages/artists/the-birthday-party"
+            },
+            {
+              "label": "The Birthday Party discography — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Birthday_Party_discography"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l148",
+      "source": "hook",
+      "target": "sumner",
+      "reasons": [
+        {
+          "id": "r174",
+          "type": "collaboration",
+          "text": "Co-founded New Order from Joy Division's remains after Ian Curtis's death",
+          "year": "1980",
+          "verified": true,
+          "sources": [
+            {
+              "label": "New Order (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/New_Order_(band)"
+            }
+          ]
+        },
+        {
+          "id": "r175",
+          "type": "personal",
+          "text": "Fell out over royalties after Hook left in 2007; Hook sued his former bandmates in 2015 and the dispute was settled in 2017",
+          "year": "2007–2017",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Ex-New Order star Peter Hook sues bandmates — BBC News",
+              "url": "https://www.bbc.com/news/entertainment-arts-34965842"
+            },
+            {
+              "label": "New Order, Peter Hook Settle Lawsuit Over Band Names — Rolling Stone",
+              "url": "https://www.rollingstone.com/music/music-news/new-order-peter-hook-settle-lawsuit-over-band-names-198898/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l149",
+      "source": "massive",
+      "target": "wildbunch",
+      "reasons": [
+        {
+          "id": "r176",
+          "type": "collaboration",
+          "text": "Formed in 1988 by Wild Bunch members 3D, Daddy G and Mushroom after the sound system dissolved",
+          "year": "1988",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Massive Attack — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Massive_Attack"
+            },
+            {
+              "label": "Blue Lines: Massive Attack's blueprint for UK pop's future — The Guardian",
+              "url": "https://www.theguardian.com/music/2012/oct/28/massive-attack-blue-lines-remaster"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l150",
+      "source": "barrow",
+      "target": "massive",
+      "reasons": [
+        {
+          "id": "r177",
+          "type": "production",
+          "text": "Tape operator at Coach House Studios during the 'Blue Lines' sessions; the band gave him spare studio time that became Portishead's first demos",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Geoff Barrow — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Geoff_Barrow"
+            },
+            {
+              "label": "Dummy at 25 — The Independent",
+              "url": "https://www.the-independent.com/arts-entertainment/music/features/portishead-dummy-25-anniversary-album-nineties-a9074711.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l151",
+      "source": "barrow",
+      "target": "cherry",
+      "reasons": [
+        {
+          "id": "r178",
+          "type": "production",
+          "text": "Co-wrote and co-produced 'Somedays' on 'Homebrew'",
+          "year": "1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Neneh Cherry — Homebrew — Discogs credits",
+              "url": "https://www.discogs.com/release/467168-Neneh-Cherry-Homebrew"
+            },
+            {
+              "label": "Geoff Barrow — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Geoff_Barrow"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l152",
+      "source": "delnaja",
+      "target": "cherry",
+      "reasons": [
+        {
+          "id": "r179",
+          "type": "collaboration",
+          "text": "Co-wrote 'Manchild' with Cherry, Cameron McVey and Nellee Hooper",
+          "year": "1989",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Massive Attack — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Massive_Attack"
+            },
+            {
+              "label": "How Neneh Cherry's 'Raw Like Sushi' became a benchmark for collective creative freedom — DJ Mag",
+              "url": "https://djmag.com/features/how-neneh-cherrys-raw-sushi-became-benchmark-collective-creative-freedom"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l153",
+      "source": "rowlands",
+      "target": "simons",
+      "reasons": [
+        {
+          "id": "r180",
+          "type": "collaboration",
+          "text": "Met at the University of Manchester in 1989, began DJing together and formed the Dust Brothers, later The Chemical Brothers",
+          "year": "1989–1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Chemical Brothers — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Chemical_Brothers"
+            },
+            {
+              "label": "Ed Simons interview — The Manc (2023)",
+              "url": "https://themanc.com/whats-on-manchester/ed-simons-interview-chemical-brothers-formed-in-manchester-ao-arena-tour-tickets/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l154",
+      "source": "howlett",
+      "target": "flint",
+      "reasons": [
+        {
+          "id": "r181",
+          "type": "collaboration",
+          "text": "Flint asked to put vocals on the instrumental that became 'Firestarter'; they wrote the lyrics together",
+          "year": "1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Liam Howlett on The Prodigy & Firestarter — Sound On Sound",
+              "url": "https://www.soundonsound.com/people/liam-howlett-prodigy-firestarter"
+            },
+            {
+              "label": "Firestarter (The Prodigy song) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Firestarter_(The_Prodigy_song)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l155",
+      "source": "sumner",
+      "target": "chemical",
+      "reasons": [
+        {
+          "id": "r182",
+          "type": "collaboration",
+          "text": "Sang and played guitar on, and co-wrote, 'Out of Control' on 'Surrender'",
+          "year": "1999",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bernard Sumner — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bernard_Sumner"
+            },
+            {
+              "label": "The Chemical Brothers — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Chemical_Brothers"
             }
           ]
         }
