@@ -4634,12 +4634,6 @@
       "scene": "uk-industrial"
     },
     {
-      "id": "londonmay",
-      "name": "London May",
-      "kind": "person",
-      "scene": "uk-industrial"
-    },
-    {
       "id": "roymayorga",
       "name": "Roy Mayorga",
       "kind": "person",
@@ -6885,7 +6879,7 @@
         {
           "id": "r61",
           "type": "member",
-          "text": "Synths and production",
+          "text": "Synthesizer",
           "year": "1979-1984, 2001-",
           "verified": true,
           "sources": [
@@ -7281,7 +7275,7 @@
         {
           "id": "r78",
           "type": "member",
-          "text": "Founding member",
+          "text": "Member",
           "year": "1975-1981, 2004-2010",
           "verified": true,
           "sources": [
@@ -7418,8 +7412,8 @@
         {
           "id": "r84",
           "type": "member",
-          "text": "Co-founder",
-          "year": "1981-1983",
+          "text": "Member",
+          "year": "1982-1983",
           "verified": true,
           "sources": [
             {
@@ -11116,12 +11110,16 @@
           "id": "r271",
           "type": "member",
           "text": "Drummer",
-          "year": "1980-1985",
+          "year": "1979-1980, 1982-1985",
           "verified": true,
           "sources": [
             {
-              "label": "Public Image Ltd - Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+              "label": "List of Public Image Ltd members",
+              "url": "https://en.wikipedia.org/wiki/List_of_Public_Image_Ltd_members"
+            },
+            {
+              "label": "PiL Official - timeline (Atkins rejoins in 1982)",
+              "url": "https://pilofficial.com/timeline/"
             }
           ]
         }
@@ -11216,12 +11214,20 @@
           "id": "r276",
           "type": "member",
           "text": "Drummer",
-          "year": "1984-1986",
+          "year": "1986-1990, 2009-2023/2024",
           "verified": true,
           "sources": [
             {
-              "label": "Public Image Ltd - Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+              "label": "PiL Official - About (lists 2009-2023)",
+              "url": "https://pilofficial.com/about/"
+            },
+            {
+              "label": "PiL Official - timeline (says Smith leaves in 2024)",
+              "url": "https://pilofficial.com/timeline/"
+            },
+            {
+              "label": "List of Public Image Ltd members",
+              "url": "https://en.wikipedia.org/wiki/List_of_Public_Image_Ltd_members"
             }
           ]
         }
@@ -11256,12 +11262,20 @@
           "id": "r278",
           "type": "member",
           "text": "Bassist",
-          "year": "1985-1991, 2009-2010",
+          "year": "1986-1992",
           "verified": true,
           "sources": [
             {
-              "label": "Public Image Ltd - Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+              "label": "PiL Official - About",
+              "url": "https://pilofficial.com/about/"
+            },
+            {
+              "label": "PiL Official - timeline (Dias leaves during 1992 tour)",
+              "url": "https://pilofficial.com/timeline/"
+            },
+            {
+              "label": "List of Public Image Ltd members",
+              "url": "https://en.wikipedia.org/wiki/List_of_Public_Image_Ltd_members"
             }
           ]
         }
@@ -13524,12 +13538,20 @@
           "id": "r388",
           "type": "member",
           "text": "Performed with The Doors",
-          "year": "1965-1973, 1978, 1993, 1997, 2000, 2011-2013, 2025",
+          "year": "1965-1973, 1978, 1993, 1997, 2000, 2011-2013",
           "verified": true,
           "sources": [
             {
               "label": "The Doors - band history and personnel",
               "url": "https://en.wikipedia.org/wiki/The_Doors"
+            },
+            {
+              "label": "The Doors 60th anniversary interview - Variety",
+              "url": "https://variety.com/2025/music/news/the-doors-anniversary-interview-robby-krieger-john-densmore-1236301353/"
+            },
+            {
+              "label": "The Doors’ Robby Krieger marks the band’s 60th anniversary - American Songwriter",
+              "url": "https://americansongwriter.com/the-doors-robby-krieger-marking-the-bands-60th-anniversary-with-l-a-concert-showcasing-the-morrison-hotel-album/"
             }
           ]
         }
@@ -13544,12 +13566,20 @@
           "id": "r389",
           "type": "member",
           "text": "Performed with The Doors",
-          "year": "1965-1973, 1978, 1993, 1997, 2000, 2011-2013, 2025",
+          "year": "1965-1973, 1978, 1993, 1997, 2000, 2011-2013",
           "verified": true,
           "sources": [
             {
               "label": "The Doors - band history and personnel",
               "url": "https://en.wikipedia.org/wiki/The_Doors"
+            },
+            {
+              "label": "The Doors 60th anniversary interview - Variety",
+              "url": "https://variety.com/2025/music/news/the-doors-anniversary-interview-robby-krieger-john-densmore-1236301353/"
+            },
+            {
+              "label": "The Doors’ Robby Krieger marks the band’s 60th anniversary - American Songwriter",
+              "url": "https://americansongwriter.com/the-doors-robby-krieger-marking-the-bands-60th-anniversary-with-l-a-concert-showcasing-the-morrison-hotel-album/"
             }
           ]
         }
@@ -13562,14 +13592,18 @@
       "reasons": [
         {
           "id": "r390",
-          "type": "member",
-          "text": "Performed with The Doors",
+          "type": "collaboration",
+          "text": "Bass on 1965 demo",
           "year": "1965",
           "verified": true,
           "sources": [
             {
               "label": "The Doors - band history and personnel",
               "url": "https://en.wikipedia.org/wiki/The_Doors"
+            },
+            {
+              "label": "The Secret History of the Doors' Bass Players - Ultimate Classic Rock",
+              "url": "https://ultimateclassicrock.com/doors-bass-players/"
             }
           ]
         }
@@ -13584,12 +13618,16 @@
           "id": "r391",
           "type": "member",
           "text": "Performed with Can",
-          "year": "1968-1979, 1986, 1988, 1991, 1999",
+          "year": "1968-1979, 1986, 1991, 1999",
           "verified": true,
           "sources": [
             {
               "label": "Can - band history and personnel",
               "url": "https://en.wikipedia.org/wiki/Can_(band)"
+            },
+            {
+              "label": "CAN - official history (Spoon Records)",
+              "url": "https://www.spoonrecords.com/history/can.php"
             }
           ]
         }
@@ -13604,12 +13642,16 @@
           "id": "r392",
           "type": "member",
           "text": "Performed with Can",
-          "year": "1968-1979, 1986, 1988, 1991, 1999",
+          "year": "1968-1979, 1986, 1991, 1999",
           "verified": true,
           "sources": [
             {
               "label": "Can - band history and personnel",
               "url": "https://en.wikipedia.org/wiki/Can_(band)"
+            },
+            {
+              "label": "CAN - official history (Spoon Records)",
+              "url": "https://www.spoonrecords.com/history/can.php"
             }
           ]
         }
@@ -13624,12 +13666,16 @@
           "id": "r393",
           "type": "member",
           "text": "Performed with Can",
-          "year": "1968-1979, 1986, 1988, 1991, 1999",
+          "year": "1968-1979, 1986, 1991, 1999",
           "verified": true,
           "sources": [
             {
               "label": "Can - band history and personnel",
               "url": "https://en.wikipedia.org/wiki/Can_(band)"
+            },
+            {
+              "label": "CAN - official history (Spoon Records)",
+              "url": "https://www.spoonrecords.com/history/can.php"
             }
           ]
         }
@@ -13644,12 +13690,16 @@
           "id": "r394",
           "type": "member",
           "text": "Performed with Can",
-          "year": "1968-1977, 1986, 1988",
+          "year": "1968-1977, 1986",
           "verified": true,
           "sources": [
             {
               "label": "Can - band history and personnel",
               "url": "https://en.wikipedia.org/wiki/Can_(band)"
+            },
+            {
+              "label": "CAN - official history (Spoon Records)",
+              "url": "https://www.spoonrecords.com/history/can.php"
             }
           ]
         }
@@ -13684,12 +13734,16 @@
           "id": "r396",
           "type": "member",
           "text": "Performed with Can",
-          "year": "1968-1970, 1986, 1988, 1991",
+          "year": "1968-1970, 1986, 1991",
           "verified": true,
           "sources": [
             {
               "label": "Can - band history and personnel",
               "url": "https://en.wikipedia.org/wiki/Can_(band)"
+            },
+            {
+              "label": "CAN - official history (Spoon Records)",
+              "url": "https://www.spoonrecords.com/history/can.php"
             }
           ]
         }
@@ -13710,6 +13764,10 @@
             {
               "label": "Can - band history and personnel",
               "url": "https://en.wikipedia.org/wiki/Can_(band)"
+            },
+            {
+              "label": "CAN - official history (Spoon Records)",
+              "url": "https://www.spoonrecords.com/history/can.php"
             }
           ]
         }
@@ -13730,6 +13788,10 @@
             {
               "label": "Can - band history and personnel",
               "url": "https://en.wikipedia.org/wiki/Can_(band)"
+            },
+            {
+              "label": "CAN - official history (Spoon Records)",
+              "url": "https://www.spoonrecords.com/history/can.php"
             }
           ]
         }
@@ -13750,6 +13812,10 @@
             {
               "label": "Can - band history and personnel",
               "url": "https://en.wikipedia.org/wiki/Can_(band)"
+            },
+            {
+              "label": "CAN - official history (Spoon Records)",
+              "url": "https://www.spoonrecords.com/history/can.php"
             }
           ]
         }
@@ -13802,14 +13868,18 @@
       "reasons": [
         {
           "id": "r402",
-          "type": "member",
-          "text": "Performed with Neu!",
+          "type": "touring",
+          "text": "Played live with Neu!",
           "year": "1972",
           "verified": true,
           "sources": [
             {
               "label": "Neu! - band history and personnel",
               "url": "https://en.wikipedia.org/wiki/Neu!"
+            },
+            {
+              "label": "Michael Rother interview - Perfect Sound Forever",
+              "url": "https://www.furious.com/perfect/michaelrother.html"
             }
           ]
         }
@@ -13822,14 +13892,18 @@
       "reasons": [
         {
           "id": "r403",
-          "type": "member",
-          "text": "Performed with Neu!",
+          "type": "touring",
+          "text": "Played live with Neu!",
           "year": "1972",
           "verified": true,
           "sources": [
             {
               "label": "Neu! - band history and personnel",
               "url": "https://en.wikipedia.org/wiki/Neu!"
+            },
+            {
+              "label": "Michael Rother interview - Perfect Sound Forever",
+              "url": "https://www.furious.com/perfect/michaelrother.html"
             }
           ]
         }
@@ -13842,14 +13916,18 @@
       "reasons": [
         {
           "id": "r404",
-          "type": "member",
-          "text": "Performed with Neu!",
+          "type": "collaboration",
+          "text": "Studio drums on Neu! '75",
           "year": "1974-1975",
           "verified": true,
           "sources": [
             {
               "label": "Neu! - band history and personnel",
               "url": "https://en.wikipedia.org/wiki/Neu!"
+            },
+            {
+              "label": "Neu! '75 - album credits",
+              "url": "https://www.discogs.com/release/1181762-Neu-Neu-75"
             }
           ]
         }
@@ -13862,14 +13940,18 @@
       "reasons": [
         {
           "id": "r405",
-          "type": "member",
-          "text": "Performed with Neu!",
+          "type": "collaboration",
+          "text": "Studio drums on Neu! '75",
           "year": "1974-1975",
           "verified": true,
           "sources": [
             {
               "label": "Neu! - band history and personnel",
               "url": "https://en.wikipedia.org/wiki/Neu!"
+            },
+            {
+              "label": "Neu! '75 - album credits",
+              "url": "https://www.discogs.com/release/1181762-Neu-Neu-75"
             }
           ]
         }
@@ -16602,8 +16684,8 @@
       "reasons": [
         {
           "id": "r524",
-          "type": "member",
-          "text": "Performed with Magazine",
+          "type": "touring",
+          "text": "Touring drummer",
           "year": "1978",
           "verified": true,
           "sources": [
@@ -17363,13 +17445,17 @@
         {
           "id": "r562",
           "type": "member",
-          "text": "Performed with The Slits",
-          "year": "1981",
+          "text": "Part-time member",
+          "year": "1980-1981",
           "verified": true,
           "sources": [
             {
               "label": "The Slits - band history and personnel",
               "url": "https://en.wikipedia.org/wiki/The_Slits"
+            },
+            {
+              "label": "When Neneh Cherry met the Slits - Dave Haslam",
+              "url": "https://davehaslam.substack.com/p/when-neneh-cherry-met-the-slits"
             }
           ]
         }
@@ -19114,16 +19200,20 @@
       "reasons": [
         {
           "id": "r649",
-          "type": "member",
-          "text": "Producer and band member",
+          "type": "production",
+          "text": "Producer; credited as a member on VIVIsectVI",
           "verified": true,
           "sources": [
             {
-              "label": "Skinny Puppy - personnel",
-              "url": "https://en.wikipedia.org/wiki/Skinny_Puppy"
+              "label": "Skinny Puppy discography",
+              "url": "https://en.wikipedia.org/wiki/Skinny_Puppy_discography"
+            },
+            {
+              "label": "Skinny Puppy - official label history (Metropolis Records)",
+              "url": "https://metropolis-records.com/artist/skinny-puppy"
             }
           ],
-          "year": "1987-1988"
+          "year": "1984-1993, 1995"
         }
       ]
     },
@@ -19362,14 +19452,18 @@
       "reasons": [
         {
           "id": "r661",
-          "type": "member",
-          "text": "Guitar",
-          "year": "2026-",
+          "type": "touring",
+          "text": "Returning fill-in guitarist",
+          "year": "2026",
           "verified": true,
           "sources": [
             {
-              "label": "Ministry - personnel",
+              "label": "Ministry - personnel (Metal Kingdom)",
               "url": "https://www.metalkingdom.net/band/ministry-880"
+            },
+            {
+              "label": "Ministry 2026 tour review - In The Loop Magazine",
+              "url": "https://beintheloopchicago.com/?p=69391"
             }
           ]
         }
@@ -19840,26 +19934,6 @@
       ]
     },
     {
-      "id": "l652",
-      "source": "londonmay",
-      "target": "ministry",
-      "reasons": [
-        {
-          "id": "r685",
-          "type": "member",
-          "text": "Drums",
-          "year": "2020-2021",
-          "verified": true,
-          "sources": [
-            {
-              "label": "Ministry - personnel",
-              "url": "https://www.metalkingdom.net/band/ministry-880"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "l653",
       "source": "roymayorga",
       "target": "ministry",
@@ -19867,13 +19941,17 @@
         {
           "id": "r686",
           "type": "member",
-          "text": "Drums",
-          "year": "2016-2017, 2021-",
+          "text": "Drums; temporary Ministry break in 2024",
+          "year": "2016-2017, 2021-2024",
           "verified": true,
           "sources": [
             {
-              "label": "Ministry - personnel",
-              "url": "https://www.metalkingdom.net/band/ministry-880"
+              "label": "Ministry - band members and chronology",
+              "url": "https://en.wikipedia.org/wiki/Ministry_(band)"
+            },
+            {
+              "label": "Roy Mayorga says he will return to Ministry - Theprp",
+              "url": "https://www.theprp.com/2024/07/08/news/roy-mayorga-to-take-a-break-from-ministry-in-order-to-tour-with-jerry-cantrell-this-summer/"
             }
           ]
         }
@@ -19888,12 +19966,20 @@
           "id": "r687",
           "type": "member",
           "text": "Guitar",
-          "year": "2014-2015, 2021-",
+          "year": "2014-2015, 2021-2026",
           "verified": true,
           "sources": [
             {
-              "label": "Ministry - personnel",
+              "label": "Ministry - personnel (Metal Kingdom)",
               "url": "https://www.metalkingdom.net/band/ministry-880"
+            },
+            {
+              "label": "Ministry - band members and chronology",
+              "url": "https://en.wikipedia.org/wiki/Ministry_(band)"
+            },
+            {
+              "label": "Complete List Of Ministry Band Members - Classic Rock History",
+              "url": "https://www.classicrockhistory.com/complete-list-of-ministry-band-members/"
             }
           ]
         }
@@ -20046,8 +20132,8 @@
       "reasons": [
         {
           "id": "r695",
-          "type": "collaboration",
-          "text": "Keyboards",
+          "type": "touring",
+          "text": "Touring keyboards",
           "verified": true,
           "sources": [
             {
@@ -20690,22 +20776,22 @@
       "reasons": [
         {
           "id": "r724",
-          "type": "collaboration",
+          "type": "member",
           "text": "Founding member",
           "year": "1980",
           "verified": true,
           "sources": [
             {
-              "label": "Laibach - personnel",
-              "url": "https://www.discogs.com/artist/25404-Laibach"
-            },
-            {
-              "label": "Laibach - Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Laibach"
+              "label": "Laibach early history - KLFM",
+              "url": "https://www.laibach.org/wp-content/uploads/2020/08/Laibach-KLFM.pdf"
             },
             {
               "label": "Laibach - Znanje sveta",
               "url": "https://www.znanjesveta.com/o/Laibach"
+            },
+            {
+              "label": "Laibach official timeline (formation date)",
+              "url": "https://www.laibach.org/timeline/"
             }
           ]
         }
@@ -21391,8 +21477,16 @@
           "verified": true,
           "sources": [
             {
-              "label": "Depeche Mode - touring musicians",
-              "url": "https://www.classicrockhistory.com/complete-list-of-depeche-mode-band-members/"
+              "label": "Depeche Mode - official The Singles Tour archive",
+              "url": "https://archives.depechemode.com/past_tours/singlestour/dates.html"
+            },
+            {
+              "label": "Janet Cooke / Janet Ramus identity - depeche MODE / 101dM",
+              "url": "https://101dm.pl/2021/12/10/o-zespole-grajacym-z-davem-slow-kilka/"
+            },
+            {
+              "label": "Janet Ramus - V&A backing singers profile",
+              "url": "https://www.vam.ac.uk/articles/backing-singers"
             }
           ]
         }
@@ -22046,13 +22140,13 @@
         {
           "id": "r785",
           "type": "touring",
-          "text": "Live percussion",
+          "text": "Live performer",
           "year": "2024",
           "verified": true,
           "sources": [
             {
-              "label": "Nitzer Ebb - personnel",
-              "url": "https://en.wikipedia.org/wiki/Nitzer_Ebb"
+              "label": "Nitzer Ebb and Body of Light electrified Phoenix - Desert Sounds",
+              "url": "https://www.desertsoundsmag.com/post/nitzer-ebb-and-body-of-light-electrified-phoenix-with-synths-nostalgia-and-futuristic-feels"
             }
           ]
         }
