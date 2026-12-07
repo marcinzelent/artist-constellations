@@ -38,6 +38,18 @@
       [
         "cobain",
         "tg"
+      ],
+      [
+        "bowie",
+        "jarboe"
+      ],
+      [
+        "kyuss",
+        "police"
+      ],
+      [
+        "peter",
+        "sting"
       ]
     ]
   },
@@ -1180,6 +1192,1490 @@
         "trip-hop",
         "big-beat",
         "bristol"
+      ]
+    },
+    {
+      "id": "bowie",
+      "name": "David Bowie",
+      "kind": "person",
+      "note": "London singer, songwriter and actor (1947–2016) whose personae and constant reinvention ran from glam rock through soul, the Berlin trilogy and 1990s industrial rock.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "glam-rock",
+        "art-rock",
+        "london"
+      ],
+      "aliases": [
+        "David Robert Jones",
+        "Ziggy Stardust",
+        "The Thin White Duke"
+      ]
+    },
+    {
+      "id": "spiders",
+      "name": "The Spiders from Mars",
+      "kind": "band",
+      "note": "David Bowie's backing band in the early 1970s, built around Mick Ronson, Trevor Bolder and Mick Woodmansey.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "glam-rock"
+      ]
+    },
+    {
+      "id": "tinmachine",
+      "name": "Tin Machine",
+      "kind": "band",
+      "note": "Hard-rock band fronted by David Bowie from 1988 to 1992, with Reeves Gabrels and the Sales brothers.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "hard-rock"
+      ]
+    },
+    {
+      "id": "soundgarden",
+      "name": "Soundgarden",
+      "kind": "band",
+      "note": "Seattle band formed in 1984; with Cornell, Thayil and Cameron, a founding pillar of grunge and 1990s hard rock.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge",
+        "alternative-metal",
+        "seattle"
+      ]
+    },
+    {
+      "id": "aichains",
+      "name": "Alice in Chains",
+      "kind": "band",
+      "note": "Seattle band formed in 1987 by Layne Staley and Jerry Cantrell; dark, harmony-heavy grunge and alt-metal.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge",
+        "alternative-metal",
+        "seattle"
+      ]
+    },
+    {
+      "id": "qotsa",
+      "name": "Queens of the Stone Age",
+      "kind": "band",
+      "note": "Palm Desert band formed in 1996 by Josh Homme after Kyuss, and the best-known product of the desert rock scene.",
+      "scene": "desert-rock",
+      "tags": [
+        "stoner-rock",
+        "desert-rock",
+        "palm-desert"
+      ]
+    },
+    {
+      "id": "kyuss",
+      "name": "Kyuss",
+      "kind": "band",
+      "note": "Palm Desert band (1987–1995) that virtually invented stoner rock with slow, down-tuned desert grooves.",
+      "scene": "desert-rock",
+      "tags": [
+        "stoner-rock",
+        "desert-rock",
+        "palm-desert"
+      ]
+    },
+    {
+      "id": "deftones",
+      "name": "Deftones",
+      "kind": "band",
+      "note": "Sacramento band formed in 1988 around Chino Moreno, Stephen Carpenter and Abe Cunningham; from nu metal to atmospheric art metal.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "alternative-metal",
+        "nu-metal",
+        "sacramento"
+      ]
+    },
+    {
+      "id": "coct",
+      "name": "Cocteau Twins",
+      "kind": "band",
+      "note": "Grangemouth trio (1979–1997) whose shimmering, reverb-drenched sound and Fraser's glossolalia defined dream pop and 4AD.",
+      "scene": "dream-pop",
+      "tags": [
+        "dream-pop",
+        "ethereal-wave",
+        "4ad"
+      ]
+    },
+    {
+      "id": "pil",
+      "name": "Public Image Ltd",
+      "kind": "band",
+      "note": "Post-punk band formed in 1978 by John Lydon with Keith Levene and Jah Wobble after the Sex Pistols.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "dub",
+        "experimental"
+      ],
+      "aliases": [
+        "PiL",
+        "Public Image Limited"
+      ]
+    },
+    {
+      "id": "siouxsie",
+      "name": "Siouxsie and the Banshees",
+      "kind": "band",
+      "note": "London post-punk band (1976–1996, briefly 2002) built around Siouxsie Sioux and Steven Severin; architects of goth.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "gothic-rock",
+        "london"
+      ]
+    },
+    {
+      "id": "peter",
+      "name": "Peter Gabriel",
+      "kind": "person",
+      "note": "English singer, songwriter and producer; co-founder and first lead vocalist of Genesis, then a pioneering solo artist and world-music advocate.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "progressive-rock",
+        "art-rock",
+        "world-music"
+      ],
+      "aliases": [
+        "Peter Brian Gabriel"
+      ]
+    },
+    {
+      "id": "genesis_band",
+      "name": "Genesis",
+      "kind": "band",
+      "note": "English progressive rock band formed in 1967 at Charterhouse School; Peter Gabriel's band before Phil Collins took the microphone.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "progressive-rock",
+        "art-rock"
+      ],
+      "aliases": [
+        "Genesis"
+      ]
+    },
+    {
+      "id": "sting",
+      "name": "Sting",
+      "kind": "person",
+      "note": "Gordon Sumner, the Police's singer, bassist and principal songwriter, and a solo star since 1985.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "new-wave",
+        "pop-rock",
+        "jazz"
+      ],
+      "aliases": [
+        "Gordon Matthew Thomas Sumner",
+        "Gordon Sumner"
+      ]
+    },
+    {
+      "id": "police",
+      "name": "The Police",
+      "kind": "band",
+      "note": "London trio (1977–1984, 2007–2008) of Sting, Andy Summers and Stewart Copeland; new-wave reggae rock.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "new-wave",
+        "reggae-rock",
+        "post-punk"
+      ]
+    },
+    {
+      "id": "stp",
+      "name": "Stone Temple Pilots",
+      "kind": "band",
+      "note": "San Diego band formed in 1989, best known for the DeLeo brothers, drummer Eric Kretz and singer Scott Weiland.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge",
+        "alternative-rock",
+        "san-diego"
+      ],
+      "aliases": [
+        "STP"
+      ]
+    },
+    {
+      "id": "pearljam",
+      "name": "Pearl Jam",
+      "kind": "band",
+      "note": "Seattle band formed in 1990 by Ament, Gossard and McCready with Eddie Vedder; the most enduring commercial force of grunge.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge",
+        "alternative-rock",
+        "seattle"
+      ]
+    },
+    {
+      "id": "mattcameron",
+      "name": "Matt Cameron",
+      "kind": "person",
+      "note": "Soundgarden's drummer from 1986 and Pearl Jam's longest-tenured drummer from 1998 to 2025.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge",
+        "drums"
+      ]
+    },
+    {
+      "id": "joshhomme",
+      "name": "Josh Homme",
+      "kind": "person",
+      "note": "Kyuss guitarist and Queens of the Stone Age founder, and the hub of the Palm Desert scene.",
+      "scene": "desert-rock",
+      "tags": [
+        "stoner-rock",
+        "desert-rock",
+        "guitar"
+      ]
+    },
+    {
+      "id": "mickronson",
+      "name": "Mick Ronson",
+      "kind": "person",
+      "note": "Guitarist, arranger and Bowie sideman whose Ziggy-era riffs shaped glam rock.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "glam-rock"
+      ],
+      "aliases": [
+        "Ronno"
+      ]
+    },
+    {
+      "id": "trevorbolder",
+      "name": "Trevor Bolder",
+      "kind": "person",
+      "note": "Bassist in Bowie's Spiders from Mars who went on to Uriah Heep.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "glam-rock",
+        "hard-rock"
+      ]
+    },
+    {
+      "id": "mickwoodmansey",
+      "name": "Mick Woodmansey",
+      "kind": "person",
+      "note": "Drummer of the Spiders from Mars, later of the 1975–76 touring band under the same name.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "glam-rock"
+      ],
+      "aliases": [
+        "Woody Woodmansey"
+      ]
+    },
+    {
+      "id": "mikegarson",
+      "name": "Mike Garson",
+      "kind": "person",
+      "note": "Pianist and keyboardist central to Bowie's sound from Aladdin Sane onward, and later of Nine Inch Nails' touring band.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "glam-rock",
+        "experimental"
+      ]
+    },
+    {
+      "id": "aynleydunbar",
+      "name": "Aynsley Dunbar",
+      "kind": "person",
+      "note": "Drummer on Bowie's Pin Ups-era Spiders line-up, later of Journey and Jefferson Starship.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "glam-rock",
+        "hard-rock"
+      ]
+    },
+    {
+      "id": "daveblack",
+      "name": "Dave Black",
+      "kind": "person",
+      "note": "Lead guitarist of the 1975–76 Spiders from Mars line-up.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "glam-rock"
+      ]
+    },
+    {
+      "id": "petemcdonald",
+      "name": "Pete McDonald",
+      "kind": "person",
+      "note": "Lead vocalist of the 1975–76 Spiders from Mars line-up.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "glam-rock"
+      ]
+    },
+    {
+      "id": "reevesgabrels",
+      "name": "Reeves Gabrels",
+      "kind": "person",
+      "note": "Guitarist and co-writer in Tin Machine, and Bowie's lead guitarist through the late 1990s.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "experimental",
+        "guitar"
+      ]
+    },
+    {
+      "id": "tonysales",
+      "name": "Tony Fox Sales",
+      "kind": "person",
+      "note": "Bassist in Tin Machine; with brother Hunt a veteran of Iggy Pop's 1977 band.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "hard-rock"
+      ]
+    },
+    {
+      "id": "huntsales",
+      "name": "Hunt Sales",
+      "kind": "person",
+      "note": "Drummer in Tin Machine and a longtime Iggy Pop sideman.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "hard-rock"
+      ]
+    },
+    {
+      "id": "kevinarmstrong",
+      "name": "Kevin Armstrong",
+      "kind": "person",
+      "note": "Guitarist in the Tin Machine line-up and co-writer of the title track of Bowie's Outside.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "glam-rock"
+      ]
+    },
+    {
+      "id": "kimthayil",
+      "name": "Kim Thayil",
+      "kind": "person",
+      "note": "Soundgarden's lead guitarist and a founding member, known for odd tunings and modal riffing.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge",
+        "guitar"
+      ]
+    },
+    {
+      "id": "hiroyamamoto",
+      "name": "Hiro Yamamoto",
+      "kind": "person",
+      "note": "Soundgarden's original bassist on their first albums before leaving in 1989.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge"
+      ]
+    },
+    {
+      "id": "scottsundquist",
+      "name": "Scott Sundquist",
+      "kind": "person",
+      "note": "Soundgarden's second drummer, on the band's early 1980s club-era line-up.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge"
+      ]
+    },
+    {
+      "id": "jasoneverman",
+      "name": "Jason Everman",
+      "kind": "person",
+      "note": "Briefly Soundgarden's bassist, later of Nirvana's Bleach-era touring band.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge"
+      ]
+    },
+    {
+      "id": "benshepherd",
+      "name": "Ben Shepherd",
+      "kind": "person",
+      "note": "Soundgarden's bassist from 1990 onward and a songwriting contributor on the later albums.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge"
+      ]
+    },
+    {
+      "id": "jerrycantrell",
+      "name": "Jerry Cantrell",
+      "kind": "person",
+      "note": "Alice in Chains' co-founder, lead guitarist, principal songwriter and co-vocalist.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge",
+        "guitar"
+      ]
+    },
+    {
+      "id": "seankinney",
+      "name": "Sean Kinney",
+      "kind": "person",
+      "note": "Alice in Chains' drummer and co-founder.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge"
+      ]
+    },
+    {
+      "id": "mikeinez",
+      "name": "Mike Inez",
+      "kind": "person",
+      "note": "Alice in Chains' bassist since 1993, earlier of Ozzy Osbourne's band.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge"
+      ]
+    },
+    {
+      "id": "williamduvall",
+      "name": "William DuVall",
+      "kind": "person",
+      "note": "Alice in Chains' co-lead vocalist since 2006, following Layne Staley.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge",
+        "alternative-metal"
+      ]
+    },
+    {
+      "id": "laynestaley",
+      "name": "Layne Staley",
+      "kind": "person",
+      "note": "Alice in Chains' original co-lead vocalist and co-founder (1987–2002), one of grunge's defining voices.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge"
+      ]
+    },
+    {
+      "id": "mikestarr",
+      "name": "Mike Starr",
+      "kind": "person",
+      "note": "Alice in Chains' original bassist (1987–1993).",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge"
+      ]
+    },
+    {
+      "id": "troyleeuwen",
+      "name": "Troy Van Leeuwen",
+      "kind": "person",
+      "note": "Queens of the Stone Age's guitarist since 2002, earlier of Failure and A Perfect Circle.",
+      "scene": "desert-rock",
+      "tags": [
+        "stoner-rock",
+        "guitar"
+      ]
+    },
+    {
+      "id": "michaelshuman",
+      "name": "Michael Shuman",
+      "kind": "person",
+      "note": "Queens of the Stone Age's bassist since 2007.",
+      "scene": "desert-rock",
+      "tags": [
+        "stoner-rock"
+      ]
+    },
+    {
+      "id": "deanfertita",
+      "name": "Dean Fertita",
+      "kind": "person",
+      "note": "Queens of the Stone Age keyboardist-guitarist since 2007, also of the Dead Weather.",
+      "scene": "desert-rock",
+      "tags": [
+        "stoner-rock"
+      ]
+    },
+    {
+      "id": "jontheodore",
+      "name": "Jon Theodore",
+      "kind": "person",
+      "note": "Queens of the Stone Age's drummer since 2013, earlier of the Mars Volta.",
+      "scene": "desert-rock",
+      "tags": [
+        "stoner-rock"
+      ]
+    },
+    {
+      "id": "alfredohernandez",
+      "name": "Alfredo Hernández",
+      "kind": "person",
+      "note": "Drummer on Kyuss' final album and on Queens of the Stone Age's debut.",
+      "scene": "desert-rock",
+      "tags": [
+        "stoner-rock"
+      ]
+    },
+    {
+      "id": "nickoliveri",
+      "name": "Nick Oliveri",
+      "kind": "person",
+      "note": "Bassist and co-vocalist in Kyuss and then Queens of the Stone Age, later of Mondo Generator.",
+      "scene": "desert-rock",
+      "tags": [
+        "stoner-rock",
+        "punk"
+      ]
+    },
+    {
+      "id": "davecatching",
+      "name": "Dave Catching",
+      "kind": "person",
+      "note": "Guitarist, keyboardist and lap-steel player in Queens of the Stone Age's early 2000s line-up, and a Desert Sessions regular.",
+      "scene": "desert-rock",
+      "tags": [
+        "stoner-rock",
+        "guitar"
+      ]
+    },
+    {
+      "id": "marklanegan",
+      "name": "Mark Lanegan",
+      "kind": "person",
+      "note": "Screaming Trees frontman who sang and co-wrote with Queens of the Stone Age from 2001 to 2005.",
+      "scene": "desert-rock",
+      "tags": [
+        "grunge",
+        "stoner-rock",
+        "seattle"
+      ]
+    },
+    {
+      "id": "genetrautmann",
+      "name": "Gene Trautmann",
+      "kind": "person",
+      "note": "Drummer in Queens of the Stone Age's Rated R-era line-up.",
+      "scene": "desert-rock",
+      "tags": [
+        "stoner-rock"
+      ]
+    },
+    {
+      "id": "joeycastillo",
+      "name": "Joey Castillo",
+      "kind": "person",
+      "note": "Queens of the Stone Age's drummer from 2002 to 2012.",
+      "scene": "desert-rock",
+      "tags": [
+        "stoner-rock"
+      ]
+    },
+    {
+      "id": "alainjohannes",
+      "name": "Alain Johannes",
+      "kind": "person",
+      "note": "Chilean-American multi-instrumentalist and producer of Eleven, Queens of the Stone Age, the Desert Sessions and Chris Cornell's Euphoria Morning.",
+      "scene": "desert-rock",
+      "tags": [
+        "alternative-rock",
+        "production"
+      ]
+    },
+    {
+      "id": "natashashneider",
+      "name": "Natasha Shneider",
+      "kind": "person",
+      "note": "Keyboardist, bassist and singer of Eleven who co-wrote and produced with Chris Cornell and contributed to Queens of the Stone Age.",
+      "scene": "desert-rock",
+      "tags": [
+        "alternative-rock",
+        "production"
+      ]
+    },
+    {
+      "id": "johngarcia",
+      "name": "John Garcia",
+      "kind": "person",
+      "note": "Kyuss' lead vocalist and later frontman of Hermano and Unida.",
+      "scene": "desert-rock",
+      "tags": [
+        "stoner-rock"
+      ]
+    },
+    {
+      "id": "scottreeder",
+      "name": "Scott Reeder",
+      "kind": "person",
+      "note": "Bassist on Kyuss' final two albums, later of the Obsessed and Goatsnake.",
+      "scene": "desert-rock",
+      "tags": [
+        "stoner-rock"
+      ]
+    },
+    {
+      "id": "chriscockrell",
+      "name": "Chris Cockrell",
+      "kind": "person",
+      "note": "Kyuss' original bassist, credited on the Sons of Kyuss EP.",
+      "scene": "desert-rock",
+      "tags": [
+        "stoner-rock"
+      ]
+    },
+    {
+      "id": "brantbjork",
+      "name": "Brant Bjork",
+      "kind": "person",
+      "note": "Kyuss' drummer and key songwriting force, later the Godfather of the desert scene as a solo artist.",
+      "scene": "desert-rock",
+      "tags": [
+        "stoner-rock"
+      ]
+    },
+    {
+      "id": "stephencarpenter",
+      "name": "Stephen Carpenter",
+      "kind": "person",
+      "note": "Deftones' founding guitarist and primary riff writer.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "alternative-metal",
+        "guitar"
+      ]
+    },
+    {
+      "id": "abecunningham",
+      "name": "Abe Cunningham",
+      "kind": "person",
+      "note": "Deftones' founding drummer.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "alternative-metal"
+      ]
+    },
+    {
+      "id": "chinomoreno",
+      "name": "Chino Moreno",
+      "kind": "person",
+      "note": "Deftones' lead vocalist, lyricist and co-founder, later of Crosses and Palms.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "alternative-metal"
+      ]
+    },
+    {
+      "id": "frankdelgado",
+      "name": "Frank Delgado",
+      "kind": "person",
+      "note": "Deftones' turntablist, sampler and keyboardist since 1999.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "alternative-metal",
+        "electronic"
+      ]
+    },
+    {
+      "id": "dominicgarcia",
+      "name": "Dominic Garcia",
+      "kind": "person",
+      "note": "Deftones' original drummer in the band's 1988–1990 line-up.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "alternative-metal"
+      ]
+    },
+    {
+      "id": "chicheng",
+      "name": "Chi Cheng",
+      "kind": "person",
+      "note": "Deftones' bassist from 1990 until his 2008 accident and 2013 death.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "alternative-metal"
+      ]
+    },
+    {
+      "id": "johntaylor",
+      "name": "John Taylor",
+      "kind": "person",
+      "note": "Deftones' bassist during a brief early-1990s spell.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "alternative-metal"
+      ]
+    },
+    {
+      "id": "sergiovega",
+      "name": "Sergio Vega",
+      "kind": "person",
+      "note": "Deftones' bassist from 2008 to 2021, earlier of Quicksand.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "alternative-metal"
+      ]
+    },
+    {
+      "id": "elizabethfraser",
+      "name": "Elizabeth Fraser",
+      "kind": "person",
+      "note": "Cocteau Twins' singer and lyricist, later the voice of Massive Attack's 'Teardrop'.",
+      "scene": "dream-pop",
+      "tags": [
+        "dream-pop",
+        "ethereal-wave"
+      ]
+    },
+    {
+      "id": "robinguthrie",
+      "name": "Robin Guthrie",
+      "kind": "person",
+      "note": "Cocteau Twins' guitarist, producer and sonic architect, later a solo artist and producer.",
+      "scene": "dream-pop",
+      "tags": [
+        "dream-pop",
+        "production"
+      ]
+    },
+    {
+      "id": "simonraymonde",
+      "name": "Simon Raymonde",
+      "kind": "person",
+      "note": "Cocteau Twins' bassist from 1983 and later founder of Bella Union Records.",
+      "scene": "dream-pop",
+      "tags": [
+        "dream-pop"
+      ]
+    },
+    {
+      "id": "willheggie",
+      "name": "Will Heggie",
+      "kind": "person",
+      "note": "Cocteau Twins' original bassist (1979–1983), later of Lowlife.",
+      "scene": "dream-pop",
+      "tags": [
+        "dream-pop"
+      ]
+    },
+    {
+      "id": "johnlydon",
+      "name": "John Lydon",
+      "kind": "person",
+      "note": "PiL's founder and only constant member; as Johnny Rotten he fronted the Sex Pistols.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "punk"
+      ],
+      "aliases": [
+        "Johnny Rotten"
+      ]
+    },
+    {
+      "id": "keithlevene",
+      "name": "Keith Levene",
+      "kind": "person",
+      "note": "PiL's co-founder and guitarist, earlier of the Clash.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "guitar"
+      ]
+    },
+    {
+      "id": "jahwobble",
+      "name": "Jah Wobble",
+      "kind": "person",
+      "note": "PiL's founding bassist, later a prolific solo artist and collaborator.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "dub"
+      ],
+      "aliases": [
+        "John Wardle"
+      ]
+    },
+    {
+      "id": "lucedmonds",
+      "name": "Lu Edmonds",
+      "kind": "person",
+      "note": "PiL guitarist in the late 1980s and again from 2009.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk"
+      ]
+    },
+    {
+      "id": "scottfirth",
+      "name": "Scott Firth",
+      "kind": "person",
+      "note": "PiL's bassist since the 2009 reunion.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk"
+      ]
+    },
+    {
+      "id": "markroberts",
+      "name": "Mark Roberts",
+      "kind": "person",
+      "note": "PiL's drummer from 2025.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk"
+      ]
+    },
+    {
+      "id": "jeannettelee",
+      "name": "Jeannette Lee",
+      "kind": "person",
+      "note": "PiL's sometime manager and performer, later co-owner of Rough Trade Records.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk"
+      ]
+    },
+    {
+      "id": "jimwalker",
+      "name": "Jim Walker",
+      "kind": "person",
+      "note": "PiL's original drummer (1978–1979).",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk"
+      ]
+    },
+    {
+      "id": "vivianjackson",
+      "name": "Vivian Jackson",
+      "kind": "person",
+      "note": "One of PiL's short-tenure drummers in the early 1980s.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk"
+      ]
+    },
+    {
+      "id": "davidhumphrey",
+      "name": "David Humphrey",
+      "kind": "person",
+      "note": "PiL's guitarist briefly during the early 1980s.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk"
+      ]
+    },
+    {
+      "id": "richarddudanski",
+      "name": "Richard Dudanski",
+      "kind": "person",
+      "note": "Drummer for PiL and earlier the 101ers.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk"
+      ]
+    },
+    {
+      "id": "karlburns",
+      "name": "Karl Burns",
+      "kind": "person",
+      "note": "Drummer in the Fall who also played with PiL.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk"
+      ]
+    },
+    {
+      "id": "martinatkins",
+      "name": "Martin Atkins",
+      "kind": "person",
+      "note": "PiL's drummer in the mid-1980s, later of Ministry and Pigface.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "industrial"
+      ]
+    },
+    {
+      "id": "kenlockie",
+      "name": "Ken Lockie",
+      "kind": "person",
+      "note": "PiL's vocalist in the 1983–84 Commercial Zone-era line-up, also of the Cowboys International.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk"
+      ]
+    },
+    {
+      "id": "stevenew",
+      "name": "Steve New",
+      "kind": "person",
+      "note": "Guitarist in PiL's early-1980s line-up, credited as Stella Nova on The Flowers of Romance.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk"
+      ],
+      "aliases": [
+        "Stella Nova"
+      ]
+    },
+    {
+      "id": "petejones",
+      "name": "Pete Jones",
+      "kind": "person",
+      "note": "PiL's guitarist on the mid-1980s albums.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk"
+      ]
+    },
+    {
+      "id": "johnmcgeoch",
+      "name": "John McGeoch",
+      "kind": "person",
+      "note": "Guitarist for Magazine, Siouxsie and the Banshees and then PiL from 1986 to 1992.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "guitar"
+      ]
+    },
+    {
+      "id": "brucesmith",
+      "name": "Bruce Smith",
+      "kind": "person",
+      "note": "PiL's drummer through the mid-1980s, later of the Pop Group.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk"
+      ]
+    },
+    {
+      "id": "allandias",
+      "name": "Allan Dias",
+      "kind": "person",
+      "note": "PiL's bassist in the late 1980s and early 1990s.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk"
+      ]
+    },
+    {
+      "id": "russellwebb",
+      "name": "Russell Webb",
+      "kind": "person",
+      "note": "Bassist in the Skids who joined PiL for the 1992 album That What Is Not.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk"
+      ]
+    },
+    {
+      "id": "siouxsiesioux",
+      "name": "Siouxsie Sioux",
+      "kind": "person",
+      "note": "Siouxsie and the Banshees' singer, lyricist and bandleader; later of the Creatures.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "gothic-rock"
+      ],
+      "aliases": [
+        "Susan Ballion"
+      ]
+    },
+    {
+      "id": "stevenseverin",
+      "name": "Steven Severin",
+      "kind": "person",
+      "note": "The Banshees' co-founder and bassist, co-writer of most of their catalogue.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "gothic-rock"
+      ]
+    },
+    {
+      "id": "marcopirroni",
+      "name": "Marco Pirroni",
+      "kind": "person",
+      "note": "Banshees guitarist at their first shows, later of Adam and the Ants.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk"
+      ]
+    },
+    {
+      "id": "sidvicious",
+      "name": "Sid Vicious",
+      "kind": "person",
+      "note": "Banshees' early drummer, later of the Sex Pistols.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "punk"
+      ]
+    },
+    {
+      "id": "kennymorris",
+      "name": "Kenny Morris",
+      "kind": "person",
+      "note": "The Banshees' drummer on the first two albums.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk"
+      ]
+    },
+    {
+      "id": "peterfenton",
+      "name": "Peter Fenton",
+      "kind": "person",
+      "note": "The Banshees' guitarist in their earliest line-up.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk"
+      ]
+    },
+    {
+      "id": "johnmckay",
+      "name": "John McKay",
+      "kind": "person",
+      "note": "The Banshees' guitarist on Kaleidoscope and Juju.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "guitar"
+      ]
+    },
+    {
+      "id": "budgie",
+      "name": "Budgie",
+      "kind": "person",
+      "note": "The Banshees' drummer from 1979 to 1996; later of the Creatures.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "gothic-rock"
+      ],
+      "aliases": [
+        "Peter Edward Clarke"
+      ]
+    },
+    {
+      "id": "johncarruthers",
+      "name": "John Valentine Carruthers",
+      "kind": "person",
+      "note": "The Banshees' guitarist in the mid-1980s.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "guitar"
+      ]
+    },
+    {
+      "id": "martinmccarrick",
+      "name": "Martin McCarrick",
+      "kind": "person",
+      "note": "The Banshees' multi-instrumentalist from 1987, also of This Mortal Coil.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk"
+      ]
+    },
+    {
+      "id": "jonklein",
+      "name": "Jon Klein",
+      "kind": "person",
+      "note": "The Banshees' guitarist from 1987 to 1993.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "guitar"
+      ]
+    },
+    {
+      "id": "knoxchandler",
+      "name": "Knox Chandler",
+      "kind": "person",
+      "note": "The Banshees' guitarist on the 2002 Seven Year Itch tour.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "guitar"
+      ]
+    },
+    {
+      "id": "tonybanks",
+      "name": "Tony Banks",
+      "kind": "person",
+      "note": "Genesis' keyboardist, co-founder and principal composer.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "progressive-rock",
+        "keyboards"
+      ]
+    },
+    {
+      "id": "mikerutherford",
+      "name": "Mike Rutherford",
+      "kind": "person",
+      "note": "Genesis' bassist and guitarist, co-founder, later of Mike and the Mechanics.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "progressive-rock"
+      ]
+    },
+    {
+      "id": "philcollins",
+      "name": "Phil Collins",
+      "kind": "person",
+      "note": "Genesis' drummer from 1970 and lead singer from 1975, and a huge solo star.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "progressive-rock",
+        "pop"
+      ]
+    },
+    {
+      "id": "anthonyphillips",
+      "name": "Anthony Phillips",
+      "kind": "person",
+      "note": "Genesis' original guitarist on Trespass, later a prolific solo and library-music artist.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "progressive-rock",
+        "guitar"
+      ]
+    },
+    {
+      "id": "chrisstewart",
+      "name": "Chris Stewart",
+      "kind": "person",
+      "note": "Genesis' original drummer who played on their first recordings.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "progressive-rock"
+      ]
+    },
+    {
+      "id": "johnsilver",
+      "name": "John Silver",
+      "kind": "person",
+      "note": "Genesis' drummer on Trespass.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "progressive-rock"
+      ]
+    },
+    {
+      "id": "johnmayhew",
+      "name": "John Mayhew",
+      "kind": "person",
+      "note": "Genesis' drummer during the 1970 tour behind Trespass.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "progressive-rock"
+      ]
+    },
+    {
+      "id": "mickbarnard",
+      "name": "Mick Barnard",
+      "kind": "person",
+      "note": "Genesis' guitarist during the 1970 tour, briefly before Steve Hackett.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "progressive-rock"
+      ]
+    },
+    {
+      "id": "stevehackett",
+      "name": "Steve Hackett",
+      "kind": "person",
+      "note": "Genesis' guitarist from 1971 to 1977, later a solo progressive-rock mainstay.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "progressive-rock",
+        "guitar"
+      ]
+    },
+    {
+      "id": "raywilson",
+      "name": "Ray Wilson",
+      "kind": "person",
+      "note": "Genesis' lead singer on the 1997 album Calling All Stations.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "progressive-rock"
+      ]
+    },
+    {
+      "id": "andysummers",
+      "name": "Andy Summers",
+      "kind": "person",
+      "note": "The Police's guitarist, and earlier a journeyman of Soft Machine and the Animals.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "new-wave",
+        "guitar"
+      ]
+    },
+    {
+      "id": "stewartcopeland",
+      "name": "Stewart Copeland",
+      "kind": "person",
+      "note": "The Police's drummer and co-founder, later a composer and film-score writer.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "new-wave",
+        "drums"
+      ]
+    },
+    {
+      "id": "henrypadovani",
+      "name": "Henry Padovani",
+      "kind": "person",
+      "note": "The Police's original guitarist, before Andy Summers joined.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "new-wave",
+        "guitar"
+      ]
+    },
+    {
+      "id": "robertdeleo",
+      "name": "Robert DeLeo",
+      "kind": "person",
+      "note": "Stone Temple Pilots' bassist and co-founder, co-writer of most of their songs.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge"
+      ]
+    },
+    {
+      "id": "ericretz",
+      "name": "Eric Kretz",
+      "kind": "person",
+      "note": "Stone Temple Pilots' drummer and co-founder.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge"
+      ]
+    },
+    {
+      "id": "deandeleo",
+      "name": "Dean DeLeo",
+      "kind": "person",
+      "note": "Stone Temple Pilots' lead guitarist and co-founder.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge",
+        "guitar"
+      ]
+    },
+    {
+      "id": "jeffgutt",
+      "name": "Jeff Gutt",
+      "kind": "person",
+      "note": "Stone Temple Pilots' lead singer since 2017.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge"
+      ]
+    },
+    {
+      "id": "scottweiland",
+      "name": "Scott Weiland",
+      "kind": "person",
+      "note": "Stone Temple Pilots' original singer and lyricist, later of Velvet Revolver.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge"
+      ]
+    },
+    {
+      "id": "chesterbennington",
+      "name": "Chester Bennington",
+      "kind": "person",
+      "note": "Stone Temple Pilots' lead singer from 2013 to 2015, and Linkin Park's singer.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge",
+        "alternative-rock"
+      ]
+    },
+    {
+      "id": "jeffament",
+      "name": "Jeff Ament",
+      "kind": "person",
+      "note": "Pearl Jam's bassist and co-founder, earlier of Green River and Mother Love Bone.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge"
+      ]
+    },
+    {
+      "id": "stonegossard",
+      "name": "Stone Gossard",
+      "kind": "person",
+      "note": "Pearl Jam's rhythm guitarist and co-founder, earlier of Green River and Mother Love Bone.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge",
+        "guitar"
+      ]
+    },
+    {
+      "id": "mikemccready",
+      "name": "Mike McCready",
+      "kind": "person",
+      "note": "Pearl Jam's lead guitarist from their first line-up.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge",
+        "guitar"
+      ]
+    },
+    {
+      "id": "eddievedder",
+      "name": "Eddie Vedder",
+      "kind": "person",
+      "note": "Pearl Jam's singer, lyricist and guitarist, and later a solo artist and soundtrack writer.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge"
+      ]
+    },
+    {
+      "id": "davekrusen",
+      "name": "Dave Krusen",
+      "kind": "person",
+      "note": "Pearl Jam's drummer on Ten (1991).",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge"
+      ]
+    },
+    {
+      "id": "mattchamberlain",
+      "name": "Matt Chamberlain",
+      "kind": "person",
+      "note": "Pearl Jam's drummer in 1991, later a session musician for David Bowie and others.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge",
+        "drums"
+      ]
+    },
+    {
+      "id": "daveabbruzzese",
+      "name": "Dave Abbruzzese",
+      "kind": "person",
+      "note": "Pearl Jam's drummer from 1991 to 1994.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge"
+      ]
+    },
+    {
+      "id": "jackirons",
+      "name": "Jack Irons",
+      "kind": "person",
+      "note": "Pearl Jam's drummer from 1994 to 1998; earlier the founding drummer of the Red Hot Chili Peppers and of Eleven.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge",
+        "drums"
+      ]
+    },
+    {
+      "id": "eleven",
+      "name": "Eleven",
+      "kind": "band",
+      "note": "Los Angeles band formed in 1990 by Alain Johannes, Natasha Shneider and Jack Irons, and an occasional Josh Homme collaborator.",
+      "scene": "desert-rock",
+      "tags": [
+        "alternative-rock"
+      ]
+    },
+    {
+      "id": "markarm",
+      "name": "Mark Arm",
+      "kind": "person",
+      "note": "Green River and Mudhoney singer, the other half of the 1987 Green River split with Ament and Gossard.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge"
+      ]
+    },
+    {
+      "id": "andrewwood",
+      "name": "Andrew Wood",
+      "kind": "person",
+      "note": "Malfunkshun and Mother Love Bone singer whose 1990 death led directly to Pearl Jam's formation.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge"
+      ]
+    },
+    {
+      "id": "madseason",
+      "name": "Mad Season",
+      "kind": "band",
+      "scene": "seattle-grunge",
+      "note": "Seattle supergroup formed in 1994 by members of Pearl Jam, Alice in Chains and Screaming Trees; one album, Above.",
+      "tags": [
+        "grunge",
+        "supergroup",
+        "seattle"
+      ]
+    },
+    {
+      "id": "barrettmartin",
+      "name": "Barrett Martin",
+      "kind": "person",
+      "scene": "seattle-grunge",
+      "note": "Screaming Trees drummer who co-founded Mad Season, later a producer and ethnomusicologist.",
+      "tags": [
+        "grunge",
+        "drums"
+      ]
+    },
+    {
+      "id": "johnbakersaunders",
+      "name": "John Baker Saunders",
+      "kind": "person",
+      "scene": "seattle-grunge",
+      "note": "Bassist who co-founded Mad Season after meeting Mike McCready in rehab; died in 1999.",
+      "tags": [
+        "grunge"
+      ]
+    },
+    {
+      "id": "brendano",
+      "name": "Brendan O'Brien",
+      "kind": "person",
+      "scene": "seattle-grunge",
+      "note": "Atlanta producer and engineer behind Core, Vs., Vitalogy and the Superunknown mixes, and a defining studio voice of 1990s rock.",
+      "tags": [
+        "production"
+      ],
+      "aliases": [
+        "Brendan O'Brien (producer)"
+      ]
+    },
+    {
+      "id": "hughpadgham",
+      "name": "Hugh Padgham",
+      "kind": "person",
+      "scene": "prog-art-rock",
+      "note": "English engineer and producer who helped invent the gated-reverb drum sound on Gabriel's third album, then defined the Police and Genesis sound.",
+      "tags": [
+        "production"
       ]
     }
   ],
@@ -5016,6 +6512,3430 @@
           ]
         }
       ]
+    },
+    {
+      "id": "l159",
+      "source": "mickronson",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r192",
+          "type": "member",
+          "text": "Lead guitarist and arranger on Hunky Dory, Ziggy Stardust and Aladdin Sane",
+          "year": "1970–1973",
+          "verified": true,
+          "sources": [
+            {
+              "label": "List of David Bowie band members — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_David_Bowie_band_members"
+            },
+            {
+              "label": "David Bowie — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/David_Bowie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l160",
+      "source": "trevorbolder",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r193",
+          "type": "member",
+          "text": "Bassist on the Ziggy Stardust era and the 1975–76 touring line-up",
+          "year": "1970–1973, 1975–1976",
+          "verified": true,
+          "sources": [
+            {
+              "label": "List of David Bowie band members — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_David_Bowie_band_members"
+            },
+            {
+              "label": "David Bowie — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/David_Bowie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l161",
+      "source": "mickwoodmansey",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r194",
+          "type": "member",
+          "text": "Drummer on the Ziggy Stardust era and the 1975–76 touring line-up",
+          "year": "1970–1973, 1975–1976",
+          "verified": true,
+          "sources": [
+            {
+              "label": "List of David Bowie band members — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_David_Bowie_band_members"
+            },
+            {
+              "label": "David Bowie — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/David_Bowie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l164",
+      "source": "mikegarson",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r197",
+          "type": "member",
+          "text": "Pianist and keyboardist from Aladdin Sane onward and a member of Tin Machine's touring band",
+          "year": "1972–1973, 1975–1976",
+          "verified": true,
+          "sources": [
+            {
+              "label": "List of David Bowie band members — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_David_Bowie_band_members"
+            },
+            {
+              "label": "David Bowie — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/David_Bowie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l165",
+      "source": "aynleydunbar",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r198",
+          "type": "member",
+          "text": "Drummer on the Pin Ups and Diamond Dogs-era Spiders line-up",
+          "year": "1973–1974",
+          "verified": true,
+          "sources": [
+            {
+              "label": "List of David Bowie band members — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_David_Bowie_band_members"
+            },
+            {
+              "label": "David Bowie — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/David_Bowie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l166",
+      "source": "daveblack",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r199",
+          "type": "member",
+          "text": "Lead guitarist of the 1975–76 Spiders from Mars line-up",
+          "year": "1975–1976",
+          "verified": true,
+          "sources": [
+            {
+              "label": "List of David Bowie band members — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_David_Bowie_band_members"
+            },
+            {
+              "label": "David Bowie — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/David_Bowie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l167",
+      "source": "petemcdonald",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r200",
+          "type": "member",
+          "text": "Lead vocalist of the 1975–76 Spiders from Mars line-up",
+          "year": "1975–1976",
+          "verified": true,
+          "sources": [
+            {
+              "label": "List of David Bowie band members — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_David_Bowie_band_members"
+            },
+            {
+              "label": "David Bowie — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/David_Bowie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l168",
+      "source": "reevesgabrels",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r201",
+          "type": "member",
+          "text": "Guitarist and co-writer in Tin Machine, and Bowie's lead guitarist through the late 1990s",
+          "year": "1988–1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "List of David Bowie band members — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_David_Bowie_band_members"
+            },
+            {
+              "label": "David Bowie — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/David_Bowie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l169",
+      "source": "tonysales",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r202",
+          "type": "member",
+          "text": "Bassist and vocalist in Tin Machine",
+          "year": "1988–1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "List of David Bowie band members — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_David_Bowie_band_members"
+            },
+            {
+              "label": "David Bowie — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/David_Bowie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l170",
+      "source": "huntsales",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r203",
+          "type": "member",
+          "text": "Drummer and vocalist in Tin Machine",
+          "year": "1988–1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "List of David Bowie band members — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_David_Bowie_band_members"
+            },
+            {
+              "label": "David Bowie — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/David_Bowie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l171",
+      "source": "kevinarmstrong",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r204",
+          "type": "member",
+          "text": "Guitarist in the Tin Machine line-up and co-writer of the Outside title track",
+          "year": "1988–1989",
+          "verified": true,
+          "sources": [
+            {
+              "label": "List of David Bowie band members — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_David_Bowie_band_members"
+            },
+            {
+              "label": "David Bowie — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/David_Bowie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l172",
+      "source": "mickronson",
+      "target": "spiders",
+      "reasons": [
+        {
+          "id": "r205",
+          "type": "member",
+          "text": "Lead guitarist and string arranger in the primary 1970–73 line-up",
+          "year": "1970–1973",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Spiders from Mars — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Spiders_from_Mars"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l173",
+      "source": "trevorbolder",
+      "target": "spiders",
+      "reasons": [
+        {
+          "id": "r206",
+          "type": "member",
+          "text": "Bassist in the primary line-up and again in the 1975–76 band",
+          "year": "1970–1973, 1975–1976",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Spiders from Mars — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Spiders_from_Mars"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l174",
+      "source": "mickwoodmansey",
+      "target": "spiders",
+      "reasons": [
+        {
+          "id": "r207",
+          "type": "member",
+          "text": "Drummer in the primary line-up and again in the 1975–76 band",
+          "year": "1970–1973, 1975–1976",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Spiders from Mars — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Spiders_from_Mars"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l175",
+      "source": "mikegarson",
+      "target": "spiders",
+      "reasons": [
+        {
+          "id": "r208",
+          "type": "member",
+          "text": "Keyboardist on the 1972–73 and 1975–76 versions of the band",
+          "year": "1972–1973, 1975–1976",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Spiders from Mars — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Spiders_from_Mars"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l176",
+      "source": "aynleydunbar",
+      "target": "spiders",
+      "reasons": [
+        {
+          "id": "r209",
+          "type": "member",
+          "text": "Drummer after Woodmansey left, on Pin Ups and Diamond Dogs",
+          "year": "1973–1974",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Spiders from Mars — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Spiders_from_Mars"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l177",
+      "source": "daveblack",
+      "target": "spiders",
+      "reasons": [
+        {
+          "id": "r210",
+          "type": "member",
+          "text": "Lead guitarist of the 1975–76 line-up",
+          "year": "1975–1976",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Spiders from Mars — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Spiders_from_Mars"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l178",
+      "source": "petemcdonald",
+      "target": "spiders",
+      "reasons": [
+        {
+          "id": "r211",
+          "type": "member",
+          "text": "Lead vocalist of the 1975–76 line-up",
+          "year": "1975–1976",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Spiders from Mars — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Spiders_from_Mars"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l179",
+      "source": "reevesgabrels",
+      "target": "tinmachine",
+      "reasons": [
+        {
+          "id": "r212",
+          "type": "member",
+          "text": "Guitarist and co-writer",
+          "year": "1988–1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Tin Machine — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tin_Machine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l180",
+      "source": "tonysales",
+      "target": "tinmachine",
+      "reasons": [
+        {
+          "id": "r213",
+          "type": "member",
+          "text": "Bassist and vocalist",
+          "year": "1988–1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Tin Machine — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tin_Machine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l181",
+      "source": "huntsales",
+      "target": "tinmachine",
+      "reasons": [
+        {
+          "id": "r214",
+          "type": "member",
+          "text": "Drummer and vocalist",
+          "year": "1988–1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Tin Machine — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tin_Machine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l182",
+      "source": "kevinarmstrong",
+      "target": "tinmachine",
+      "reasons": [
+        {
+          "id": "r215",
+          "type": "member",
+          "text": "Additional guitar and keyboards on the first two albums and first tour",
+          "year": "1988–1989",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Tin Machine — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tin_Machine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l183",
+      "source": "mikegarson",
+      "target": "tinmachine",
+      "reasons": [
+        {
+          "id": "r216",
+          "type": "member",
+          "text": "Toured as the band's keyboardist",
+          "year": "1991–1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Tin Machine — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tin_Machine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l184",
+      "source": "kimthayil",
+      "target": "soundgarden",
+      "reasons": [
+        {
+          "id": "r217",
+          "type": "member",
+          "text": "Co-founder and lead guitarist",
+          "year": "1984–1997, 2010–2017",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Soundgarden — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Soundgarden"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l185",
+      "source": "hiroyamamoto",
+      "target": "soundgarden",
+      "reasons": [
+        {
+          "id": "r218",
+          "type": "member",
+          "text": "Original bassist on the early EPs and Ultramega OK",
+          "year": "1984–1989",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Soundgarden — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Soundgarden"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l186",
+      "source": "scottsundquist",
+      "target": "soundgarden",
+      "reasons": [
+        {
+          "id": "r219",
+          "type": "member",
+          "text": "Second drummer in the band's early 1980s line-up",
+          "year": "1985–1986",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Soundgarden — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Soundgarden"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l187",
+      "source": "jasoneverman",
+      "target": "soundgarden",
+      "reasons": [
+        {
+          "id": "r220",
+          "type": "member",
+          "text": "Bassist for a short spell in 1989",
+          "year": "1989",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Soundgarden — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Soundgarden"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l188",
+      "source": "benshepherd",
+      "target": "soundgarden",
+      "reasons": [
+        {
+          "id": "r221",
+          "type": "member",
+          "text": "Bassist from 1990 onward",
+          "year": "1990–1997, 2010–2017",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Soundgarden — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Soundgarden"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l189",
+      "source": "mattcameron",
+      "target": "soundgarden",
+      "reasons": [
+        {
+          "id": "r222",
+          "type": "member",
+          "text": "Drummer from 1986 to 1997, and again after the 2010 reunion",
+          "year": "1986–1997, 2010–2017",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Soundgarden — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Soundgarden"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l190",
+      "source": "jerrycantrell",
+      "target": "aichains",
+      "reasons": [
+        {
+          "id": "r223",
+          "type": "member",
+          "text": "Co-founder, lead guitarist and co-vocalist",
+          "year": "1987–2002, 2005–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Alice in Chains — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Alice_in_Chains"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l191",
+      "source": "laynestaley",
+      "target": "aichains",
+      "reasons": [
+        {
+          "id": "r224",
+          "type": "member",
+          "text": "Co-founder and co-lead vocalist",
+          "year": "1987–2002",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Alice in Chains — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Alice_in_Chains"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l192",
+      "source": "seankinney",
+      "target": "aichains",
+      "reasons": [
+        {
+          "id": "r225",
+          "type": "member",
+          "text": "Co-founder and drummer",
+          "year": "1987–2002, 2005–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Alice in Chains — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Alice_in_Chains"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l193",
+      "source": "mikestarr",
+      "target": "aichains",
+      "reasons": [
+        {
+          "id": "r226",
+          "type": "member",
+          "text": "Original bassist",
+          "year": "1987–1993",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Alice in Chains — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Alice_in_Chains"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l194",
+      "source": "mikeinez",
+      "target": "aichains",
+      "reasons": [
+        {
+          "id": "r227",
+          "type": "member",
+          "text": "Bassist from 1993",
+          "year": "1993–2002, 2005–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Alice in Chains — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Alice_in_Chains"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l195",
+      "source": "williamduvall",
+      "target": "aichains",
+      "reasons": [
+        {
+          "id": "r228",
+          "type": "member",
+          "text": "Co-lead vocalist from 2006",
+          "year": "2006–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Alice in Chains — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Alice_in_Chains"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l196",
+      "source": "joshhomme",
+      "target": "qotsa",
+      "reasons": [
+        {
+          "id": "r229",
+          "type": "member",
+          "text": "Founder, singer, guitarist and the only constant member",
+          "year": "1996–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Queens of the Stone Age — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Queens_of_the_Stone_Age"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l197",
+      "source": "alfredohernandez",
+      "target": "qotsa",
+      "reasons": [
+        {
+          "id": "r230",
+          "type": "member",
+          "text": "Drummer on the debut album",
+          "year": "1996–1997",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Queens of the Stone Age — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Queens_of_the_Stone_Age"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l198",
+      "source": "nickoliveri",
+      "target": "qotsa",
+      "reasons": [
+        {
+          "id": "r231",
+          "type": "member",
+          "text": "Bassist and co-lead vocalist",
+          "year": "1998–2004",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Queens of the Stone Age — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Queens_of_the_Stone_Age"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l199",
+      "source": "davecatching",
+      "target": "qotsa",
+      "reasons": [
+        {
+          "id": "r232",
+          "type": "member",
+          "text": "Guitarist, keyboardist and lap-steel player",
+          "year": "1998–2000",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Queens of the Stone Age — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Queens_of_the_Stone_Age"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l200",
+      "source": "marklanegan",
+      "target": "qotsa",
+      "reasons": [
+        {
+          "id": "r233",
+          "type": "member",
+          "text": "Guest vocalist who became a full member",
+          "year": "2001–2005",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Queens of the Stone Age — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Queens_of_the_Stone_Age"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l201",
+      "source": "genetrautmann",
+      "target": "qotsa",
+      "reasons": [
+        {
+          "id": "r234",
+          "type": "member",
+          "text": "Drummer on the Rated R era",
+          "year": "1999–2001",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Queens of the Stone Age — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Queens_of_the_Stone_Age"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l202",
+      "source": "grohl",
+      "target": "qotsa",
+      "reasons": [
+        {
+          "id": "r235",
+          "type": "member",
+          "text": "Drummer on Songs for the Deaf",
+          "year": "2002",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Queens of the Stone Age — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Queens_of_the_Stone_Age"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l203",
+      "source": "joeycastillo",
+      "target": "qotsa",
+      "reasons": [
+        {
+          "id": "r236",
+          "type": "member",
+          "text": "Drummer",
+          "year": "2002–2012",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Queens of the Stone Age — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Queens_of_the_Stone_Age"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l204",
+      "source": "alainjohannes",
+      "target": "qotsa",
+      "reasons": [
+        {
+          "id": "r237",
+          "type": "member",
+          "text": "Multi-instrumentalist and co-writer",
+          "year": "2005–2006",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Queens of the Stone Age — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Queens_of_the_Stone_Age"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l205",
+      "source": "natashashneider",
+      "target": "qotsa",
+      "reasons": [
+        {
+          "id": "r238",
+          "type": "member",
+          "text": "Keyboards and vocals",
+          "year": "2005–2006",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Queens of the Stone Age — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Queens_of_the_Stone_Age"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l206",
+      "source": "troyleeuwen",
+      "target": "qotsa",
+      "reasons": [
+        {
+          "id": "r239",
+          "type": "member",
+          "text": "Guitarist, lap-steel and keyboard player",
+          "year": "2002–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Queens of the Stone Age — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Queens_of_the_Stone_Age"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l207",
+      "source": "michaelshuman",
+      "target": "qotsa",
+      "reasons": [
+        {
+          "id": "r240",
+          "type": "member",
+          "text": "Bassist",
+          "year": "2007–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Queens of the Stone Age — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Queens_of_the_Stone_Age"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l208",
+      "source": "deanfertita",
+      "target": "qotsa",
+      "reasons": [
+        {
+          "id": "r241",
+          "type": "member",
+          "text": "Keyboardist and guitarist",
+          "year": "2007–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Queens of the Stone Age — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Queens_of_the_Stone_Age"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l209",
+      "source": "jontheodore",
+      "target": "qotsa",
+      "reasons": [
+        {
+          "id": "r242",
+          "type": "member",
+          "text": "Drummer",
+          "year": "2013–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Queens of the Stone Age — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Queens_of_the_Stone_Age"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l210",
+      "source": "joshhomme",
+      "target": "kyuss",
+      "reasons": [
+        {
+          "id": "r243",
+          "type": "member",
+          "text": "Guitarist and co-founder",
+          "year": "1987–1995",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Kyuss — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kyuss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l211",
+      "source": "johngarcia",
+      "target": "kyuss",
+      "reasons": [
+        {
+          "id": "r244",
+          "type": "member",
+          "text": "Lead vocalist and co-founder",
+          "year": "1987–1995",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Kyuss — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kyuss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l212",
+      "source": "brantbjork",
+      "target": "kyuss",
+      "reasons": [
+        {
+          "id": "r245",
+          "type": "member",
+          "text": "Drummer and principal songwriter",
+          "year": "1988–1994",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Kyuss — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kyuss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l213",
+      "source": "chriscockrell",
+      "target": "kyuss",
+      "reasons": [
+        {
+          "id": "r246",
+          "type": "member",
+          "text": "Original bassist on the Sons of Kyuss EP",
+          "year": "1988–1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Kyuss — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kyuss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l214",
+      "source": "nickoliveri",
+      "target": "kyuss",
+      "reasons": [
+        {
+          "id": "r247",
+          "type": "member",
+          "text": "Bassist",
+          "year": "1991–1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Kyuss — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kyuss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l215",
+      "source": "scottreeder",
+      "target": "kyuss",
+      "reasons": [
+        {
+          "id": "r248",
+          "type": "member",
+          "text": "Bassist on the final two albums",
+          "year": "1992–1995",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Kyuss — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kyuss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l216",
+      "source": "alfredohernandez",
+      "target": "kyuss",
+      "reasons": [
+        {
+          "id": "r249",
+          "type": "member",
+          "text": "Drummer on the final album ...And the Circus Leaves Town",
+          "year": "1994–1995",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Kyuss — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kyuss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l217",
+      "source": "chinomoreno",
+      "target": "deftones",
+      "reasons": [
+        {
+          "id": "r250",
+          "type": "member",
+          "text": "Co-founder and lead vocalist",
+          "year": "1988–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Deftones — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Deftones"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l218",
+      "source": "stephencarpenter",
+      "target": "deftones",
+      "reasons": [
+        {
+          "id": "r251",
+          "type": "member",
+          "text": "Co-founder and lead guitarist",
+          "year": "1988–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Deftones — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Deftones"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l219",
+      "source": "abecunningham",
+      "target": "deftones",
+      "reasons": [
+        {
+          "id": "r252",
+          "type": "member",
+          "text": "Co-founder and drummer",
+          "year": "1988–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Deftones — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Deftones"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l220",
+      "source": "dominicgarcia",
+      "target": "deftones",
+      "reasons": [
+        {
+          "id": "r253",
+          "type": "member",
+          "text": "Original drummer",
+          "year": "1988–1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Deftones — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Deftones"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l221",
+      "source": "chicheng",
+      "target": "deftones",
+      "reasons": [
+        {
+          "id": "r254",
+          "type": "member",
+          "text": "Bassist from 1990 until his 2008 accident",
+          "year": "1990–2008",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Deftones — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Deftones"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l222",
+      "source": "johntaylor",
+      "target": "deftones",
+      "reasons": [
+        {
+          "id": "r255",
+          "type": "member",
+          "text": "Bassist during a brief early-1990s spell",
+          "year": "early 1990s",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Deftones — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Deftones"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l223",
+      "source": "sergiovega",
+      "target": "deftones",
+      "reasons": [
+        {
+          "id": "r256",
+          "type": "member",
+          "text": "Bassist",
+          "year": "2008–2021",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Deftones — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Deftones"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l224",
+      "source": "frankdelgado",
+      "target": "deftones",
+      "reasons": [
+        {
+          "id": "r257",
+          "type": "member",
+          "text": "Turntablist, sampler and keyboardist",
+          "year": "1999–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Deftones — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Deftones"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l225",
+      "source": "elizabethfraser",
+      "target": "coct",
+      "reasons": [
+        {
+          "id": "r258",
+          "type": "member",
+          "text": "Singer and lyricist",
+          "year": "1979–1997",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Cocteau Twins — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Cocteau_Twins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l226",
+      "source": "robinguthrie",
+      "target": "coct",
+      "reasons": [
+        {
+          "id": "r259",
+          "type": "member",
+          "text": "Guitarist, producer and co-founder",
+          "year": "1979–1997",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Cocteau Twins — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Cocteau_Twins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l227",
+      "source": "simonraymonde",
+      "target": "coct",
+      "reasons": [
+        {
+          "id": "r260",
+          "type": "member",
+          "text": "Bassist",
+          "year": "1983–1997",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Cocteau Twins — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Cocteau_Twins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l228",
+      "source": "willheggie",
+      "target": "coct",
+      "reasons": [
+        {
+          "id": "r261",
+          "type": "member",
+          "text": "Original bassist",
+          "year": "1979–1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Cocteau Twins — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Cocteau_Twins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l229",
+      "source": "johnlydon",
+      "target": "pil",
+      "reasons": [
+        {
+          "id": "r262",
+          "type": "member",
+          "text": "Founder and sole constant member; lead vocals",
+          "year": "1978–1992, 2009–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Public Image Ltd — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l230",
+      "source": "keithlevene",
+      "target": "pil",
+      "reasons": [
+        {
+          "id": "r263",
+          "type": "member",
+          "text": "Co-founder and guitarist",
+          "year": "1978–1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Public Image Ltd — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l231",
+      "source": "jahwobble",
+      "target": "pil",
+      "reasons": [
+        {
+          "id": "r264",
+          "type": "member",
+          "text": "Co-founder and bassist",
+          "year": "1978–1980",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Public Image Ltd — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l232",
+      "source": "jimwalker",
+      "target": "pil",
+      "reasons": [
+        {
+          "id": "r265",
+          "type": "member",
+          "text": "Original drummer",
+          "year": "1978–1979",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Public Image Ltd — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l233",
+      "source": "jeannettelee",
+      "target": "pil",
+      "reasons": [
+        {
+          "id": "r266",
+          "type": "member",
+          "text": "Performer and manager in the early line-ups",
+          "year": "1979–1981",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Public Image Ltd — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l234",
+      "source": "vivianjackson",
+      "target": "pil",
+      "reasons": [
+        {
+          "id": "r267",
+          "type": "member",
+          "text": "Drummer in the early 1980s line-ups",
+          "year": "1979–1980",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Public Image Ltd — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l235",
+      "source": "davidhumphrey",
+      "target": "pil",
+      "reasons": [
+        {
+          "id": "r268",
+          "type": "member",
+          "text": "Guitarist in the early 1980s line-ups",
+          "year": "1979–1980",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Public Image Ltd — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l236",
+      "source": "richarddudanski",
+      "target": "pil",
+      "reasons": [
+        {
+          "id": "r269",
+          "type": "member",
+          "text": "Drummer",
+          "year": "1980",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Public Image Ltd — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l237",
+      "source": "karlburns",
+      "target": "pil",
+      "reasons": [
+        {
+          "id": "r270",
+          "type": "member",
+          "text": "Drummer",
+          "year": "1980",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Public Image Ltd — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l238",
+      "source": "martinatkins",
+      "target": "pil",
+      "reasons": [
+        {
+          "id": "r271",
+          "type": "member",
+          "text": "Drummer",
+          "year": "1980–1985",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Public Image Ltd — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l239",
+      "source": "kenlockie",
+      "target": "pil",
+      "reasons": [
+        {
+          "id": "r272",
+          "type": "member",
+          "text": "Lead vocalist on the Commercial Zone-era line-up",
+          "year": "1983–1984",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Public Image Ltd — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l240",
+      "source": "stevenew",
+      "target": "pil",
+      "reasons": [
+        {
+          "id": "r273",
+          "type": "member",
+          "text": "Guitarist on The Flowers of Romance, credited as Stella Nova",
+          "year": "1980–1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Public Image Ltd — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l241",
+      "source": "petejones",
+      "target": "pil",
+      "reasons": [
+        {
+          "id": "r274",
+          "type": "member",
+          "text": "Guitarist on the mid-1980s albums",
+          "year": "1984–1985",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Public Image Ltd — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l242",
+      "source": "johnmcgeoch",
+      "target": "pil",
+      "reasons": [
+        {
+          "id": "r275",
+          "type": "member",
+          "text": "Guitarist",
+          "year": "1986–1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Public Image Ltd — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l243",
+      "source": "brucesmith",
+      "target": "pil",
+      "reasons": [
+        {
+          "id": "r276",
+          "type": "member",
+          "text": "Drummer",
+          "year": "1984–1986",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Public Image Ltd — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l244",
+      "source": "lucedmonds",
+      "target": "pil",
+      "reasons": [
+        {
+          "id": "r277",
+          "type": "member",
+          "text": "Guitarist and keyboardist",
+          "year": "1986–1988, 2009–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Public Image Ltd — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l245",
+      "source": "allandias",
+      "target": "pil",
+      "reasons": [
+        {
+          "id": "r278",
+          "type": "member",
+          "text": "Bassist",
+          "year": "1985–1991, 2009–2010",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Public Image Ltd — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l246",
+      "source": "russellwebb",
+      "target": "pil",
+      "reasons": [
+        {
+          "id": "r279",
+          "type": "member",
+          "text": "Bassist on That What Is Not",
+          "year": "1991–1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Public Image Ltd — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l247",
+      "source": "scottfirth",
+      "target": "pil",
+      "reasons": [
+        {
+          "id": "r280",
+          "type": "member",
+          "text": "Bassist, keyboardist and backing vocalist",
+          "year": "2009–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Public Image Ltd — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l248",
+      "source": "markroberts",
+      "target": "pil",
+      "reasons": [
+        {
+          "id": "r281",
+          "type": "member",
+          "text": "Drummer",
+          "year": "2025–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Public Image Ltd — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l249",
+      "source": "siouxsiesioux",
+      "target": "siouxsie",
+      "reasons": [
+        {
+          "id": "r282",
+          "type": "member",
+          "text": "Co-founder, lead vocalist and lyricist",
+          "year": "1976–1996, 2002",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Siouxsie and the Banshees — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Siouxsie_and_the_Banshees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l250",
+      "source": "stevenseverin",
+      "target": "siouxsie",
+      "reasons": [
+        {
+          "id": "r283",
+          "type": "member",
+          "text": "Co-founder and bassist",
+          "year": "1976–1996, 2002",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Siouxsie and the Banshees — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Siouxsie_and_the_Banshees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l251",
+      "source": "marcopirroni",
+      "target": "siouxsie",
+      "reasons": [
+        {
+          "id": "r284",
+          "type": "member",
+          "text": "Guitarist at the band's first shows",
+          "year": "1976",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Siouxsie and the Banshees — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Siouxsie_and_the_Banshees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l252",
+      "source": "sidvicious",
+      "target": "siouxsie",
+      "reasons": [
+        {
+          "id": "r285",
+          "type": "member",
+          "text": "Drummer at the band's first shows",
+          "year": "1976",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Siouxsie and the Banshees — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Siouxsie_and_the_Banshees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l253",
+      "source": "kennymorris",
+      "target": "siouxsie",
+      "reasons": [
+        {
+          "id": "r286",
+          "type": "member",
+          "text": "Drummer on The Scream and Join Hands",
+          "year": "1977–1979",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Siouxsie and the Banshees — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Siouxsie_and_the_Banshees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l254",
+      "source": "peterfenton",
+      "target": "siouxsie",
+      "reasons": [
+        {
+          "id": "r287",
+          "type": "member",
+          "text": "Guitarist in the earliest line-up",
+          "year": "1976–1977",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Siouxsie and the Banshees — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Siouxsie_and_the_Banshees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l255",
+      "source": "johnmckay",
+      "target": "siouxsie",
+      "reasons": [
+        {
+          "id": "r288",
+          "type": "member",
+          "text": "Guitarist on Kaleidoscope and Juju",
+          "year": "1979–1982",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Siouxsie and the Banshees — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Siouxsie_and_the_Banshees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l256",
+      "source": "budgie",
+      "target": "siouxsie",
+      "reasons": [
+        {
+          "id": "r289",
+          "type": "member",
+          "text": "Drummer",
+          "year": "1979–1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Siouxsie and the Banshees — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Siouxsie_and_the_Banshees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l257",
+      "source": "smith",
+      "target": "siouxsie",
+      "reasons": [
+        {
+          "id": "r290",
+          "type": "member",
+          "text": "Guitarist on Hyaena while still a member of the Cure",
+          "year": "1983–1984",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Siouxsie and the Banshees — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Siouxsie_and_the_Banshees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l258",
+      "source": "johncarruthers",
+      "target": "siouxsie",
+      "reasons": [
+        {
+          "id": "r291",
+          "type": "member",
+          "text": "Guitarist on Tinderbox and Through the Looking Glass",
+          "year": "1984–1987",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Siouxsie and the Banshees — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Siouxsie_and_the_Banshees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l259",
+      "source": "martinmccarrick",
+      "target": "siouxsie",
+      "reasons": [
+        {
+          "id": "r292",
+          "type": "member",
+          "text": "Multi-instrumentalist (cello, keyboards, accordion)",
+          "year": "1987–1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Siouxsie and the Banshees — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Siouxsie_and_the_Banshees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l260",
+      "source": "jonklein",
+      "target": "siouxsie",
+      "reasons": [
+        {
+          "id": "r293",
+          "type": "member",
+          "text": "Guitarist",
+          "year": "1987–1993",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Siouxsie and the Banshees — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Siouxsie_and_the_Banshees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l261",
+      "source": "johnmcgeoch",
+      "target": "siouxsie",
+      "reasons": [
+        {
+          "id": "r294",
+          "type": "member",
+          "text": "Guitarist on Kaleidoscope and Juju",
+          "year": "1980–1982",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Siouxsie and the Banshees — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Siouxsie_and_the_Banshees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l262",
+      "source": "knoxchandler",
+      "target": "siouxsie",
+      "reasons": [
+        {
+          "id": "r295",
+          "type": "member",
+          "text": "Guitarist on the 2002 Seven Year Itch tour",
+          "year": "2002",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Siouxsie and the Banshees — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Siouxsie_and_the_Banshees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l263",
+      "source": "peter",
+      "target": "genesis_band",
+      "reasons": [
+        {
+          "id": "r296",
+          "type": "member",
+          "text": "Co-founder, lead vocalist and principal lyricist",
+          "year": "1967–1975",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Genesis (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Genesis_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l264",
+      "source": "tonybanks",
+      "target": "genesis_band",
+      "reasons": [
+        {
+          "id": "r297",
+          "type": "member",
+          "text": "Keyboardist and co-founder",
+          "year": "1967–1998, 2006–2007, 2020–2022",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Genesis (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Genesis_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l265",
+      "source": "mikerutherford",
+      "target": "genesis_band",
+      "reasons": [
+        {
+          "id": "r298",
+          "type": "member",
+          "text": "Bassist, guitarist and co-founder",
+          "year": "1967–1998, 2006–2007, 2020–2022",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Genesis (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Genesis_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l266",
+      "source": "anthonyphillips",
+      "target": "genesis_band",
+      "reasons": [
+        {
+          "id": "r299",
+          "type": "member",
+          "text": "Original guitarist",
+          "year": "1967–1970",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Genesis (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Genesis_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l267",
+      "source": "chrisstewart",
+      "target": "genesis_band",
+      "reasons": [
+        {
+          "id": "r300",
+          "type": "member",
+          "text": "Original drummer",
+          "year": "1967–1968",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Genesis (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Genesis_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l268",
+      "source": "johnsilver",
+      "target": "genesis_band",
+      "reasons": [
+        {
+          "id": "r301",
+          "type": "member",
+          "text": "Drummer on Trespass",
+          "year": "1970",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Genesis (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Genesis_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l269",
+      "source": "johnmayhew",
+      "target": "genesis_band",
+      "reasons": [
+        {
+          "id": "r302",
+          "type": "member",
+          "text": "Drummer on the 1970 tour",
+          "year": "1970",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Genesis (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Genesis_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l270",
+      "source": "mickbarnard",
+      "target": "genesis_band",
+      "reasons": [
+        {
+          "id": "r303",
+          "type": "member",
+          "text": "Guitarist briefly in 1970, before Steve Hackett",
+          "year": "1970",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Genesis (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Genesis_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l271",
+      "source": "philcollins",
+      "target": "genesis_band",
+      "reasons": [
+        {
+          "id": "r304",
+          "type": "member",
+          "text": "Drummer from 1970, lead vocalist from 1975",
+          "year": "1970–1998, 2006–2007, 2020–2022",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Genesis (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Genesis_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l272",
+      "source": "stevehackett",
+      "target": "genesis_band",
+      "reasons": [
+        {
+          "id": "r305",
+          "type": "member",
+          "text": "Lead guitarist",
+          "year": "1971–1977",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Genesis (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Genesis_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l273",
+      "source": "raywilson",
+      "target": "genesis_band",
+      "reasons": [
+        {
+          "id": "r306",
+          "type": "member",
+          "text": "Lead vocalist on Calling All Stations",
+          "year": "1996–1998",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Genesis (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Genesis_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l274",
+      "source": "sting",
+      "target": "police",
+      "reasons": [
+        {
+          "id": "r307",
+          "type": "member",
+          "text": "Co-founder, lead vocalist, bassist and principal songwriter",
+          "year": "1977–1984, 2007–2008",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Police — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Police"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l275",
+      "source": "andysummers",
+      "target": "police",
+      "reasons": [
+        {
+          "id": "r308",
+          "type": "member",
+          "text": "Guitarist",
+          "year": "1977–1984, 2007–2008",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Police — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Police"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l276",
+      "source": "stewartcopeland",
+      "target": "police",
+      "reasons": [
+        {
+          "id": "r309",
+          "type": "member",
+          "text": "Co-founder and drummer",
+          "year": "1977–1984, 2007–2008",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Police — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Police"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l277",
+      "source": "henrypadovani",
+      "target": "police",
+      "reasons": [
+        {
+          "id": "r310",
+          "type": "member",
+          "text": "Original guitarist, before Andy Summers",
+          "year": "1977",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Police — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Police"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l278",
+      "source": "robertdeleo",
+      "target": "stp",
+      "reasons": [
+        {
+          "id": "r311",
+          "type": "member",
+          "text": "Co-founder, bassist and principal co-writer",
+          "year": "1989–2003, 2008–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Stone Temple Pilots — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Stone_Temple_Pilots"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l279",
+      "source": "ericretz",
+      "target": "stp",
+      "reasons": [
+        {
+          "id": "r312",
+          "type": "member",
+          "text": "Co-founder and drummer",
+          "year": "1989–2003, 2008–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Stone Temple Pilots — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Stone_Temple_Pilots"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l280",
+      "source": "deandeleo",
+      "target": "stp",
+      "reasons": [
+        {
+          "id": "r313",
+          "type": "member",
+          "text": "Co-founder and lead guitarist",
+          "year": "1989–2003, 2008–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Stone Temple Pilots — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Stone_Temple_Pilots"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l281",
+      "source": "scottweiland",
+      "target": "stp",
+      "reasons": [
+        {
+          "id": "r314",
+          "type": "member",
+          "text": "Original lead vocalist and lyricist",
+          "year": "1989–2013",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Stone Temple Pilots — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Stone_Temple_Pilots"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l282",
+      "source": "chesterbennington",
+      "target": "stp",
+      "reasons": [
+        {
+          "id": "r315",
+          "type": "member",
+          "text": "Lead vocalist",
+          "year": "2013–2015",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Stone Temple Pilots — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Stone_Temple_Pilots"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l283",
+      "source": "jeffgutt",
+      "target": "stp",
+      "reasons": [
+        {
+          "id": "r316",
+          "type": "member",
+          "text": "Lead vocalist",
+          "year": "2017–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Stone Temple Pilots — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Stone_Temple_Pilots"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l284",
+      "source": "jeffament",
+      "target": "pearljam",
+      "reasons": [
+        {
+          "id": "r317",
+          "type": "member",
+          "text": "Co-founder and bassist",
+          "year": "1990–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pearl Jam — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pearl_Jam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l285",
+      "source": "stonegossard",
+      "target": "pearljam",
+      "reasons": [
+        {
+          "id": "r318",
+          "type": "member",
+          "text": "Co-founder and rhythm guitarist",
+          "year": "1990–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pearl Jam — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pearl_Jam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l286",
+      "source": "mikemccready",
+      "target": "pearljam",
+      "reasons": [
+        {
+          "id": "r319",
+          "type": "member",
+          "text": "Lead guitarist",
+          "year": "1990–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pearl Jam — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pearl_Jam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l287",
+      "source": "eddievedder",
+      "target": "pearljam",
+      "reasons": [
+        {
+          "id": "r320",
+          "type": "member",
+          "text": "Lead vocalist and guitarist",
+          "year": "1990–",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pearl Jam — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pearl_Jam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l288",
+      "source": "davekrusen",
+      "target": "pearljam",
+      "reasons": [
+        {
+          "id": "r321",
+          "type": "member",
+          "text": "Drummer on Ten",
+          "year": "1990–1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pearl Jam — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pearl_Jam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l289",
+      "source": "mattchamberlain",
+      "target": "pearljam",
+      "reasons": [
+        {
+          "id": "r322",
+          "type": "member",
+          "text": "Drummer in 1991",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pearl Jam — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pearl_Jam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l290",
+      "source": "daveabbruzzese",
+      "target": "pearljam",
+      "reasons": [
+        {
+          "id": "r323",
+          "type": "member",
+          "text": "Drummer",
+          "year": "1991–1994",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pearl Jam — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pearl_Jam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l291",
+      "source": "jackirons",
+      "target": "pearljam",
+      "reasons": [
+        {
+          "id": "r324",
+          "type": "member",
+          "text": "Drummer",
+          "year": "1994–1998",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pearl Jam — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pearl_Jam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l292",
+      "source": "mattcameron",
+      "target": "pearljam",
+      "reasons": [
+        {
+          "id": "r325",
+          "type": "member",
+          "text": "Longest-tenured drummer",
+          "year": "1998–2025",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pearl Jam — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pearl_Jam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l293",
+      "source": "alainjohannes",
+      "target": "eleven",
+      "reasons": [
+        {
+          "id": "r326",
+          "type": "member",
+          "text": "Co-founder, guitarist and singer",
+          "year": "1990–2007",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Eleven (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Eleven_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l294",
+      "source": "natashashneider",
+      "target": "eleven",
+      "reasons": [
+        {
+          "id": "r327",
+          "type": "member",
+          "text": "Co-founder, keyboardist and singer",
+          "year": "1990–2007",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Eleven (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Eleven_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l295",
+      "source": "jackirons",
+      "target": "eleven",
+      "reasons": [
+        {
+          "id": "r328",
+          "type": "member",
+          "text": "Co-founder and drummer",
+          "year": "1990–1995, 2002–2007",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Eleven (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Eleven_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l296",
+      "source": "stonegossard",
+      "target": "markarm",
+      "reasons": [
+        {
+          "id": "r329",
+          "type": "member",
+          "text": "Bandmates in Green River, which split in 1987 partly over the pair's musical differences",
+          "year": "1984–1987",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pearl Jam — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pearl_Jam"
+            },
+            {
+              "label": "Mark Arm — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mark_Arm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l297",
+      "source": "jeffament",
+      "target": "markarm",
+      "reasons": [
+        {
+          "id": "r330",
+          "type": "member",
+          "text": "Bandmates in Green River",
+          "year": "1984–1987",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pearl Jam — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pearl_Jam"
+            },
+            {
+              "label": "Mark Arm — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mark_Arm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l298",
+      "source": "stonegossard",
+      "target": "andrewwood",
+      "reasons": [
+        {
+          "id": "r331",
+          "type": "member",
+          "text": "Bandmates in Mother Love Bone, which Gossard co-founded with Ament in 1988",
+          "year": "1988–1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pearl Jam — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pearl_Jam"
+            },
+            {
+              "label": "Andrew Wood — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Andrew_Wood_(singer)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l299",
+      "source": "jeffament",
+      "target": "andrewwood",
+      "reasons": [
+        {
+          "id": "r332",
+          "type": "member",
+          "text": "Bandmates in Mother Love Bone",
+          "year": "1988–1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pearl Jam — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pearl_Jam"
+            },
+            {
+              "label": "Andrew Wood — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Andrew_Wood_(singer)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l300",
+      "source": "peter",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r333",
+          "type": "influence",
+          "text": "Covered Bowie's 'Heroes' (written with Brian Eno) as the orchestral opener of Scratch My Back",
+          "year": "2010",
+          "verified": true,
+          "sources": [
+            {
+              "label": "David Bowie — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/David_Bowie"
+            },
+            {
+              "label": "Peter Gabriel — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Peter_Gabriel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l301",
+      "source": "peter",
+      "target": "police",
+      "reasons": [
+        {
+          "id": "r334",
+          "type": "production",
+          "text": "The gated-reverb drum sound that defines the Police's early-80s records was invented by engineer Hugh Padgham during Gabriel's third album, with Phil Collins on drums; Padgham then co-produced Ghost in the Machine and Synchronicity",
+          "year": "1979–1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Peter Gabriel — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Peter_Gabriel"
+            },
+            {
+              "label": "The Police — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Police"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l302",
+      "source": "peter",
+      "target": "philcollins",
+      "reasons": [
+        {
+          "id": "r335",
+          "type": "production",
+          "text": "Collins drummed on Gabriel's third solo album, where the gated drum sound was discovered, and Padgham carried it into Collins' Face Value",
+          "year": "1979–1981",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Peter Gabriel — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Peter_Gabriel"
+            },
+            {
+              "label": "Genesis (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Genesis_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l303",
+      "source": "bowie",
+      "target": "nin",
+      "reasons": [
+        {
+          "id": "r336",
+          "type": "collaboration",
+          "text": "Outside Tour co-headline shows in 1995 with Bowie and his band joining Nine Inch Nails for 'Hurt' and 'Reptile'; Reznor remixed 'The Hearts Filthy Lesson' and 'I'm Afraid of Americans' and appears in the latter's video",
+          "year": "1995–1997",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Outside Tour — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Outside_Tour"
+            },
+            {
+              "label": "David Bowie — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/David_Bowie"
+            },
+            {
+              "label": "Nine Inch Nails — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nine_Inch_Nails"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l304",
+      "source": "deftones",
+      "target": "coct",
+      "reasons": [
+        {
+          "id": "r337",
+          "type": "influence",
+          "text": "Recorded a cover of Cocteau Twins' 'Wax and Wane' (Fraser/Guthrie/Heggie, 1982), released on B-Sides & Rarities",
+          "year": "2005",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Deftones — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Deftones"
+            },
+            {
+              "label": "Cocteau Twins — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Cocteau_Twins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l305",
+      "source": "elizabethfraser",
+      "target": "massive",
+      "reasons": [
+        {
+          "id": "r338",
+          "type": "collaboration",
+          "text": "Sang and wrote the lyrics for 'Teardrop' and appeared on two further Mezzanine tracks",
+          "year": "1998",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Cocteau Twins — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Cocteau_Twins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l306",
+      "source": "elizabethfraser",
+      "target": "delnaja",
+      "reasons": [
+        {
+          "id": "r339",
+          "type": "collaboration",
+          "text": "Co-wrote 'Teardrop' with Massive Attack's Robert Del Naja, Grant Marshall and Andrew Vowles",
+          "year": "1998",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Cocteau Twins — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Cocteau_Twins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l307",
+      "source": "jahwobble",
+      "target": "laswell",
+      "reasons": [
+        {
+          "id": "r340",
+          "type": "collaboration",
+          "text": "Recorded the collaborative dub album Radioaxiom: A Dub Transmission",
+          "year": "2001",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Public Image Ltd — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l308",
+      "source": "joshhomme",
+      "target": "alainjohannes",
+      "reasons": [
+        {
+          "id": "r341",
+          "type": "collaboration",
+          "text": "Longtime collaborators: Johannes played on Songs for the Deaf and co-wrote with Homme across the Desert Sessions",
+          "year": "2002–2013",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Queens of the Stone Age — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Queens_of_the_Stone_Age"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l309",
+      "source": "joshhomme",
+      "target": "natashashneider",
+      "reasons": [
+        {
+          "id": "r342",
+          "type": "collaboration",
+          "text": "Collaborated on the Desert Sessions 7 & 8 and 9 & 10",
+          "year": "2003",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Queens of the Stone Age — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Queens_of_the_Stone_Age"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l310",
+      "source": "alainjohannes",
+      "target": "mattcameron",
+      "reasons": [
+        {
+          "id": "r343",
+          "type": "collaboration",
+          "text": "Cameron drummed on Eleven's Thunk when Jack Irons left for Pearl Jam, and both played on Chris Cornell's Euphoria Morning",
+          "year": "1995–1999",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Eleven (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Eleven_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l311",
+      "source": "natashashneider",
+      "target": "mattcameron",
+      "reasons": [
+        {
+          "id": "r344",
+          "type": "collaboration",
+          "text": "Both played on Chris Cornell's Euphoria Morning, which Shneider co-wrote and co-produced",
+          "year": "1999",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Eleven (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Eleven_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l312",
+      "source": "bowie",
+      "target": "spiders",
+      "reasons": [
+        {
+          "id": "r345",
+          "type": "member",
+          "text": "Listed as a member of the band that backed him from 1970 to 1973",
+          "year": "1970–1973",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Spiders from Mars — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Spiders_from_Mars"
+            },
+            {
+              "label": "List of David Bowie band members — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_David_Bowie_band_members"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l313",
+      "source": "bowie",
+      "target": "tinmachine",
+      "reasons": [
+        {
+          "id": "r346",
+          "type": "member",
+          "text": "Fronted and co-founded the band",
+          "year": "1988–1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Tin Machine — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tin_Machine"
+            },
+            {
+              "label": "David Bowie — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/David_Bowie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l314",
+      "source": "madseason",
+      "target": "laynestaley",
+      "reasons": [
+        {
+          "id": "r347",
+          "type": "member",
+          "text": "Lead singer, brought in by Mike McCready",
+          "year": "1994–1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mad Season (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mad_Season_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l315",
+      "source": "madseason",
+      "target": "mikemccready",
+      "reasons": [
+        {
+          "id": "r348",
+          "type": "member",
+          "text": "Guitarist and co-founder",
+          "year": "1994–1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mad Season (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mad_Season_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l316",
+      "source": "madseason",
+      "target": "marklanegan",
+      "reasons": [
+        {
+          "id": "r349",
+          "type": "member",
+          "text": "Recruited to sing in the late-1990s attempt to revive the group",
+          "year": "1997–1999",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mad Season (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mad_Season_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l317",
+      "source": "madseason",
+      "target": "barrettmartin",
+      "reasons": [
+        {
+          "id": "r350",
+          "type": "member",
+          "text": "Drummer and co-founder",
+          "year": "1994–1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mad Season (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mad_Season_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l318",
+      "source": "madseason",
+      "target": "johnbakersaunders",
+      "reasons": [
+        {
+          "id": "r351",
+          "type": "member",
+          "text": "Bassist and co-founder",
+          "year": "1994–1999",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mad Season (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mad_Season_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l319",
+      "source": "madseason",
+      "target": "aichains",
+      "reasons": [
+        {
+          "id": "r352",
+          "type": "collaboration",
+          "text": "Formed as a side project by members of Alice in Chains, Pearl Jam and Screaming Trees; listed as a spinoff of all three",
+          "year": "1994",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mad Season (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mad_Season_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l320",
+      "source": "madseason",
+      "target": "pearljam",
+      "reasons": [
+        {
+          "id": "r353",
+          "type": "collaboration",
+          "text": "Formed as a side project by members of Alice in Chains, Pearl Jam and Screaming Trees; listed as a spinoff of all three",
+          "year": "1994",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mad Season (band) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mad_Season_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l321",
+      "source": "brendano",
+      "target": "stp",
+      "reasons": [
+        {
+          "id": "r354",
+          "type": "production",
+          "text": "Produced and mixed Core and went on to produce or mix nearly the entire Stone Temple Pilots catalogue",
+          "year": "1992–2010",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Brendan O'Brien (music producer) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Brendan_O'Brien_(music_producer)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l322",
+      "source": "brendano",
+      "target": "pearljam",
+      "reasons": [
+        {
+          "id": "r355",
+          "type": "production",
+          "text": "Produced and mixed Vs. and went on to produce or mix nearly the entire Pearl Jam catalogue, and played keyboards on the 1995 Mirror Ball tour with Neil Young",
+          "year": "1993–2013",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Brendan O'Brien (music producer) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Brendan_O'Brien_(music_producer)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l323",
+      "source": "brendano",
+      "target": "soundgarden",
+      "reasons": [
+        {
+          "id": "r356",
+          "type": "production",
+          "text": "Mixed Superunknown and produced and mixed Down on the Upside",
+          "year": "1994–1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Brendan O'Brien (music producer) — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Brendan_O'Brien_(music_producer)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l324",
+      "source": "hughpadgham",
+      "target": "peter",
+      "reasons": [
+        {
+          "id": "r357",
+          "type": "production",
+          "text": "Engineered Peter Gabriel III (1980), the sessions where the gated-reverb drum sound was invented on 'Intruder'",
+          "year": "1980",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Peter Gabriel — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Peter_Gabriel"
+            },
+            {
+              "label": "Hugh Padgham interview, Sound On Sound (May 1988)",
+              "url": "https://www.muzines.co.uk/articles/hugh-padgham/3520"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l325",
+      "source": "hughpadgham",
+      "target": "police",
+      "reasons": [
+        {
+          "id": "r358",
+          "type": "production",
+          "text": "Co-produced Ghost in the Machine (1981) and Synchronicity (1983)",
+          "year": "1981–1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Police — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Police"
+            },
+            {
+              "label": "Hugh Padgham interview, Sound On Sound (May 1988)",
+              "url": "https://www.muzines.co.uk/articles/hugh-padgham/3520"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l326",
+      "source": "hughpadgham",
+      "target": "philcollins",
+      "reasons": [
+        {
+          "id": "r359",
+          "type": "production",
+          "text": "Turned the Gabriel session discovery into the sound of Face Value, which he produced in 1981",
+          "year": "1980–1981",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Peter Gabriel — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Peter_Gabriel"
+            },
+            {
+              "label": "Hugh Padgham interview, Sound On Sound (May 1988)",
+              "url": "https://www.muzines.co.uk/articles/hugh-padgham/3520"
+            }
+          ]
+        }
+      ]
     }
   ],
   "scenes": {
@@ -5046,6 +9966,30 @@
     "lit-film": {
       "label": "Literature & Cinema",
       "color": "#eab308"
+    },
+    "glam-art-rock": {
+      "label": "Glam & Art Rock",
+      "color": "#e879f9"
+    },
+    "prog-art-rock": {
+      "label": "Prog & Art Rock",
+      "color": "#818cf8"
+    },
+    "post-punk-wave": {
+      "label": "Post-Punk, New Wave & Goth",
+      "color": "#60a5fa"
+    },
+    "dream-pop": {
+      "label": "Dream Pop & 4AD",
+      "color": "#5eead4"
+    },
+    "seattle-grunge": {
+      "label": "Seattle Grunge & Alt-Metal",
+      "color": "#fca5a5"
+    },
+    "desert-rock": {
+      "label": "Desert Rock & Stoner",
+      "color": "#fb923c"
     }
   }
 }
