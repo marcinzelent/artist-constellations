@@ -390,9 +390,7 @@ export default function App() {
         </button>
 
         <div className="flex min-w-0 items-center gap-2.5">
-          <div className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-amber-300 via-rose-400 to-fuchsia-500 text-lg font-black text-zinc-950">
-            ⌁
-          </div>
+          <img src="./favicon.svg" alt="" className="h-9 w-9 shrink-0 rounded-xl ring-1 ring-white/10" />
           <div className="min-w-0">
             <h1 className="truncate text-sm font-black leading-tight tracking-tight sm:text-base">{title}</h1>
             <p className="hidden truncate text-[12px] text-zinc-500 sm:block">{subtitle}</p>
@@ -637,9 +635,7 @@ export default function App() {
           {!loading && data.nodes.length === 0 && (
             <div className="absolute inset-0 flex items-center justify-center p-6">
               <div className="max-w-md rounded-2xl border border-white/10 bg-[#0e0e17]/95 p-6 text-center shadow-2xl backdrop-blur">
-                <div className="mx-auto mb-3 grid h-11 w-11 place-items-center rounded-xl bg-white/5 text-xl text-amber-300">
-                  ⌁
-                </div>
+                <img src="./favicon.svg" alt="" className="mx-auto mb-3 h-11 w-11 rounded-xl ring-1 ring-white/10" />
                 <h2 className="text-lg font-bold text-white">
                   {loadError ? "Could not load the dataset" : "This dataset has no nodes"}
                 </h2>
