@@ -76,7 +76,7 @@ export function NodePanel({
       <div className="border-b border-white/5 px-5 py-5">
         <div className="mb-1.5 flex flex-wrap items-center gap-2">
           <span
-            className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-widest"
+            className="flex items-center gap-1.5 text-[12px] font-semibold uppercase tracking-widest"
             style={{ color: km.color }}
           >
             <KindIcon kind={node.kind} kindMap={kindMap} /> {km.label}
@@ -99,7 +99,7 @@ export function NodePanel({
         {node.tags && node.tags.length > 0 && (
           <div className="mt-2 flex flex-wrap gap-1">
             {node.tags.map((t) => (
-              <span key={t} className="rounded bg-white/5 px-2 py-0.5 text-[10px] text-zinc-400">
+              <span key={t} className="rounded bg-white/5 px-2 py-0.5 text-[11px] text-zinc-400">
                 #{t}
               </span>
             ))}
@@ -129,7 +129,7 @@ export function NodePanel({
                   >
                     <KindIcon kind={o.kind} kindMap={kindMap} />
                     <span className="truncate text-sm font-medium text-zinc-100">{o.name}</span>
-                    <span className="text-[10px] text-zinc-500">{link.reasons.length}×</span>
+                    <span className="text-[11px] text-zinc-500">{link.reasons.length}×</span>
                   </button>
                   <StrengthMeter level={strengthLevel(score)} score={score} />
                 </div>
@@ -189,7 +189,7 @@ export function NodePanel({
                       key={n.id}
                       type="button"
                       onClick={() => onSelectNode(n.id)}
-                      className="rounded-md bg-white/5 px-2 py-0.5 text-[11px] text-zinc-300 hover:bg-white/10"
+                      className="rounded-md bg-white/5 px-2 py-0.5 text-[12px] text-zinc-300 hover:bg-white/10"
                     >
                       {n.name}
                     </button>
@@ -229,7 +229,7 @@ export function LinkPanel({
   return (
     <div>
       <div className="border-b border-white/5 px-5 py-5">
-        <div className="mb-2 text-[11px] font-semibold uppercase tracking-widest text-zinc-500">Connection</div>
+        <div className="mb-2 text-[12px] font-semibold uppercase tracking-widest text-zinc-500">Connection</div>
         <div className="flex flex-wrap items-center gap-2">
           <button
             type="button"
@@ -358,7 +358,7 @@ export function PathPanel({
             </button>
           ))}
         </div>
-        <p className="mt-2 text-[11px] leading-relaxed text-zinc-500">
+        <p className="mt-2 text-[12px] leading-relaxed text-zinc-500">
           {mode === "shortest"
             ? "Yen's k-shortest paths by minimum hops (ties broken by stronger connections)."
             : "Prefers chains of strong connections, even if it takes more steps."}
@@ -367,12 +367,12 @@ export function PathPanel({
         {/* Avoid nodes selector */}
         <div className="mt-3 border-t border-white/5 pt-3">
           <div className="mb-1.5 flex items-center justify-between">
-            <span className="text-[11px] font-semibold text-zinc-400">Avoid nodes (optional)</span>
+            <span className="text-[12px] font-semibold text-zinc-400">Avoid nodes (optional)</span>
             {avoidNodes.length > 0 && (
               <button
                 type="button"
                 onClick={onClearAvoidNodes}
-                className="text-[11px] text-amber-300 hover:underline"
+                className="text-[12px] text-amber-300 hover:underline"
               >
                 Clear ({avoidNodes.length})
               </button>
@@ -392,7 +392,7 @@ export function PathPanel({
                   key={id}
                   type="button"
                   onClick={() => onToggleAvoidNode(id)}
-                  className="inline-flex items-center gap-1 rounded-full bg-rose-500/15 px-2.5 py-0.5 text-[11px] text-rose-300 ring-1 ring-rose-500/30 hover:bg-rose-500/25"
+                  className="inline-flex items-center gap-1 rounded-full bg-rose-500/15 px-2.5 py-0.5 text-[12px] text-rose-300 ring-1 ring-rose-500/30 hover:bg-rose-500/25"
                 >
                   <span>🚫 {nameOf(data, id)}</span>
                   <span className="text-rose-400">✕</span>
@@ -410,7 +410,7 @@ export function PathPanel({
             <button
               type="button"
               onClick={() => void sharePath()}
-              className="rounded-md bg-white/5 px-2 py-1 text-[11px] font-semibold text-amber-300 hover:bg-white/10"
+              className="rounded-md bg-white/5 px-2 py-1 text-[12px] font-semibold text-amber-300 hover:bg-white/10"
             >
               {copiedPath ? "✓ Copied URL" : "🔗 Copy path link"}
             </button>
@@ -423,7 +423,7 @@ export function PathPanel({
               <div className="mb-4 flex items-end gap-4">
                 <div>
                   <div className="text-5xl font-black leading-none text-amber-300">{path.hops}</div>
-                  <div className="mt-1 text-[11px] uppercase tracking-widest text-zinc-500">
+                  <div className="mt-1 text-[12px] uppercase tracking-widest text-zinc-500">
                     degree{path.hops > 1 ? "s" : ""} apart
                   </div>
                 </div>
@@ -441,7 +441,7 @@ export function PathPanel({
                       key={i}
                       type="button"
                       onClick={() => setPathIndex(i)}
-                      className={`rounded-md px-2 py-1 text-[11px] font-semibold ${
+                      className={`rounded-md px-2 py-1 text-[12px] font-semibold ${
                         i === pathIndex
                           ? "bg-amber-400/20 text-amber-300 ring-1 ring-amber-400/40"
                           : "bg-white/5 text-zinc-400 hover:bg-white/10"
@@ -461,7 +461,7 @@ export function PathPanel({
                   const isIntermediate = i > 0 && i < path.nodes.length - 1;
                   return (
                     <li key={id + i} className="relative pl-7">
-                      <span className="absolute left-0 top-0.5 flex h-5 w-5 items-center justify-center rounded-full bg-amber-400 text-[10px] font-black text-zinc-950">
+                      <span className="absolute left-0 top-0.5 flex h-5 w-5 items-center justify-center rounded-full bg-amber-400 text-[11px] font-black text-zinc-950">
                         {i}
                       </span>
                       {l && (
@@ -480,7 +480,7 @@ export function PathPanel({
                             type="button"
                             onClick={() => onToggleAvoidNode(id)}
                             title={`Find route avoiding ${n.name}`}
-                            className="rounded bg-white/5 px-1.5 py-0.5 text-[10px] text-zinc-400 hover:bg-rose-500/20 hover:text-rose-300"
+                            className="rounded bg-white/5 px-1.5 py-0.5 text-[11px] text-zinc-400 hover:bg-rose-500/20 hover:text-rose-300"
                           >
                             avoid
                           </button>

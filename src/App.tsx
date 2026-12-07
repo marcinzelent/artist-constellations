@@ -393,7 +393,7 @@ export default function App() {
           </div>
           <div className="min-w-0">
             <h1 className="truncate text-sm font-black leading-tight tracking-tight sm:text-base">{title}</h1>
-            <p className="hidden truncate text-[11px] text-zinc-500 sm:block">{subtitle}</p>
+            <p className="hidden truncate text-[12px] text-zinc-500 sm:block">{subtitle}</p>
           </div>
         </div>
 
@@ -428,7 +428,7 @@ export default function App() {
                     <KindIcon kind={n.kind} kindMap={kindMap} />
                     <span className="truncate">{n.name}</span>
                     {matchedAlias && (
-                      <span className="ml-auto shrink-0 rounded bg-white/5 px-1.5 py-0.5 text-[10px] text-zinc-400">
+                      <span className="ml-auto shrink-0 rounded bg-white/5 px-1.5 py-0.5 text-[11px] text-zinc-400">
                         aka {matchedAlias}
                       </span>
                     )}
@@ -717,7 +717,7 @@ export default function App() {
                 </div>
                 <div className="grid grid-cols-2 gap-2">
                   <div>
-                    <span className="text-[10px] text-zinc-500">From</span>
+                    <span className="text-[11px] text-zinc-500">From</span>
                     <input
                       type="range"
                       min={yearBounds[0]}
@@ -731,7 +731,7 @@ export default function App() {
                     />
                   </div>
                   <div>
-                    <span className="text-[10px] text-zinc-500">To</span>
+                    <span className="text-[11px] text-zinc-500">To</span>
                     <input
                       type="range"
                       min={yearBounds[0]}
@@ -791,7 +791,7 @@ export default function App() {
                           />
                         </svg>
                         <span className="flex-1 truncate">{rm.label}</span>
-                        <span className="font-mono text-[10px] text-zinc-500">+{rm.weight}</span>
+                        <span className="font-mono text-[11px] text-zinc-500">+{rm.weight}</span>
                       </label>
                     );
                   })}
@@ -826,14 +826,14 @@ export default function App() {
                 </div>
               )}
 
-              <p className="mt-3 text-[11px] text-zinc-500">
+              <p className="mt-3 text-[12px] text-zinc-500">
                 Filters apply to the graph, path tracing, and degrees of separation.
               </p>
             </div>
           )}
 
           {/* Legend */}
-          <div className={`pointer-events-none absolute bottom-4 left-4 hidden rounded-xl bg-zinc-900/85 px-4 py-3 text-[11px] text-zinc-400 ring-1 ring-white/10 backdrop-blur ${sidebarOpen ? "lg:block" : "sm:block"}`}>
+          <div className={`pointer-events-none absolute bottom-4 left-4 hidden rounded-xl bg-zinc-900/85 px-4 py-3 text-[12px] text-zinc-400 ring-1 ring-white/10 backdrop-blur ${sidebarOpen ? "lg:block" : "sm:block"}`}>
             <div className="mb-1.5 flex flex-wrap gap-3">
               {Object.keys(kindMap).map((k) => (
                 <span key={k} className="flex items-center gap-1.5">
@@ -900,7 +900,7 @@ export default function App() {
               ].map(([key, desc]) => (
                 <li key={key} className="flex items-center justify-between gap-4 border-b border-white/5 pb-1.5">
                   <span className="text-zinc-400">{desc}</span>
-                  <kbd className="rounded bg-white/10 px-2 py-0.5 font-mono text-[11px] text-amber-300">{key}</kbd>
+                  <kbd className="rounded bg-white/10 px-2 py-0.5 font-mono text-[12px] text-amber-300">{key}</kbd>
                 </li>
               ))}
             </ul>
@@ -962,7 +962,7 @@ function Overview({
           ].map(([v, l]) => (
             <div key={l} className="rounded-lg bg-white/[0.03] p-3 text-center ring-1 ring-white/5">
               <div className="text-xl font-black text-amber-300">{loading && data.nodes.length === 0 ? "…" : v}</div>
-              <div className="text-[10px] uppercase tracking-widest text-zinc-500">{l}</div>
+              <div className="text-[11px] uppercase tracking-widest text-zinc-500">{l}</div>
             </div>
           ))}
         </div>
@@ -1051,7 +1051,7 @@ function Overview({
                       <KindIcon kind={n.kind} kindMap={kindMap} />
                       <span className="flex-1 truncate text-zinc-200">{n.name}</span>
                       {n.aliases && n.aliases.length > 0 && (
-                        <span className="truncate text-[10px] text-zinc-500">{n.aliases[0]}</span>
+                        <span className="truncate text-[11px] text-zinc-500">{n.aliases[0]}</span>
                       )}
                     </button>
                   </li>
@@ -1059,7 +1059,7 @@ function Overview({
               </ul>
             ) : (
               <p className="text-xs text-zinc-500">
-                Use <kbd className="rounded bg-white/10 px-1.5 py-0.5 font-mono text-[10px] text-zinc-300">/</kbd> to
+                Use <kbd className="rounded bg-white/10 px-1.5 py-0.5 font-mono text-[11px] text-zinc-300">/</kbd> to
                 search or open the full alphabetical directory.
               </p>
             )}

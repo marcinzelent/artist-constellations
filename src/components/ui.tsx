@@ -31,7 +31,7 @@ export function StrengthMeter({ level, score }: { level: number; score?: number 
           />
         ))}
       </div>
-      <span className="text-[11px] text-zinc-400">
+      <span className="text-[12px] text-zinc-400">
         {STRENGTH_LABELS[level]} <span className="text-zinc-600">({level}/5)</span>
       </span>
     </div>
@@ -76,7 +76,7 @@ export function TypeChip({
   const dash = strokeDashForPattern(m.pattern);
   return (
     <span
-      className="inline-flex shrink-0 items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide"
+      className="inline-flex shrink-0 items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide"
       style={{ background: m.color + "26", color: m.color }}
       title={`${m.label} (weight +${m.weight})`}
     >
@@ -114,7 +114,7 @@ export function SceneChip({
     <Comp
       type={onClick ? "button" : undefined}
       onClick={onClick}
-      className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[11px] font-medium ring-1 ring-inset transition ${
+      className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[12px] font-medium ring-1 ring-inset transition ${
         onClick ? "cursor-pointer hover:brightness-125" : ""
       }`}
       style={{
@@ -135,7 +135,7 @@ export function VerifiedBadge({ verified }: { verified?: boolean }) {
     ? "bg-emerald-500/15 text-emerald-300 ring-emerald-500/30"
     : "bg-amber-500/15 text-amber-300 ring-amber-500/30";
   return (
-    <span className={`inline-flex shrink-0 items-center rounded px-1.5 py-0.5 text-[10px] font-medium ring-1 ring-inset ${cls}`}>
+    <span className={`inline-flex shrink-0 items-center rounded px-1.5 py-0.5 text-[11px] font-medium ring-1 ring-inset ${cls}`}>
       {isVerified ? "✓ verified" : "? unverified"}
     </span>
   );
@@ -153,7 +153,7 @@ export function SourceLinks({ sources }: { sources?: SourceCitation[] }) {
             href={s.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 rounded bg-white/5 px-1.5 py-0.5 text-[10px] text-sky-300 ring-1 ring-white/10 hover:bg-white/10 hover:underline"
+            className="inline-flex items-center gap-1 rounded bg-white/5 px-1.5 py-0.5 text-[11px] text-sky-300 ring-1 ring-white/10 hover:bg-white/10 hover:underline"
           >
             <span>↗</span>
             <span className="max-w-[220px] truncate">{text}</span>
@@ -161,7 +161,7 @@ export function SourceLinks({ sources }: { sources?: SourceCitation[] }) {
         ) : (
           <span
             key={idx}
-            className="inline-flex items-center gap-1 rounded bg-white/5 px-1.5 py-0.5 text-[10px] text-zinc-400 ring-1 ring-white/10"
+            className="inline-flex items-center gap-1 rounded bg-white/5 px-1.5 py-0.5 text-[11px] text-zinc-400 ring-1 ring-white/10"
           >
             <span>📖</span>
             <span className="max-w-[220px] truncate">{text}</span>
@@ -176,7 +176,7 @@ export function Section({ title, children, right }: { title: string; children: R
   return (
     <div className="border-b border-white/5 px-5 py-4">
       <div className="mb-3 flex items-center justify-between gap-2">
-        <h3 className="text-[11px] font-bold uppercase tracking-[0.15em] text-zinc-500">{title}</h3>
+        <h3 className="text-[12px] font-bold uppercase tracking-[0.15em] text-zinc-500">{title}</h3>
         {right}
       </div>
       {children}
