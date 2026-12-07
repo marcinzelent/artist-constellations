@@ -7915,7 +7915,7 @@
         {
           "id": "r110",
           "type": "member",
-          "text": "Singer, guitarist, songwriter",
+          "text": "Kurt Cobain sang and played guitar for Nirvana while writing its songs",
           "year": "1987-1994",
           "verified": true,
           "sources": [
@@ -7939,7 +7939,7 @@
         {
           "id": "r111",
           "type": "member",
-          "text": "Bass",
+          "text": "Krist Novoselic played bass on every Nirvana album from 1987 to 1994",
           "year": "1987-1994",
           "verified": true,
           "sources": [
@@ -7963,7 +7963,7 @@
         {
           "id": "r112",
           "type": "member",
-          "text": "Drums",
+          "text": "Dave Grohl played drums in Nirvana from 1990 until the band ended in 1994",
           "year": "1990-1994",
           "verified": true,
           "sources": [
@@ -7987,7 +7987,7 @@
         {
           "id": "r113",
           "type": "production",
-          "text": "Produced Nevermind",
+          "text": "Butch Vig produced Nirvana's album Nevermind, released in 1991",
           "year": "1991",
           "verified": true,
           "sources": [
@@ -8125,7 +8125,7 @@
         {
           "id": "r120",
           "type": "member",
-          "text": "Vocals and lyrics",
+          "text": "MC Ride rapped and wrote lyrics for Death Grips from its 2010 formation",
           "year": "2010-",
           "verified": true,
           "sources": [
@@ -8149,7 +8149,7 @@
         {
           "id": "r121",
           "type": "member",
-          "text": "Drums",
+          "text": "Zach Hill played drums and co-produced Death Grips from its 2010 formation",
           "year": "2010-",
           "verified": true,
           "sources": [
@@ -23823,7 +23823,7 @@
         {
           "id": "r874",
           "type": "label",
-          "text": "Released Nevermind",
+          "text": "Nirvana released Nevermind on DGC Records in September 1991",
           "verified": true,
           "sources": [
             {
