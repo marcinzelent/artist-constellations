@@ -10192,7 +10192,7 @@
         {
           "id": "r225",
           "type": "member",
-          "text": "Co-founder and drummer",
+          "text": "Sean Kinney co-founded Alice in Chains and plays drums in its current lineup",
           "year": "1987-2002, 2005-",
           "verified": true,
           "sources": [
@@ -10212,7 +10212,7 @@
         {
           "id": "r226",
           "type": "member",
-          "text": "Original bassist",
+          "text": "Mike Starr was Alice in Chains' original bassist from 1987 to 1993",
           "year": "1987-1993",
           "verified": true,
           "sources": [
@@ -10232,7 +10232,7 @@
         {
           "id": "r227",
           "type": "member",
-          "text": "Bassist from 1993",
+          "text": "Mike Inez replaced Mike Starr on bass for Alice in Chains in 1993",
           "year": "1993-2002, 2005-",
           "verified": true,
           "sources": [
@@ -10732,13 +10732,17 @@
         {
           "id": "r252",
           "type": "member",
-          "text": "Co-founder and drummer",
-          "year": "1988-",
+          "text": "Abe Cunningham co-founded Deftones and plays drums in its current lineup",
+          "year": "1988-1990, 1993-",
           "verified": true,
           "sources": [
             {
               "label": "Deftones - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Deftones"
+            },
+            {
+              "label": "Exclaim! - Deftones: Beauty and Brutality",
+              "url": "https://exclaim.ca/music/article/deftones-beauty_and_brutality"
             }
           ]
         }
@@ -10752,13 +10756,21 @@
         {
           "id": "r253",
           "type": "member",
-          "text": "Original drummer",
-          "year": "1988-1990",
+          "text": "Dominic Garcia co-founded Deftones on bass and later switched to drums",
+          "year": "1988-1991",
           "verified": true,
           "sources": [
             {
               "label": "Deftones - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Deftones"
+            },
+            {
+              "label": "Guitar.com - Original Deftones bassist interview",
+              "url": "https://guitar.com/news/music-news/original-deftones-bassist-says-he-used-to-make-fun-of-stephen-carpenters-guitar-skills/"
+            },
+            {
+              "label": "Exclaim! - Deftones: Beauty and Brutality",
+              "url": "https://exclaim.ca/music/article/deftones-beauty_and_brutality"
             }
           ]
         }
@@ -10812,13 +10824,17 @@
         {
           "id": "r256",
           "type": "member",
-          "text": "Bassist",
-          "year": "2008-2021",
+          "text": "Sergio Vega played bass with Deftones from 2009 until leaving in 2021",
+          "year": "2009-2021",
           "verified": true,
           "sources": [
             {
               "label": "Deftones - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Deftones"
+            },
+            {
+              "label": "Rolling Stone - Why Deftones Bassist Sergio Vega Quit",
+              "url": "https://www.rollingstone.com/music/music-news/deftones-sergio-vega-quit-1318765/"
             }
           ]
         }
@@ -11932,7 +11948,7 @@
         {
           "id": "r312",
           "type": "member",
-          "text": "Co-founder and drummer",
+          "text": "Eric Kretz played drums in Stone Temple Pilots from its 1989 formation",
           "year": "1989-2003, 2008-",
           "verified": true,
           "sources": [
@@ -11992,7 +12008,7 @@
         {
           "id": "r315",
           "type": "member",
-          "text": "Lead vocalist",
+          "text": "Chester Bennington joined Stone Temple Pilots as lead vocalist in 2013",
           "year": "2013-2015",
           "verified": true,
           "sources": [
@@ -12012,7 +12028,7 @@
         {
           "id": "r316",
           "type": "member",
-          "text": "Lead vocalist",
+          "text": "Jeff Gutt became Stone Temple Pilots' lead vocalist in 2017",
           "year": "2017-",
           "verified": true,
           "sources": [
@@ -12032,7 +12048,7 @@
         {
           "id": "r317",
           "type": "member",
-          "text": "Co-founder and bassist",
+          "text": "Jeff Ament co-founded Pearl Jam and has played bass since its 1990 formation",
           "year": "1990-",
           "verified": true,
           "sources": [
@@ -12072,7 +12088,7 @@
         {
           "id": "r319",
           "type": "member",
-          "text": "Lead guitarist",
+          "text": "Mike McCready joined Pearl Jam as guitarist when the band formed in 1990",
           "year": "1990-",
           "verified": true,
           "sources": [
@@ -12112,7 +12128,7 @@
         {
           "id": "r321",
           "type": "member",
-          "text": "Drummer on Ten",
+          "text": "Dave Krusen played drums on Pearl Jam's debut album Ten before leaving in 1991",
           "year": "1990-1991",
           "verified": true,
           "sources": [
@@ -12132,7 +12148,7 @@
         {
           "id": "r322",
           "type": "member",
-          "text": "Drummer in 1991",
+          "text": "Matt Chamberlain briefly replaced Dave Krusen as Pearl Jam's drummer in 1991",
           "year": "1991",
           "verified": true,
           "sources": [
@@ -12152,7 +12168,7 @@
         {
           "id": "r323",
           "type": "member",
-          "text": "Drummer",
+          "text": "Dave Abbruzzese replaced Matt Chamberlain as Pearl Jam's drummer in 1991",
           "year": "1991-1994",
           "verified": true,
           "sources": [
@@ -12172,7 +12188,7 @@
         {
           "id": "r324",
           "type": "member",
-          "text": "Drummer",
+          "text": "Jack Irons replaced Dave Abbruzzese as Pearl Jam's drummer in 1994",
           "year": "1994-1998",
           "verified": true,
           "sources": [
@@ -12192,13 +12208,17 @@
         {
           "id": "r325",
           "type": "member",
-          "text": "Longest-tenured drummer",
+          "text": "Matt Cameron left Pearl Jam in 2025 after playing drums with them since 1998",
           "year": "1998-2025",
           "verified": true,
           "sources": [
             {
               "label": "Pearl Jam - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Pearl_Jam"
+            },
+            {
+              "label": "Rolling Stone - Pearl Jam's Drummers: From Matt Cameron to Dave Krusen",
+              "url": "https://www.rollingstone.com/music/music-features/drummers-who-played-in-pearl-jam-matt-cameron-1235379853/"
             }
           ]
         }
@@ -12252,7 +12272,7 @@
         {
           "id": "r328",
           "type": "member",
-          "text": "Co-founder and drummer",
+          "text": "Jack Irons co-founded Eleven and played drums in the band's first lineup",
           "year": "1990-1995, 2002-2007",
           "verified": true,
           "sources": [
@@ -12700,7 +12720,7 @@
         {
           "id": "r348",
           "type": "member",
-          "text": "Guitarist and co-founder",
+          "text": "Mad Season formed in 1994 with guitarist Mike McCready",
           "year": "1994-1996",
           "verified": true,
           "sources": [
@@ -12740,7 +12760,7 @@
         {
           "id": "r350",
           "type": "member",
-          "text": "Drummer and co-founder",
+          "text": "Mad Season formed in 1994 with drummer Barrett Martin",
           "year": "1994-1996",
           "verified": true,
           "sources": [
@@ -12760,7 +12780,7 @@
         {
           "id": "r351",
           "type": "member",
-          "text": "Bassist and co-founder",
+          "text": "Mad Season formed in 1994 with bassist John Baker Saunders",
           "year": "1994-1999",
           "verified": true,
           "sources": [
@@ -18148,7 +18168,7 @@
         {
           "id": "r605",
           "type": "member",
-          "text": "Vocals; founding member",
+          "text": "Mark Arm co-founded Green River and sang vocals in its original lineup",
           "year": "1984-1987",
           "verified": true,
           "sources": [
@@ -18168,7 +18188,7 @@
         {
           "id": "r606",
           "type": "member",
-          "text": "Guitar; founding member",
+          "text": "Steve Turner played guitar in Green River's original lineup until leaving in 1985",
           "year": "1984-1985",
           "verified": true,
           "sources": [
@@ -18188,13 +18208,17 @@
         {
           "id": "r607",
           "type": "member",
-          "text": "Drums; founding member",
+          "text": "Alex Vincent (also known as Alex Shumway) played drums in Green River's founding lineup",
           "year": "1984-1987",
           "verified": true,
           "sources": [
             {
               "label": "Rolling Stone - Green River oral history",
               "url": "https://www.rollingstone.com/music/music-features/green-river-seattle-grunge-oral-history-pearl-jam-mudhoney-783878/"
+            },
+            {
+              "label": "AllMusic - Green River biography",
+              "url": "https://www.allmusic.com/artist/green-river-mn0000799771"
             }
           ]
         }
@@ -18208,7 +18232,7 @@
         {
           "id": "r608",
           "type": "member",
-          "text": "Bass; founding member",
+          "text": "Jeff Ament co-founded Green River and played bass in its original lineup",
           "year": "1984-1987",
           "verified": true,
           "sources": [
@@ -18228,7 +18252,7 @@
         {
           "id": "r609",
           "type": "member",
-          "text": "Guitar",
+          "text": "Stone Gossard joined Green River as a second guitarist shortly after its 1984 formation",
           "year": "1984-1987",
           "verified": true,
           "sources": [
@@ -18308,7 +18332,7 @@
         {
           "id": "r613",
           "type": "member",
-          "text": "Bass",
+          "text": "Jeff Ament played bass on Temple of the Dog's 1991 album",
           "year": "1990-1991",
           "verified": true,
           "sources": [
@@ -18348,7 +18372,7 @@
         {
           "id": "r615",
           "type": "member",
-          "text": "Lead guitar",
+          "text": "Mike McCready played lead guitar on Temple of the Dog's 1991 album",
           "year": "1990-1991",
           "verified": true,
           "sources": [
@@ -18368,7 +18392,7 @@
         {
           "id": "r616",
           "type": "member",
-          "text": "Drums and percussion",
+          "text": "Matt Cameron played drums and percussion on Temple of the Dog's 1991 album",
           "year": "1990-1991",
           "verified": true,
           "sources": [
@@ -23847,7 +23871,7 @@
         {
           "id": "r875",
           "type": "label",
-          "text": "Released Ten",
+          "text": "Pearl Jam released their debut album Ten on Epic Records in 1991",
           "verified": true,
           "sources": [
             {
@@ -23867,7 +23891,7 @@
         {
           "id": "r876",
           "type": "label",
-          "text": "Released Dirt",
+          "text": "Alice in Chains released their album Dirt on Columbia Records in 1992",
           "verified": true,
           "sources": [
             {
@@ -23907,7 +23931,7 @@
         {
           "id": "r878",
           "type": "label",
-          "text": "Released Badmotorfinger",
+          "text": "Soundgarden released Badmotorfinger on A&M Records in 1991",
           "verified": true,
           "sources": [
             {
