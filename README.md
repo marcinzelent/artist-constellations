@@ -7,7 +7,7 @@ An interactive map of how musicians, writers and filmmakers connect.
 Artists, bands and labels are nodes. The lines between them carry one or more
 reasons (band membership, collaboration, production, record label, touring,
 influence and so on). More reasons, and stronger ones, draw a thicker line.
-The bundled dataset has 87 nodes and 151 connections across scenes from NYC no
+The bundled dataset has 87 nodes and 147 connections across scenes from NYC no
 wave and UK industrial to Bristol trip-hop, literature and cinema.
 
 ## Features

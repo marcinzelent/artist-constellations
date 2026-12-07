@@ -1982,18 +1982,6 @@
               "url": "https://en.wikipedia.org/wiki/Rhys_Chatham"
             }
           ]
-        },
-        {
-          "id": "r41",
-          "type": "touring",
-          "text": "Both central to the downtown NYC new music scene",
-          "verified": true,
-          "sources": [
-            {
-              "label": "Rhys Chatham — Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Rhys_Chatham"
-            }
-          ]
         }
       ]
     },
@@ -4059,47 +4047,6 @@
       ]
     },
     {
-      "id": "l120",
-      "source": "cure",
-      "target": "jd",
-      "reasons": [
-        {
-          "id": "r142",
-          "type": "touring",
-          "text": "Shared bills in London (Marquee Club, 1979–80)",
-          "year": "1979–1980",
-          "verified": true,
-          "sources": [
-            {
-              "label": "Joy Division at the Marquee Club, 4 March 1979 (Far Out Magazine)",
-              "url": "https://faroutmagazine.co.uk/the-night-joy-division-opened-for-the-cure/"
-            },
-            {
-              "label": "When Joy Division opened for The Cure (Post-Punk.com)",
-              "url": "https://post-punk.com/when-joy-division-opened-for-the-cure/"
-            }
-          ]
-        },
-        {
-          "id": "r143",
-          "type": "influence",
-          "text": "Robert Smith has called Joy Division 'the best thing I'd seen' and cites them as a key influence",
-          "directed": true,
-          "verified": true,
-          "sources": [
-            {
-              "label": "Robert Smith on Joy Division — \"the best thing I'd seen\" (Clash, 2024)",
-              "url": "https://www.clashmusic.com/news/the-cures-robert-smith-on-joy-division-new-order/"
-            },
-            {
-              "label": "The band Robert Smith said was too hard to follow (Far Out Magazine)",
-              "url": "https://faroutmagazine.co.uk/band-robert-smith-said-was-too-hard-to-follow/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "l121",
       "source": "delnaja",
       "target": "massive",
@@ -4410,19 +4357,6 @@
       "target": "portishead",
       "reasons": [
         {
-          "id": "r156",
-          "type": "touring",
-          "text": "Bristol trip-hop scene",
-          "year": "1990s",
-          "verified": true,
-          "sources": [
-            {
-              "label": "Trip hop — Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Trip_hop"
-            }
-          ]
-        },
-        {
           "id": "r184",
           "type": "collaboration",
           "text": "Barrow co-wrote, produced and mixed 'Nothing's Clear' (1991), Tricky's first solo credit, before Portishead had a name",
@@ -4557,26 +4491,6 @@
       ]
     },
     {
-      "id": "l136",
-      "source": "lydia",
-      "target": "almond",
-      "reasons": [
-        {
-          "id": "r160",
-          "type": "collaboration",
-          "text": "Lunch assembled The Immaculate Consumptive and shared bills with Almond (and Nick Cave and JG Thirlwell)",
-          "year": "1983",
-          "verified": true,
-          "sources": [
-            {
-              "label": "The Immaculate Consumptive — Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/The_Immaculate_Consumptive"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "l137",
       "source": "cave",
       "target": "thirlwell",
@@ -4597,7 +4511,7 @@
         {
           "id": "r162",
           "type": "collaboration",
-          "text": "Shared The Immaculate Consumptive stage with Nick Cave",
+          "text": "Shared the three-night The Immaculate Consumptive revue with Cave, Lydia Lunch and Marc Almond",
           "year": "1983",
           "verified": true,
           "sources": [
@@ -5062,54 +4976,6 @@
             {
               "label": "The Chemical Brothers — Wikipedia",
               "url": "https://en.wikipedia.org/wiki/The_Chemical_Brothers"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "l156",
-      "source": "massive",
-      "target": "chemical",
-      "reasons": [
-        {
-          "id": "r189",
-          "type": "touring",
-          "text": "Both played Féile '95 in Cork in August 1995: The Prodigy headlined the main stage while Massive Attack and The Chemical Brothers played the Groove Stage (Massive Attack had also opened Glastonbury's first Dance Tent that June)",
-          "year": "1995",
-          "verified": true,
-          "sources": [
-            {
-              "label": "Féile '95: Did Cork festival have Ireland's greatest ever line-up? — Irish Examiner",
-              "url": "https://www.irishexaminer.com/lifestyle/artsandculture/arid-40024772.html"
-            },
-            {
-              "label": "Glastonbury Festival 1995 — Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Glastonbury_Festival_1995"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "l157",
-      "source": "deathgrips",
-      "target": "nin",
-      "reasons": [
-        {
-          "id": "r190",
-          "type": "touring",
-          "text": "Announced as the opening act on Nine Inch Nails and Soundgarden's 2014 North American co-headline tour; they split and dropped off weeks before it began, and Reznor responded publicly",
-          "year": "2014",
-          "verified": true,
-          "sources": [
-            {
-              "label": "Nine Inch Nails and Soundgarden announce tour — Billboard (2014)",
-              "url": "https://www.billboard.com/music/music-news/nine-inch-nails-soundgarden-summer-tour-dates-2014-5937569/"
-            },
-            {
-              "label": "Trent Reznor on Death Grips — NME (2014)",
-              "url": "https://www.nme.com/news/music/nine-inch-nails-20-1241095"
             }
           ]
         }

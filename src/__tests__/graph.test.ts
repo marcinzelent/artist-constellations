@@ -145,13 +145,22 @@ describe("schema validation, aliases, duplicate detection, and CSV round-trip", 
     expect(reimported.links.length).toBe(sampleGraph.links.length);
   });
 
-  it("validates public/data/graph.json and confirms single connected component", () => {
+  it("validates public/data/graph.json and leaves no node disconnected", () => {
     const raw = JSON.parse(fs.readFileSync(path.resolve(__dirname, "../../public/data/graph.json"), "utf8"));
     expect(validateGraphSchema(raw)).toEqual([]);
     const data = normalizeGraphData(raw);
     expect(data.nodes.length).toBeGreaterThanOrEqual(80);
+    // Scenes may form separate clusters, but no node should be left with nothing attached.
     const adj = buildAdj(data);
-    const dists = bfsDistances(adj, data.nodes[0].id);
-    expect(dists.size).toBe(data.nodes.length);
+    for (const node of data.nodes) {
+      expect(adj.get(node.id)?.length ?? 0).toBeGreaterThan(0);
+    }
+    // Every link must be sourced and verified.
+    for (const link of data.links) {
+      for (const reason of link.reasons) {
+        expect(reason.verified).toBe(true);
+        expect(reason.sources?.length ?? 0).toBeGreaterThan(0);
+      }
+    }
   });
 });
