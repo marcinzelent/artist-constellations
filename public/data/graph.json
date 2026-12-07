@@ -6272,6 +6272,7 @@
           "id": "r33",
           "type": "member",
           "text": "Guitarist in the Glenn Branca Ensemble",
+          "year": "1980-1981",
           "verified": true,
           "sources": [
             {
@@ -6281,6 +6282,14 @@
             {
               "label": "Glenn Branca - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Glenn_Branca"
+            },
+            {
+              "label": "Lesson No. 1 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Lesson_No._1"
+            },
+            {
+              "label": "The Ascension (Glenn Branca album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Ascension_(Glenn_Branca_album)"
             }
           ]
         },
@@ -6675,6 +6684,7 @@
           "id": "r51",
           "type": "personal",
           "text": "Partners during the 1980s",
+          "year": "1987",
           "verified": true,
           "sources": [
             {
@@ -6985,11 +6995,16 @@
           "id": "r66",
           "type": "label",
           "text": "Labelmates on Some Bizzare",
+          "year": "1985",
           "verified": true,
           "sources": [
             {
               "label": "Some Bizzare Records - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Some_Bizzare_Records"
+            },
+            {
+              "label": "Marc Almond discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marc_Almond_discography"
             }
           ]
         },
@@ -7226,11 +7241,16 @@
           "id": "r76",
           "type": "personal",
           "text": "Life partners for many years",
+          "year": "1981-",
           "verified": true,
           "sources": [
             {
               "label": "Coil (band) - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Coil_(band)"
+            },
+            {
+              "label": "John Balance - The Guardian obituary",
+              "url": "https://www.theguardian.com/news/2004/dec/11/guardianobituaries.artsobituaries"
             }
           ]
         },
@@ -7358,6 +7378,7 @@
           "id": "r82",
           "type": "personal",
           "text": "Partners, later married",
+          "year": "1976-",
           "verified": true,
           "sources": [
             {
@@ -7367,6 +7388,10 @@
             {
               "label": "Cosey Fanni Tutti - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Cosey_Fanni_Tutti"
+            },
+            {
+              "label": "Cosey Fanni Tutti / Chris Carter - Drowned in Sound",
+              "url": "https://www.drownedinsound.com/in_depth/4150930-cosey-fanni-tuttis-art-sex-music"
             }
           ]
         },
@@ -7834,6 +7859,7 @@
           "type": "influence",
           "text": "Cut-up method and Burroughs' ideas of control and language feed the industrial sound",
           "directed": true,
+          "year": "1975-1981, 2004-2010",
           "verified": true,
           "sources": [
             {
@@ -13267,6 +13293,7 @@
           "id": "r377",
           "type": "member",
           "text": "Performed with The Velvet Underground",
+          "year": "1965-1973, 1990, 1992-1993, 1996",
           "verified": true,
           "sources": [
             {
@@ -13326,6 +13353,7 @@
           "id": "r380",
           "type": "member",
           "text": "Performed with The Velvet Underground",
+          "year": "1970, 1973",
           "verified": true,
           "sources": [
             {
@@ -13345,6 +13373,7 @@
           "id": "r381",
           "type": "member",
           "text": "Performed with The Velvet Underground",
+          "year": "1970-1972",
           "verified": true,
           "sources": [
             {
@@ -13364,6 +13393,7 @@
           "id": "r382",
           "type": "member",
           "text": "Performed with The Velvet Underground",
+          "year": "1971-1972",
           "verified": true,
           "sources": [
             {
@@ -13407,6 +13437,7 @@
           "id": "r384",
           "type": "member",
           "text": "Performed with The Velvet Underground",
+          "year": "1972",
           "verified": true,
           "sources": [
             {
@@ -13426,6 +13457,7 @@
           "id": "r385",
           "type": "member",
           "text": "Performed with The Velvet Underground",
+          "year": "1972",
           "verified": true,
           "sources": [
             {
@@ -13445,6 +13477,7 @@
           "id": "r386",
           "type": "member",
           "text": "Performed with The Doors",
+          "year": "1965-1971",
           "verified": true,
           "sources": [
             {
@@ -13464,6 +13497,7 @@
           "id": "r387",
           "type": "member",
           "text": "Performed with The Doors",
+          "year": "1965-1973, 1978, 1993, 1997, 2000, 2011-2013",
           "verified": true,
           "sources": [
             {
@@ -13483,6 +13517,7 @@
           "id": "r388",
           "type": "member",
           "text": "Performed with The Doors",
+          "year": "1965-1973, 1978, 1993, 1997, 2000, 2011-2013, 2025",
           "verified": true,
           "sources": [
             {
@@ -13502,6 +13537,7 @@
           "id": "r389",
           "type": "member",
           "text": "Performed with The Doors",
+          "year": "1965-1973, 1978, 1993, 1997, 2000, 2011-2013, 2025",
           "verified": true,
           "sources": [
             {
@@ -13521,6 +13557,7 @@
           "id": "r390",
           "type": "member",
           "text": "Performed with The Doors",
+          "year": "1965",
           "verified": true,
           "sources": [
             {
@@ -13540,6 +13577,7 @@
           "id": "r391",
           "type": "member",
           "text": "Performed with Can",
+          "year": "1968-1979, 1986, 1988, 1991, 1999",
           "verified": true,
           "sources": [
             {
@@ -13559,6 +13597,7 @@
           "id": "r392",
           "type": "member",
           "text": "Performed with Can",
+          "year": "1968-1979, 1986, 1988, 1991, 1999",
           "verified": true,
           "sources": [
             {
@@ -13578,6 +13617,7 @@
           "id": "r393",
           "type": "member",
           "text": "Performed with Can",
+          "year": "1968-1979, 1986, 1988, 1991, 1999",
           "verified": true,
           "sources": [
             {
@@ -13597,6 +13637,7 @@
           "id": "r394",
           "type": "member",
           "text": "Performed with Can",
+          "year": "1968-1977, 1986, 1988",
           "verified": true,
           "sources": [
             {
@@ -13616,6 +13657,7 @@
           "id": "r395",
           "type": "member",
           "text": "Performed with Can",
+          "year": "1968",
           "verified": true,
           "sources": [
             {
@@ -13635,6 +13677,7 @@
           "id": "r396",
           "type": "member",
           "text": "Performed with Can",
+          "year": "1968-1970, 1986, 1988, 1991",
           "verified": true,
           "sources": [
             {
@@ -13654,6 +13697,7 @@
           "id": "r397",
           "type": "member",
           "text": "Performed with Can",
+          "year": "1970-1973",
           "verified": true,
           "sources": [
             {
@@ -13673,6 +13717,7 @@
           "id": "r398",
           "type": "member",
           "text": "Performed with Can",
+          "year": "1977-1979",
           "verified": true,
           "sources": [
             {
@@ -13692,6 +13737,7 @@
           "id": "r399",
           "type": "member",
           "text": "Performed with Can",
+          "year": "1977-1979",
           "verified": true,
           "sources": [
             {
@@ -13711,6 +13757,7 @@
           "id": "r400",
           "type": "member",
           "text": "Performed with Neu!",
+          "year": "1971-1975, 1985-1986",
           "verified": true,
           "sources": [
             {
@@ -13730,6 +13777,7 @@
           "id": "r401",
           "type": "member",
           "text": "Performed with Neu!",
+          "year": "1971-1975, 1985-1986",
           "verified": true,
           "sources": [
             {
@@ -13749,6 +13797,7 @@
           "id": "r402",
           "type": "member",
           "text": "Performed with Neu!",
+          "year": "1972",
           "verified": true,
           "sources": [
             {
@@ -13768,6 +13817,7 @@
           "id": "r403",
           "type": "member",
           "text": "Performed with Neu!",
+          "year": "1972",
           "verified": true,
           "sources": [
             {
@@ -13787,6 +13837,7 @@
           "id": "r404",
           "type": "member",
           "text": "Performed with Neu!",
+          "year": "1974-1975",
           "verified": true,
           "sources": [
             {
@@ -13806,6 +13857,7 @@
           "id": "r405",
           "type": "member",
           "text": "Performed with Neu!",
+          "year": "1974-1975",
           "verified": true,
           "sources": [
             {
@@ -13825,6 +13877,7 @@
           "id": "r406",
           "type": "member",
           "text": "Performed with Neu!",
+          "year": "1985-1986",
           "verified": true,
           "sources": [
             {
@@ -13844,6 +13897,7 @@
           "id": "r407",
           "type": "member",
           "text": "Performed with Neu!",
+          "year": "1985-1986",
           "verified": true,
           "sources": [
             {
@@ -13863,6 +13917,7 @@
           "id": "r408",
           "type": "member",
           "text": "Performed with Kraftwerk",
+          "year": "1970-",
           "verified": true,
           "sources": [
             {
@@ -13882,6 +13937,7 @@
           "id": "r409",
           "type": "member",
           "text": "Performed with Kraftwerk",
+          "year": "1970-2008",
           "verified": true,
           "sources": [
             {
@@ -13901,6 +13957,7 @@
           "id": "r410",
           "type": "member",
           "text": "Performed with Kraftwerk",
+          "year": "1987-",
           "verified": true,
           "sources": [
             {
@@ -13920,6 +13977,7 @@
           "id": "r411",
           "type": "member",
           "text": "Performed with Kraftwerk",
+          "year": "1991-",
           "verified": true,
           "sources": [
             {
@@ -13939,6 +13997,7 @@
           "id": "r412",
           "type": "member",
           "text": "Performed with Kraftwerk",
+          "year": "1970-1971",
           "verified": true,
           "sources": [
             {
@@ -13958,6 +14017,7 @@
           "id": "r413",
           "type": "member",
           "text": "Performed with Kraftwerk",
+          "year": "1970",
           "verified": true,
           "sources": [
             {
@@ -13977,6 +14037,7 @@
           "id": "r414",
           "type": "member",
           "text": "Performed with Kraftwerk",
+          "year": "1970",
           "verified": true,
           "sources": [
             {
@@ -13996,6 +14057,7 @@
           "id": "r415",
           "type": "member",
           "text": "Performed with Kraftwerk",
+          "year": "1970",
           "verified": true,
           "sources": [
             {
@@ -14015,6 +14077,7 @@
           "id": "r416",
           "type": "member",
           "text": "Performed with Kraftwerk",
+          "year": "1970",
           "verified": true,
           "sources": [
             {
@@ -14034,6 +14097,7 @@
           "id": "r417",
           "type": "member",
           "text": "Performed with Kraftwerk",
+          "year": "1970",
           "verified": true,
           "sources": [
             {
@@ -14053,6 +14117,7 @@
           "id": "r418",
           "type": "member",
           "text": "Performed with Kraftwerk",
+          "year": "1970-1971",
           "verified": true,
           "sources": [
             {
@@ -14072,6 +14137,7 @@
           "id": "r419",
           "type": "member",
           "text": "Performed with Kraftwerk",
+          "year": "1970-1971",
           "verified": true,
           "sources": [
             {
@@ -14091,6 +14157,7 @@
           "id": "r420",
           "type": "member",
           "text": "Performed with Kraftwerk",
+          "year": "1971",
           "verified": true,
           "sources": [
             {
@@ -14110,6 +14177,7 @@
           "id": "r421",
           "type": "member",
           "text": "Performed with Kraftwerk",
+          "year": "1973",
           "verified": true,
           "sources": [
             {
@@ -14129,6 +14197,7 @@
           "id": "r422",
           "type": "member",
           "text": "Performed with Kraftwerk",
+          "year": "1973-1987",
           "verified": true,
           "sources": [
             {
@@ -14148,6 +14217,7 @@
           "id": "r423",
           "type": "member",
           "text": "Performed with Kraftwerk",
+          "year": "1974",
           "verified": true,
           "sources": [
             {
@@ -14167,6 +14237,7 @@
           "id": "r424",
           "type": "member",
           "text": "Performed with Kraftwerk",
+          "year": "1975-1991",
           "verified": true,
           "sources": [
             {
@@ -14186,6 +14257,7 @@
           "id": "r425",
           "type": "member",
           "text": "Performed with Kraftwerk",
+          "year": "1991",
           "verified": true,
           "sources": [
             {
@@ -14205,11 +14277,16 @@
           "id": "r426",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1968-1977, 1978-1979, 1997-2006, 2011-2017, 2025",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14224,11 +14301,16 @@
           "id": "r427",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1968-2017, 2025",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14243,11 +14325,16 @@
           "id": "r428",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1968-1980, 1982-1983, 1984, 1994, 1997-2006, 2011-2012, 2025",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14262,11 +14349,16 @@
           "id": "r429",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1968-1984, 1987, 1990-1994, 1997-2017, 2025",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14281,11 +14373,16 @@
           "id": "r430",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1979-1982, 1991-1992, 2006-2010",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14300,11 +14397,16 @@
           "id": "r431",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1979-1997, 1998-2004",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14319,11 +14421,16 @@
           "id": "r432",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1987-1997",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14338,11 +14445,16 @@
           "id": "r433",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1993-1994, 1995-1997",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14357,11 +14469,16 @@
           "id": "r434",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1988-1991, 1994-1995",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14376,11 +14493,16 @@
           "id": "r435",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1982-1984",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14395,11 +14517,16 @@
           "id": "r436",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1988-1990, 1994-1997",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14414,11 +14541,16 @@
           "id": "r437",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1980-1982, 1991-1992, 1998, 2006-2010",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14433,11 +14565,16 @@
           "id": "r438",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1983-1984, 1987",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14452,11 +14589,16 @@
           "id": "r439",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1986",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14471,11 +14613,16 @@
           "id": "r440",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1985-1986, 1987",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14490,11 +14637,16 @@
           "id": "r441",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1977-1978",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14509,11 +14661,16 @@
           "id": "r442",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1985-1987",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14528,11 +14685,16 @@
           "id": "r443",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1985-1986",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14547,11 +14709,16 @@
           "id": "r444",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1987",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14566,11 +14733,16 @@
           "id": "r445",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1986-1987",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14585,11 +14757,16 @@
           "id": "r446",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1987-1988",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14604,11 +14781,16 @@
           "id": "r447",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1979",
           "verified": false,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14623,11 +14805,16 @@
           "id": "r448",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1984",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14642,11 +14829,16 @@
           "id": "r449",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1985",
           "verified": false,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14661,11 +14853,16 @@
           "id": "r450",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1985",
           "verified": false,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14680,11 +14877,16 @@
           "id": "r451",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1988",
           "verified": true,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14699,11 +14901,16 @@
           "id": "r452",
           "type": "member",
           "text": "Listed among Black Sabbath group personnel",
+          "year": "1984",
           "verified": false,
           "sources": [
             {
               "label": "Black Sabbath - band history and personnel",
               "url": "https://www.allmusic.com/artist/black-sabbath-mn0000771438"
+            },
+            {
+              "label": "List of Black Sabbath and Heaven & Hell members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Black_Sabbath_and_Heaven_%26_Hell_members"
             }
           ]
         }
@@ -14718,6 +14925,7 @@
           "id": "r453",
           "type": "member",
           "text": "Performed with Pink Floyd",
+          "year": "1965-1968",
           "verified": true,
           "sources": [
             {
@@ -14737,6 +14945,7 @@
           "id": "r454",
           "type": "member",
           "text": "Performed with Pink Floyd",
+          "year": "1965-1994, 2005, 2007, 2013-2014, 2022",
           "verified": true,
           "sources": [
             {
@@ -14756,6 +14965,7 @@
           "id": "r455",
           "type": "member",
           "text": "Performed with Pink Floyd",
+          "year": "1965-1985, 2005",
           "verified": true,
           "sources": [
             {
@@ -14775,6 +14985,7 @@
           "id": "r456",
           "type": "member",
           "text": "Performed with Pink Floyd",
+          "year": "1965-1981, 1986-1994, 2005, 2007",
           "verified": true,
           "sources": [
             {
@@ -14794,6 +15005,7 @@
           "id": "r457",
           "type": "member",
           "text": "Performed with Pink Floyd",
+          "year": "1967-1994, 2005, 2007, 2013-2014, 2022",
           "verified": true,
           "sources": [
             {
@@ -14813,6 +15025,7 @@
           "id": "r458",
           "type": "member",
           "text": "Performed with Cabaret Voltaire",
+          "year": "1973-1994, 2009-2021",
           "verified": true,
           "sources": [
             {
@@ -14832,6 +15045,7 @@
           "id": "r459",
           "type": "member",
           "text": "Performed with Cabaret Voltaire",
+          "year": "1973-1994, 2025-2026",
           "verified": true,
           "sources": [
             {
@@ -14851,6 +15065,7 @@
           "id": "r460",
           "type": "member",
           "text": "Performed with Cabaret Voltaire",
+          "year": "1973-1981, 2025-2026",
           "verified": true,
           "sources": [
             {
@@ -14870,6 +15085,7 @@
           "id": "r461",
           "type": "member",
           "text": "Performed with Television",
+          "year": "1973-1978, 1991-1993, 2001-2023",
           "verified": true,
           "sources": [
             {
@@ -14889,6 +15105,7 @@
           "id": "r462",
           "type": "member",
           "text": "Performed with Television",
+          "year": "1973-1978, 1991-1993, 2001-2023",
           "verified": true,
           "sources": [
             {
@@ -14908,6 +15125,7 @@
           "id": "r463",
           "type": "member",
           "text": "Performed with Television",
+          "year": "1973-1978, 1991-1993, 2001-2007",
           "verified": true,
           "sources": [
             {
@@ -14927,6 +15145,7 @@
           "id": "r464",
           "type": "member",
           "text": "Performed with Television",
+          "year": "1973-1975",
           "verified": true,
           "sources": [
             {
@@ -14946,6 +15165,7 @@
           "id": "r465",
           "type": "member",
           "text": "Performed with Television",
+          "year": "1975-1978, 1991-1993, 2001-2023",
           "verified": true,
           "sources": [
             {
@@ -14965,6 +15185,7 @@
           "id": "r466",
           "type": "member",
           "text": "Performed with Television",
+          "year": "2007-2023",
           "verified": true,
           "sources": [
             {
@@ -14984,6 +15205,7 @@
           "id": "r467",
           "type": "member",
           "text": "Performed with Suicide",
+          "year": "1970-2016",
           "verified": true,
           "sources": [
             {
@@ -15003,6 +15225,7 @@
           "id": "r468",
           "type": "member",
           "text": "Performed with Suicide",
+          "year": "1970-2016",
           "verified": true,
           "sources": [
             {
@@ -15022,6 +15245,7 @@
           "id": "r469",
           "type": "member",
           "text": "Performed with Suicide",
+          "year": "1970-1971",
           "verified": true,
           "sources": [
             {
@@ -15041,11 +15265,16 @@
           "id": "r470",
           "type": "member",
           "text": "Performed with Suicide",
+          "year": "early 1970s",
           "verified": true,
           "sources": [
             {
               "label": "Suicide - band history and personnel",
               "url": "https://en.wikipedia.org/wiki/Suicide_(band)"
+            },
+            {
+              "label": "Martin Rev (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Martin_Rev_(album)"
             }
           ]
         }
@@ -15060,6 +15289,7 @@
           "id": "r471",
           "type": "member",
           "text": "Performed with Talking Heads",
+          "year": "1975-1991, 2002",
           "verified": true,
           "sources": [
             {
@@ -15079,6 +15309,7 @@
           "id": "r472",
           "type": "member",
           "text": "Performed with Talking Heads",
+          "year": "1975-1991, 2002",
           "verified": true,
           "sources": [
             {
@@ -15098,6 +15329,7 @@
           "id": "r473",
           "type": "member",
           "text": "Performed with Talking Heads",
+          "year": "1975-1991, 2002",
           "verified": true,
           "sources": [
             {
@@ -15117,6 +15349,7 @@
           "id": "r474",
           "type": "member",
           "text": "Performed with Talking Heads",
+          "year": "1977-1991, 2002",
           "verified": true,
           "sources": [
             {
@@ -15136,11 +15369,16 @@
           "id": "r475",
           "type": "member",
           "text": "Performed with The Smiths",
+          "year": "1982-1987",
           "verified": true,
           "sources": [
             {
               "label": "The Smiths - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-smiths-mn0000899530"
+            },
+            {
+              "label": "The Smiths - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Smiths"
             }
           ]
         }
@@ -15155,11 +15393,16 @@
           "id": "r476",
           "type": "member",
           "text": "Performed with The Smiths",
+          "year": "1982-1987",
           "verified": true,
           "sources": [
             {
               "label": "The Smiths - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-smiths-mn0000899530"
+            },
+            {
+              "label": "The Smiths - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Smiths"
             }
           ]
         }
@@ -15174,11 +15417,16 @@
           "id": "r477",
           "type": "member",
           "text": "Performed with The Smiths",
+          "year": "1982-1987",
           "verified": true,
           "sources": [
             {
               "label": "The Smiths - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-smiths-mn0000899530"
+            },
+            {
+              "label": "The Smiths - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Smiths"
             }
           ]
         }
@@ -15193,11 +15441,16 @@
           "id": "r478",
           "type": "member",
           "text": "Performed with The Smiths",
+          "year": "1982-1987",
           "verified": true,
           "sources": [
             {
               "label": "The Smiths - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-smiths-mn0000899530"
+            },
+            {
+              "label": "The Smiths - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Smiths"
             }
           ]
         }
@@ -15212,11 +15465,16 @@
           "id": "r479",
           "type": "member",
           "text": "Performed with The Smiths",
+          "year": "1986",
           "verified": true,
           "sources": [
             {
               "label": "The Smiths - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-smiths-mn0000899530"
+            },
+            {
+              "label": "The Smiths - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Smiths"
             }
           ]
         }
@@ -15231,11 +15489,16 @@
           "id": "r480",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1976-2018",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15250,11 +15513,16 @@
           "id": "r481",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1979-1995",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15269,11 +15537,16 @@
           "id": "r482",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1977-1978, 1981-1986, 1993-1996, 1997-1998",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15288,11 +15561,16 @@
           "id": "r483",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1979-1998",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15307,11 +15585,16 @@
           "id": "r484",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1983-1989, 1994-1996",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15326,11 +15609,16 @@
           "id": "r485",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1986-1997",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15345,11 +15633,16 @@
           "id": "r486",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "2006-2018",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15364,11 +15657,16 @@
           "id": "r487",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "2002-2016",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15383,11 +15681,16 @@
           "id": "r488",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1995-2001",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15402,11 +15705,16 @@
           "id": "r489",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "2007-2018",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15421,11 +15729,16 @@
           "id": "r490",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1978-1982",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15440,11 +15753,16 @@
           "id": "r491",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1976-1979, 1989-1990",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15459,11 +15777,16 @@
           "id": "r492",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1980-1985",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15478,11 +15801,16 @@
           "id": "r493",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "2007-2018",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15497,11 +15825,16 @@
           "id": "r494",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1985-1986",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15516,11 +15849,16 @@
           "id": "r495",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1991-1995",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15535,11 +15873,16 @@
           "id": "r496",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1986-1990",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15554,11 +15897,16 @@
           "id": "r497",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "2001-2006",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15573,11 +15921,16 @@
           "id": "r498",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "2001-2003, 2004",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15592,11 +15945,16 @@
           "id": "r499",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1979-1980",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15611,11 +15969,16 @@
           "id": "r500",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "2000-2001, 2004-2006",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15630,11 +15993,16 @@
           "id": "r501",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "2006-2007",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15649,11 +16017,16 @@
           "id": "r502",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1976-1977",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15668,11 +16041,16 @@
           "id": "r503",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1976-1978",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15687,11 +16065,16 @@
           "id": "r504",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1978-1979",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15706,11 +16089,16 @@
           "id": "r505",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1998-2001",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15725,11 +16113,16 @@
           "id": "r506",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "2001",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15744,11 +16137,16 @@
           "id": "r507",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "2013-2015",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15763,11 +16161,16 @@
           "id": "r508",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "2001-2004",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15782,11 +16185,16 @@
           "id": "r509",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1978",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15801,11 +16209,16 @@
           "id": "r510",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1998",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15820,11 +16233,16 @@
           "id": "r511",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1990-1991",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15839,11 +16257,16 @@
           "id": "r512",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1998-2001",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15858,11 +16281,16 @@
           "id": "r513",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "2006-2007",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15877,11 +16305,16 @@
           "id": "r514",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "2006-2007",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15896,11 +16329,16 @@
           "id": "r515",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "2004-2006",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15915,11 +16353,16 @@
           "id": "r516",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1998-2000",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15934,11 +16377,16 @@
           "id": "r517",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1997-1998",
           "verified": true,
           "sources": [
             {
               "label": "The Fall - band history and personnel",
               "url": "https://www.allmusic.com/artist/the-fall-mn0000051376"
+            },
+            {
+              "label": "List of The Fall band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_the_Fall_band_members"
             }
           ]
         }
@@ -15953,6 +16401,7 @@
           "id": "r518",
           "type": "member",
           "text": "Performed with Magazine",
+          "year": "1977-1981, 2009-2011",
           "verified": true,
           "sources": [
             {
@@ -15972,6 +16421,7 @@
           "id": "r519",
           "type": "member",
           "text": "Performed with Magazine",
+          "year": "1977-1980",
           "verified": true,
           "sources": [
             {
@@ -15991,6 +16441,7 @@
           "id": "r520",
           "type": "member",
           "text": "Performed with Magazine",
+          "year": "1977-1981, 2009-2010",
           "verified": true,
           "sources": [
             {
@@ -16010,6 +16461,7 @@
           "id": "r521",
           "type": "member",
           "text": "Performed with Magazine",
+          "year": "1977-1978",
           "verified": true,
           "sources": [
             {
@@ -16029,6 +16481,7 @@
           "id": "r522",
           "type": "member",
           "text": "Performed with Magazine",
+          "year": "1977",
           "verified": true,
           "sources": [
             {
@@ -16048,6 +16501,7 @@
           "id": "r523",
           "type": "member",
           "text": "Performed with Magazine",
+          "year": "1977-1981, 2009-2011",
           "verified": true,
           "sources": [
             {
@@ -16067,6 +16521,7 @@
           "id": "r524",
           "type": "member",
           "text": "Performed with Magazine",
+          "year": "1978",
           "verified": true,
           "sources": [
             {
@@ -16086,6 +16541,7 @@
           "id": "r525",
           "type": "member",
           "text": "Performed with Magazine",
+          "year": "1978-1981, 2009-2011",
           "verified": true,
           "sources": [
             {
@@ -16105,6 +16561,7 @@
           "id": "r526",
           "type": "member",
           "text": "Performed with Magazine",
+          "year": "1980",
           "verified": true,
           "sources": [
             {
@@ -16124,6 +16581,7 @@
           "id": "r527",
           "type": "member",
           "text": "Performed with Magazine",
+          "year": "1981",
           "verified": true,
           "sources": [
             {
@@ -16143,6 +16601,7 @@
           "id": "r528",
           "type": "member",
           "text": "Performed with Magazine",
+          "year": "2009-2011",
           "verified": true,
           "sources": [
             {
@@ -16162,6 +16621,7 @@
           "id": "r529",
           "type": "member",
           "text": "Performed with Magazine",
+          "year": "2010-2011",
           "verified": true,
           "sources": [
             {
@@ -16181,6 +16641,7 @@
           "id": "r530",
           "type": "member",
           "text": "Performed with Magazine",
+          "year": "1977",
           "verified": true,
           "sources": [
             {
@@ -16200,6 +16661,7 @@
           "id": "r531",
           "type": "member",
           "text": "Performed with Gang of Four",
+          "year": "1976-1984, 1990-1991, 1993, 1995, 2004-2011, 2021-2025",
           "verified": true,
           "sources": [
             {
@@ -16219,6 +16681,7 @@
           "id": "r532",
           "type": "member",
           "text": "Performed with Gang of Four",
+          "year": "1976-1982, 2004-2006, 2021-2025",
           "verified": true,
           "sources": [
             {
@@ -16238,6 +16701,7 @@
           "id": "r533",
           "type": "member",
           "text": "Performed with Gang of Four",
+          "year": "2024-2025",
           "verified": true,
           "sources": [
             {
@@ -16257,6 +16721,7 @@
           "id": "r534",
           "type": "member",
           "text": "Performed with Gang of Four",
+          "year": "2025",
           "verified": true,
           "sources": [
             {
@@ -16276,6 +16741,7 @@
           "id": "r535",
           "type": "member",
           "text": "Performed with Gang of Four",
+          "year": "1976-1984, 1990-1991, 1993, 1995, 2004-2020",
           "verified": true,
           "sources": [
             {
@@ -16295,6 +16761,7 @@
           "id": "r536",
           "type": "member",
           "text": "Performed with Gang of Four",
+          "year": "1976",
           "verified": true,
           "sources": [
             {
@@ -16314,6 +16781,7 @@
           "id": "r537",
           "type": "member",
           "text": "Performed with Gang of Four",
+          "year": "1977-1981, 2004-2008",
           "verified": true,
           "sources": [
             {
@@ -16333,6 +16801,7 @@
           "id": "r538",
           "type": "member",
           "text": "Performed with Gang of Four",
+          "year": "1980",
           "verified": true,
           "sources": [
             {
@@ -16352,6 +16821,7 @@
           "id": "r539",
           "type": "member",
           "text": "Performed with Gang of Four",
+          "year": "1980-1984, 2021-2023",
           "verified": true,
           "sources": [
             {
@@ -16371,6 +16841,7 @@
           "id": "r540",
           "type": "member",
           "text": "Performed with Gang of Four",
+          "year": "1983-1984",
           "verified": true,
           "sources": [
             {
@@ -16390,6 +16861,7 @@
           "id": "r541",
           "type": "member",
           "text": "Performed with Gang of Four",
+          "year": "1990-1991",
           "verified": true,
           "sources": [
             {
@@ -16409,6 +16881,7 @@
           "id": "r542",
           "type": "member",
           "text": "Performed with Gang of Four",
+          "year": "2005-2013",
           "verified": true,
           "sources": [
             {
@@ -16428,6 +16901,7 @@
           "id": "r543",
           "type": "member",
           "text": "Performed with Gang of Four",
+          "year": "2008-2020",
           "verified": true,
           "sources": [
             {
@@ -16447,6 +16921,7 @@
           "id": "r544",
           "type": "member",
           "text": "Performed with Gang of Four",
+          "year": "2012-2020",
           "verified": true,
           "sources": [
             {
@@ -16466,6 +16941,7 @@
           "id": "r545",
           "type": "member",
           "text": "Performed with Gang of Four",
+          "year": "2014-2016",
           "verified": true,
           "sources": [
             {
@@ -16485,6 +16961,7 @@
           "id": "r546",
           "type": "member",
           "text": "Performed with Gang of Four",
+          "year": "2016-2020",
           "verified": true,
           "sources": [
             {
@@ -16504,6 +16981,7 @@
           "id": "r547",
           "type": "member",
           "text": "Performed with Gang of Four",
+          "year": "2021-2024",
           "verified": true,
           "sources": [
             {
@@ -16523,6 +17001,7 @@
           "id": "r548",
           "type": "member",
           "text": "Performed with Gang of Four",
+          "year": "2023-2024",
           "verified": true,
           "sources": [
             {
@@ -16542,6 +17021,7 @@
           "id": "r549",
           "type": "member",
           "text": "Performed with Mission of Burma",
+          "year": "1979-1983, 2002-2016",
           "verified": true,
           "sources": [
             {
@@ -16561,6 +17041,7 @@
           "id": "r550",
           "type": "member",
           "text": "Performed with Mission of Burma",
+          "year": "1979-1983, 2002-2016",
           "verified": true,
           "sources": [
             {
@@ -16580,6 +17061,7 @@
           "id": "r551",
           "type": "member",
           "text": "Performed with Mission of Burma",
+          "year": "1979-1983, 2002-2016",
           "verified": true,
           "sources": [
             {
@@ -16599,6 +17081,7 @@
           "id": "r552",
           "type": "member",
           "text": "Performed with Mission of Burma",
+          "year": "1979-1983",
           "verified": true,
           "sources": [
             {
@@ -16618,6 +17101,7 @@
           "id": "r553",
           "type": "member",
           "text": "Performed with Mission of Burma",
+          "year": "2002-2016",
           "verified": true,
           "sources": [
             {
@@ -16637,6 +17121,7 @@
           "id": "r554",
           "type": "member",
           "text": "Performed with The Slits",
+          "year": "1976-1982, 2005-2010",
           "verified": true,
           "sources": [
             {
@@ -16656,6 +17141,7 @@
           "id": "r555",
           "type": "member",
           "text": "Performed with The Slits",
+          "year": "1976-1978",
           "verified": true,
           "sources": [
             {
@@ -16675,6 +17161,7 @@
           "id": "r556",
           "type": "member",
           "text": "Performed with The Slits",
+          "year": "1976",
           "verified": true,
           "sources": [
             {
@@ -16694,6 +17181,7 @@
           "id": "r557",
           "type": "member",
           "text": "Performed with The Slits",
+          "year": "1976-1977",
           "verified": true,
           "sources": [
             {
@@ -16713,6 +17201,7 @@
           "id": "r558",
           "type": "member",
           "text": "Performed with The Slits",
+          "year": "1976-1982, 2005-2010",
           "verified": true,
           "sources": [
             {
@@ -16732,6 +17221,7 @@
           "id": "r559",
           "type": "member",
           "text": "Performed with The Slits",
+          "year": "1977-1982",
           "verified": true,
           "sources": [
             {
@@ -16751,6 +17241,7 @@
           "id": "r560",
           "type": "member",
           "text": "Performed with The Slits",
+          "year": "1978-1980",
           "verified": true,
           "sources": [
             {
@@ -16770,6 +17261,7 @@
           "id": "r561",
           "type": "member",
           "text": "Performed with The Slits",
+          "year": "1980-1982",
           "verified": true,
           "sources": [
             {
@@ -16789,6 +17281,7 @@
           "id": "r562",
           "type": "member",
           "text": "Performed with The Slits",
+          "year": "1981",
           "verified": true,
           "sources": [
             {
@@ -16808,6 +17301,7 @@
           "id": "r563",
           "type": "member",
           "text": "Performed with The Slits",
+          "year": "2005-2010",
           "verified": true,
           "sources": [
             {
@@ -16827,6 +17321,7 @@
           "id": "r564",
           "type": "member",
           "text": "Performed with The Slits",
+          "year": "2005-2010",
           "verified": true,
           "sources": [
             {
@@ -16846,6 +17341,7 @@
           "id": "r565",
           "type": "member",
           "text": "Performed with The Slits",
+          "year": "2005-2010",
           "verified": true,
           "sources": [
             {
@@ -16865,6 +17361,7 @@
           "id": "r566",
           "type": "member",
           "text": "Performed with The Slits",
+          "year": "2005-2010",
           "verified": true,
           "sources": [
             {
@@ -16884,6 +17381,7 @@
           "id": "r567",
           "type": "member",
           "text": "Performed with The Slits",
+          "year": "2005-2010",
           "verified": true,
           "sources": [
             {
@@ -16903,6 +17401,7 @@
           "id": "r568",
           "type": "member",
           "text": "Performed with The Slits",
+          "year": "2007-2009",
           "verified": true,
           "sources": [
             {
@@ -16922,6 +17421,7 @@
           "id": "r569",
           "type": "member",
           "text": "Performed with Bauhaus",
+          "year": "1978-1983, 1998, 2005-2008, 2019, 2022-2023",
           "verified": true,
           "sources": [
             {
@@ -16941,6 +17441,7 @@
           "id": "r570",
           "type": "member",
           "text": "Performed with Bauhaus",
+          "year": "1978-1983, 1998, 2005-2008, 2019, 2022-2023",
           "verified": true,
           "sources": [
             {
@@ -16960,6 +17461,7 @@
           "id": "r571",
           "type": "member",
           "text": "Performed with Bauhaus",
+          "year": "1978-1983, 1998, 2005-2008, 2019, 2022-2023",
           "verified": true,
           "sources": [
             {
@@ -16979,6 +17481,7 @@
           "id": "r572",
           "type": "member",
           "text": "Performed with Bauhaus",
+          "year": "1978-1983, 1998, 2005-2008, 2019, 2022-2023",
           "verified": true,
           "sources": [
             {
@@ -16998,6 +17501,7 @@
           "id": "r573",
           "type": "member",
           "text": "Performed with Killing Joke",
+          "year": "1978-1996, 2002-",
           "verified": true,
           "sources": [
             {
@@ -17017,6 +17521,7 @@
           "id": "r574",
           "type": "member",
           "text": "Performed with Killing Joke",
+          "year": "1978-1987, 2008-",
           "verified": true,
           "sources": [
             {
@@ -17036,6 +17541,7 @@
           "id": "r575",
           "type": "member",
           "text": "Performed with Killing Joke",
+          "year": "1979-1982, 1992-1996, 2002-2003, 2008-",
           "verified": true,
           "sources": [
             {
@@ -17055,6 +17561,7 @@
           "id": "r576",
           "type": "member",
           "text": "Performed with Killing Joke",
+          "year": "1979-1996, 2002-2023",
           "verified": true,
           "sources": [
             {
@@ -17074,6 +17581,7 @@
           "id": "r577",
           "type": "member",
           "text": "Performed with Killing Joke",
+          "year": "1982-1987, 1990-1991, 2003-2007",
           "verified": true,
           "sources": [
             {
@@ -17093,6 +17601,7 @@
           "id": "r578",
           "type": "member",
           "text": "Performed with Killing Joke",
+          "year": "1988-1991",
           "verified": true,
           "sources": [
             {
@@ -17112,6 +17621,7 @@
           "id": "r579",
           "type": "member",
           "text": "Performed with Killing Joke",
+          "year": "1988-1990",
           "verified": true,
           "sources": [
             {
@@ -17131,6 +17641,7 @@
           "id": "r580",
           "type": "member",
           "text": "Performed with Killing Joke",
+          "year": "1993-1996",
           "verified": true,
           "sources": [
             {
@@ -17150,6 +17661,7 @@
           "id": "r581",
           "type": "member",
           "text": "Performed with Killing Joke",
+          "year": "2005-2008",
           "verified": true,
           "sources": [
             {
@@ -17169,6 +17681,7 @@
           "id": "r582",
           "type": "member",
           "text": "Performed with Killing Joke",
+          "year": "1984-1990",
           "verified": true,
           "sources": [
             {
@@ -17188,6 +17701,7 @@
           "id": "r583",
           "type": "member",
           "text": "Performed with Killing Joke",
+          "year": "1987-1988",
           "verified": true,
           "sources": [
             {
@@ -17207,6 +17721,7 @@
           "id": "r584",
           "type": "member",
           "text": "Performed with Killing Joke",
+          "year": "1990-1991",
           "verified": true,
           "sources": [
             {
@@ -17226,6 +17741,7 @@
           "id": "r585",
           "type": "member",
           "text": "Performed with Killing Joke",
+          "year": "1994-1996, 2002-2005",
           "verified": true,
           "sources": [
             {
@@ -17245,6 +17761,7 @@
           "id": "r586",
           "type": "member",
           "text": "Performed with Killing Joke",
+          "year": "1996",
           "verified": true,
           "sources": [
             {
@@ -17264,6 +17781,7 @@
           "id": "r587",
           "type": "member",
           "text": "Performed with Killing Joke",
+          "year": "2002-2003",
           "verified": true,
           "sources": [
             {
@@ -17283,6 +17801,7 @@
           "id": "r588",
           "type": "member",
           "text": "Performed with Killing Joke",
+          "year": "1988",
           "verified": true,
           "sources": [
             {
@@ -17302,6 +17821,7 @@
           "id": "r589",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1977",
           "verified": true,
           "sources": [
             {
@@ -17321,6 +17841,7 @@
           "id": "r590",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1978",
           "verified": true,
           "sources": [
             {
@@ -17340,6 +17861,7 @@
           "id": "r591",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1980-1981",
           "verified": true,
           "sources": [
             {
@@ -17359,6 +17881,7 @@
           "id": "r592",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1996-1997",
           "verified": true,
           "sources": [
             {
@@ -17378,6 +17901,7 @@
           "id": "r593",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "1998",
           "verified": true,
           "sources": [
             {
@@ -17397,6 +17921,7 @@
           "id": "r594",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "2017-2018",
           "verified": true,
           "sources": [
             {
@@ -17416,6 +17941,7 @@
           "id": "r595",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "2000-2001, 2003-2004",
           "verified": true,
           "sources": [
             {
@@ -17435,6 +17961,7 @@
           "id": "r596",
           "type": "member",
           "text": "Performed with The Fall",
+          "year": "2003-2004",
           "verified": true,
           "sources": [
             {
@@ -17454,6 +17981,7 @@
           "id": "r597",
           "type": "collaboration",
           "text": "Featured vocalist on The Velvet Underground & Nico and performed with the group",
+          "year": "1966-1967",
           "verified": true,
           "sources": [
             {
@@ -17473,6 +18001,7 @@
           "id": "r598",
           "type": "collaboration",
           "text": "Managed and promoted the band and brought Nico into the project",
+          "year": "1965-1967",
           "verified": true,
           "sources": [
             {
@@ -17492,11 +18021,16 @@
           "id": "r599",
           "type": "production",
           "text": "Produced the debut album The Stooges",
+          "year": "1969",
           "verified": true,
           "sources": [
             {
               "label": "Rhino - The Stooges",
               "url": "https://www.rhino.com/article/the-stooges"
+            },
+            {
+              "label": "The Stooges (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Stooges_(album)"
             }
           ]
         }
@@ -17531,6 +18065,7 @@
           "id": "r601",
           "type": "collaboration",
           "text": "Brought Nico into the Velvet Underground project",
+          "year": "1965",
           "verified": true,
           "sources": [
             {
@@ -17614,6 +18149,7 @@
           "id": "r605",
           "type": "member",
           "text": "Vocals; founding member",
+          "year": "1984-1987",
           "verified": true,
           "sources": [
             {
@@ -17633,6 +18169,7 @@
           "id": "r606",
           "type": "member",
           "text": "Guitar; founding member",
+          "year": "1984-1985",
           "verified": true,
           "sources": [
             {
@@ -17652,6 +18189,7 @@
           "id": "r607",
           "type": "member",
           "text": "Drums; founding member",
+          "year": "1984-1987",
           "verified": true,
           "sources": [
             {
@@ -17671,6 +18209,7 @@
           "id": "r608",
           "type": "member",
           "text": "Bass; founding member",
+          "year": "1984-1987",
           "verified": true,
           "sources": [
             {
@@ -17690,6 +18229,7 @@
           "id": "r609",
           "type": "member",
           "text": "Guitar",
+          "year": "1984-1987",
           "verified": true,
           "sources": [
             {
@@ -17709,6 +18249,7 @@
           "id": "r610",
           "type": "member",
           "text": "Guitar; replaced Steve Turner",
+          "year": "1985-1987",
           "verified": true,
           "sources": [
             {
@@ -17748,6 +18289,7 @@
           "id": "r612",
           "type": "member",
           "text": "Founder, lead vocals and songwriter",
+          "year": "1990-1991",
           "verified": true,
           "sources": [
             {
@@ -17767,6 +18309,7 @@
           "id": "r613",
           "type": "member",
           "text": "Bass",
+          "year": "1990-1991",
           "verified": true,
           "sources": [
             {
@@ -17786,6 +18329,7 @@
           "id": "r614",
           "type": "member",
           "text": "Rhythm, slide and acoustic guitar",
+          "year": "1990-1991",
           "verified": true,
           "sources": [
             {
@@ -17805,6 +18349,7 @@
           "id": "r615",
           "type": "member",
           "text": "Lead guitar",
+          "year": "1990-1991",
           "verified": true,
           "sources": [
             {
@@ -17824,6 +18369,7 @@
           "id": "r616",
           "type": "member",
           "text": "Drums and percussion",
+          "year": "1990-1991",
           "verified": true,
           "sources": [
             {
@@ -17903,6 +18449,7 @@
           "id": "r620",
           "type": "member",
           "text": "Founding member; electronics and programming",
+          "year": "1981-2025",
           "verified": true,
           "sources": [
             {
@@ -17922,6 +18469,7 @@
           "id": "r621",
           "type": "member",
           "text": "Keyboards and electronics",
+          "year": "1982-2025",
           "verified": true,
           "sources": [
             {
@@ -17941,6 +18489,7 @@
           "id": "r622",
           "type": "member",
           "text": "Vocals",
+          "year": "1982-2025",
           "verified": true,
           "sources": [
             {
@@ -17960,6 +18509,7 @@
           "id": "r623",
           "type": "member",
           "text": "Vocals and stage performance",
+          "year": "1983-2025",
           "verified": true,
           "sources": [
             {
@@ -17979,6 +18529,7 @@
           "id": "r624",
           "type": "touring",
           "text": "Live drums",
+          "year": "1997-2025",
           "verified": true,
           "sources": [
             {
@@ -18018,6 +18569,7 @@
           "id": "r626",
           "type": "touring",
           "text": "Early live drummer",
+          "year": "1982-1983",
           "verified": true,
           "sources": [
             {
@@ -18137,6 +18689,7 @@
           "id": "r632",
           "type": "member",
           "text": "Keyboards, programming and percussion",
+          "year": "1986, 1989-1996, 2002-2005, 2014-",
           "verified": true,
           "sources": [
             {
@@ -18176,6 +18729,7 @@
           "id": "r634",
           "type": "member",
           "text": "Keyboards, programming and percussion",
+          "year": "1990-1992, 1996-2001, 2002, 2005-2009",
           "verified": true,
           "sources": [
             {
@@ -18235,6 +18789,7 @@
           "id": "r637",
           "type": "touring",
           "text": "Live drums and guitar",
+          "year": "1995-1996, 2000-2006",
           "verified": true,
           "sources": [
             {
@@ -18394,6 +18949,7 @@
           "id": "r645",
           "type": "member",
           "text": "Co-founder; instruments and electronics",
+          "year": "1982-1996, 2000, 2003-2023",
           "verified": true,
           "sources": [
             {
@@ -18413,6 +18969,7 @@
           "id": "r646",
           "type": "member",
           "text": "Co-founder; vocals",
+          "year": "1982-1996, 2000, 2003-2023",
           "verified": true,
           "sources": [
             {
@@ -18532,11 +19089,16 @@
           "id": "r652",
           "type": "touring",
           "text": "Live drums",
+          "year": "2004-2023",
           "verified": true,
           "sources": [
             {
               "label": "Skinny Puppy - live personnel",
               "url": "https://www.last.fm/music/Skinny+Puppy/+wiki"
+            },
+            {
+              "label": "Skinny Puppy - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Skinny_Puppy"
             }
           ]
         }
@@ -18551,11 +19113,16 @@
           "id": "r653",
           "type": "touring",
           "text": "Live guitar",
+          "year": "2015-2023",
           "verified": true,
           "sources": [
             {
               "label": "Skinny Puppy - live personnel",
               "url": "https://www.last.fm/music/Skinny+Puppy/+wiki"
+            },
+            {
+              "label": "Skinny Puppy - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Skinny_Puppy"
             }
           ]
         }
@@ -18590,6 +19157,7 @@
           "id": "r655",
           "type": "member",
           "text": "Founder; vocals, guitar and programming",
+          "year": "1981-2008, 2011-2013, 2014-",
           "verified": true,
           "sources": [
             {
@@ -18609,6 +19177,7 @@
           "id": "r656",
           "type": "member",
           "text": "Bass, keyboards, programming and vocals",
+          "year": "1986-2003, 2024-",
           "verified": true,
           "sources": [
             {
@@ -18628,6 +19197,7 @@
           "id": "r657",
           "type": "member",
           "text": "Keyboards",
+          "year": "2007-2008, 2011-2013, 2014-",
           "verified": true,
           "sources": [
             {
@@ -18647,6 +19217,7 @@
           "id": "r658",
           "type": "member",
           "text": "Guitar and backing vocals",
+          "year": "2015-",
           "verified": true,
           "sources": [
             {
@@ -18666,6 +19237,7 @@
           "id": "r659",
           "type": "member",
           "text": "Bass",
+          "year": "2019-",
           "verified": true,
           "sources": [
             {
@@ -18685,6 +19257,7 @@
           "id": "r660",
           "type": "member",
           "text": "Drums",
+          "year": "2024-",
           "verified": true,
           "sources": [
             {
@@ -18704,6 +19277,7 @@
           "id": "r661",
           "type": "member",
           "text": "Guitar",
+          "year": "2026-",
           "verified": true,
           "sources": [
             {
@@ -18723,6 +19297,7 @@
           "id": "r662",
           "type": "member",
           "text": "Drums",
+          "year": "1981-1984",
           "verified": true,
           "sources": [
             {
@@ -18742,6 +19317,7 @@
           "id": "r663",
           "type": "member",
           "text": "Keyboards",
+          "year": "1981-1983",
           "verified": true,
           "sources": [
             {
@@ -18761,6 +19337,7 @@
           "id": "r664",
           "type": "member",
           "text": "Bass",
+          "year": "1981-1983",
           "verified": true,
           "sources": [
             {
@@ -18780,6 +19357,7 @@
           "id": "r665",
           "type": "member",
           "text": "Keyboards",
+          "year": "1981",
           "verified": true,
           "sources": [
             {
@@ -18799,6 +19377,7 @@
           "id": "r666",
           "type": "member",
           "text": "Keyboards",
+          "year": "1982-1983",
           "verified": true,
           "sources": [
             {
@@ -18818,6 +19397,7 @@
           "id": "r667",
           "type": "member",
           "text": "Bass",
+          "year": "1982-1986",
           "verified": true,
           "sources": [
             {
@@ -18837,6 +19417,7 @@
           "id": "r668",
           "type": "member",
           "text": "Keyboards",
+          "year": "1982-1983",
           "verified": true,
           "sources": [
             {
@@ -18856,6 +19437,7 @@
           "id": "r669",
           "type": "member",
           "text": "Drums and programming",
+          "year": "1986-1995",
           "verified": true,
           "sources": [
             {
@@ -18875,6 +19457,7 @@
           "id": "r670",
           "type": "member",
           "text": "Guitar",
+          "year": "1989-1996, 2002-2007, 2011-2012",
           "verified": true,
           "sources": [
             {
@@ -18894,6 +19477,7 @@
           "id": "r671",
           "type": "member",
           "text": "Guitar",
+          "year": "1992-2003",
           "verified": true,
           "sources": [
             {
@@ -18913,6 +19497,7 @@
           "id": "r672",
           "type": "member",
           "text": "Drums and percussion",
+          "year": "1995-1999, 2003",
           "verified": true,
           "sources": [
             {
@@ -18932,6 +19517,7 @@
           "id": "r673",
           "type": "member",
           "text": "Guitar",
+          "year": "1996-1999",
           "verified": true,
           "sources": [
             {
@@ -18951,6 +19537,7 @@
           "id": "r674",
           "type": "member",
           "text": "Drums and percussion",
+          "year": "2003-2004",
           "verified": true,
           "sources": [
             {
@@ -18970,11 +19557,16 @@
           "id": "r675",
           "type": "member",
           "text": "Drums",
+          "year": "2004-2005",
           "verified": true,
           "sources": [
             {
               "label": "Ministry - personnel",
               "url": "https://www.metalkingdom.net/band/ministry-880"
+            },
+            {
+              "label": "Ministry (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Ministry_(band)"
             }
           ]
         }
@@ -18989,6 +19581,7 @@
           "id": "r676",
           "type": "member",
           "text": "Bass",
+          "year": "2004-2005",
           "verified": true,
           "sources": [
             {
@@ -19008,6 +19601,7 @@
           "id": "r677",
           "type": "member",
           "text": "Guitar and bass",
+          "year": "2005-2008, 2011-2013",
           "verified": true,
           "sources": [
             {
@@ -19027,6 +19621,7 @@
           "id": "r678",
           "type": "member",
           "text": "Bass and instruments",
+          "year": "2006-2007",
           "verified": true,
           "sources": [
             {
@@ -19046,6 +19641,7 @@
           "id": "r679",
           "type": "member",
           "text": "Guitar and bass",
+          "year": "2006-2008, 2014-2021",
           "verified": true,
           "sources": [
             {
@@ -19065,6 +19661,7 @@
           "id": "r680",
           "type": "member",
           "text": "Bass",
+          "year": "2007-2008, 2011-2013, 2014-2015, 2017-2019",
           "verified": true,
           "sources": [
             {
@@ -19084,6 +19681,7 @@
           "id": "r681",
           "type": "member",
           "text": "Drums",
+          "year": "2007-2008, 2011-2013, 2014-2016",
           "verified": true,
           "sources": [
             {
@@ -19103,6 +19701,7 @@
           "id": "r682",
           "type": "member",
           "text": "Bass",
+          "year": "2016-2017",
           "verified": true,
           "sources": [
             {
@@ -19122,6 +19721,7 @@
           "id": "r683",
           "type": "member",
           "text": "Drums",
+          "year": "2017-2019",
           "verified": true,
           "sources": [
             {
@@ -19141,6 +19741,7 @@
           "id": "r684",
           "type": "member",
           "text": "Turntables",
+          "year": "2017-2018",
           "verified": true,
           "sources": [
             {
@@ -19160,6 +19761,7 @@
           "id": "r685",
           "type": "member",
           "text": "Drums",
+          "year": "2020-2021",
           "verified": true,
           "sources": [
             {
@@ -19179,6 +19781,7 @@
           "id": "r686",
           "type": "member",
           "text": "Drums",
+          "year": "2016-2017, 2021-",
           "verified": true,
           "sources": [
             {
@@ -19198,6 +19801,7 @@
           "id": "r687",
           "type": "member",
           "text": "Guitar",
+          "year": "2014-2015, 2021-",
           "verified": true,
           "sources": [
             {
@@ -19257,6 +19861,7 @@
           "id": "r690",
           "type": "touring",
           "text": "Touring vocals and keyboards",
+          "year": "1988-1993",
           "verified": true,
           "sources": [
             {
@@ -19376,6 +19981,7 @@
           "id": "r696",
           "type": "member",
           "text": "Vocals and percussion",
+          "year": "1976-",
           "verified": true,
           "sources": [
             {
@@ -19395,6 +20001,7 @@
           "id": "r697",
           "type": "member",
           "text": "Vocals and keyboards",
+          "year": "1976-",
           "verified": true,
           "sources": [
             {
@@ -19414,6 +20021,7 @@
           "id": "r698",
           "type": "member",
           "text": "Vocals and percussion",
+          "year": "1976-1990, 1996-",
           "verified": true,
           "sources": [
             {
@@ -19433,6 +20041,7 @@
           "id": "r699",
           "type": "member",
           "text": "Guitar",
+          "year": "1976-1985",
           "verified": true,
           "sources": [
             {
@@ -19452,6 +20061,7 @@
           "id": "r700",
           "type": "member",
           "text": "Drums, then guitar and keyboards",
+          "year": "1976-",
           "verified": true,
           "sources": [
             {
@@ -19471,6 +20081,7 @@
           "id": "r701",
           "type": "touring",
           "text": "Touring bass",
+          "year": "1992-",
           "verified": true,
           "sources": [
             {
@@ -19490,6 +20101,7 @@
           "id": "r702",
           "type": "touring",
           "text": "Touring drums",
+          "year": "1992-2002, 2007-",
           "verified": true,
           "sources": [
             {
@@ -19509,6 +20121,7 @@
           "id": "r703",
           "type": "touring",
           "text": "Touring keyboards and guitar",
+          "year": "2016-",
           "verified": true,
           "sources": [
             {
@@ -19528,6 +20141,7 @@
           "id": "r704",
           "type": "touring",
           "text": "Touring guitar",
+          "year": "2023-",
           "verified": true,
           "sources": [
             {
@@ -19547,6 +20161,7 @@
           "id": "r705",
           "type": "touring",
           "text": "Touring keyboards and guitar",
+          "year": "1989-2007",
           "verified": true,
           "sources": [
             {
@@ -19566,6 +20181,7 @@
           "id": "r706",
           "type": "touring",
           "text": "Touring drums",
+          "year": "1989-1992, 2000-2007",
           "verified": true,
           "sources": [
             {
@@ -19585,6 +20201,7 @@
           "id": "r707",
           "type": "touring",
           "text": "Touring bass",
+          "year": "1989-1992, 1998-2002",
           "verified": true,
           "sources": [
             {
@@ -19604,6 +20221,7 @@
           "id": "r708",
           "type": "touring",
           "text": "Touring vocals and percussion",
+          "year": "1992-1994",
           "verified": true,
           "sources": [
             {
@@ -19623,6 +20241,7 @@
           "id": "r709",
           "type": "touring",
           "text": "Touring keyboards and guitar",
+          "year": "2007-2016",
           "verified": true,
           "sources": [
             {
@@ -19642,6 +20261,7 @@
           "id": "r710",
           "type": "touring",
           "text": "Touring guitar",
+          "year": "2013-2022",
           "verified": true,
           "sources": [
             {
@@ -19661,11 +20281,16 @@
           "id": "r711",
           "type": "member",
           "text": "Vocals",
+          "year": "1982-",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
             }
           ]
         }
@@ -19680,11 +20305,16 @@
           "id": "r712",
           "type": "member",
           "text": "Founding member; electronics and instruments",
+          "year": "1980-2003",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
             }
           ]
         }
@@ -19699,11 +20329,16 @@
           "id": "r713",
           "type": "member",
           "text": "Drums, keyboards and electronics",
+          "year": "1989, 1992-2003",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
             }
           ]
         }
@@ -19718,11 +20353,16 @@
           "id": "r714",
           "type": "member",
           "text": "Stage effects and electronics",
+          "year": "1980-",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
             }
           ]
         }
@@ -19737,11 +20377,16 @@
           "id": "r715",
           "type": "member",
           "text": "Early vocalist",
+          "year": "1980-1982",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
             }
           ]
         }
@@ -19756,11 +20401,16 @@
           "id": "r716",
           "type": "member",
           "text": "Founding member; bass",
+          "year": "1980-1982",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
             }
           ]
         }
@@ -19775,11 +20425,20 @@
           "id": "r717",
           "type": "member",
           "text": "Founding member; electronics",
+          "year": "1980-1983",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
+            },
+            {
+              "label": "Laibach - Znanje sveta",
+              "url": "https://www.znanjesveta.com/o/Laibach"
             }
           ]
         }
@@ -19794,11 +20453,16 @@
           "id": "r718",
           "type": "member",
           "text": "Electronics",
+          "year": "1981-1983",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
             }
           ]
         }
@@ -19813,11 +20477,16 @@
           "id": "r719",
           "type": "member",
           "text": "Electronics",
+          "year": "1982-1983",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
             }
           ]
         }
@@ -19832,11 +20501,16 @@
           "id": "r720",
           "type": "member",
           "text": "Vocals and synthesizer",
+          "year": "2006-2018",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
             }
           ]
         }
@@ -19851,11 +20525,16 @@
           "id": "r721",
           "type": "collaboration",
           "text": "Drums",
+          "year": "2006-2018",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
             }
           ]
         }
@@ -19870,11 +20549,20 @@
           "id": "r722",
           "type": "collaboration",
           "text": "Synthesizer",
+          "year": "2006-",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
+            },
+            {
+              "label": "Volk (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Volk_(album)"
             }
           ]
         }
@@ -19889,11 +20577,20 @@
           "id": "r723",
           "type": "collaboration",
           "text": "Keyboards",
+          "year": "2014-",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
+            },
+            {
+              "label": "Laibach (groupe) - Wikipédia",
+              "url": "https://fr.wikipedia.org/wiki/Laibach_(groupe)"
             }
           ]
         }
@@ -19908,11 +20605,20 @@
           "id": "r724",
           "type": "collaboration",
           "text": "Founding member",
+          "year": "1980",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
+            },
+            {
+              "label": "Laibach - Znanje sveta",
+              "url": "https://www.znanjesveta.com/o/Laibach"
             }
           ]
         }
@@ -19927,11 +20633,16 @@
           "id": "r725",
           "type": "collaboration",
           "text": "Drums",
+          "year": "1986-2006",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
             }
           ]
         }
@@ -19946,11 +20657,20 @@
           "id": "r726",
           "type": "collaboration",
           "text": "Bass",
+          "year": "2000",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
+            },
+            {
+              "label": "Laibach Revisited - Discogs credits",
+              "url": "https://www.discogs.com/release/14727890-Laibach-Laibach-Revisited"
             }
           ]
         }
@@ -19965,11 +20685,20 @@
           "id": "r727",
           "type": "collaboration",
           "text": "Guitar",
+          "year": "2000",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
+            },
+            {
+              "label": "Laibach Revisited - Discogs credits",
+              "url": "https://www.discogs.com/release/14727890-Laibach-Laibach-Revisited"
             }
           ]
         }
@@ -19984,11 +20713,16 @@
           "id": "r728",
           "type": "collaboration",
           "text": "Drums",
+          "year": "1982-1986",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
             }
           ]
         }
@@ -20003,11 +20737,24 @@
           "id": "r729",
           "type": "collaboration",
           "text": "Bass",
+          "year": "1986-1987",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
+            },
+            {
+              "label": "Dare Hočevar - Discogs profile",
+              "url": "https://www.discogs.com/artist/1094657-Dare-Ho%C4%8Devar"
+            },
+            {
+              "label": "Laibach - Trouser Press",
+              "url": "https://trouserpress.com/reviews/laibach/"
             }
           ]
         }
@@ -20027,6 +20774,10 @@
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
             }
           ]
         }
@@ -20041,11 +20792,20 @@
           "id": "r731",
           "type": "collaboration",
           "text": "Guitar",
+          "year": "1987",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
+            },
+            {
+              "label": "Oto Rimele - Guitarist festival",
+              "url": "https://www.guitar.ba/175-2/"
             }
           ]
         }
@@ -20060,11 +20820,20 @@
           "id": "r732",
           "type": "collaboration",
           "text": "Synthesizer",
+          "year": "2007-2013",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
+            },
+            {
+              "label": "Laibach (groupe) - Wikipédia",
+              "url": "https://fr.wikipedia.org/wiki/Laibach_(groupe)"
             }
           ]
         }
@@ -20079,11 +20848,16 @@
           "id": "r733",
           "type": "collaboration",
           "text": "Vocals and percussion",
+          "year": "2003, 2006",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
             }
           ]
         }
@@ -20098,11 +20872,20 @@
           "id": "r734",
           "type": "collaboration",
           "text": "Vocals and synthesizer",
+          "year": "2006",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
+            },
+            {
+              "label": "Volk (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Volk_(album)"
             }
           ]
         }
@@ -20117,11 +20900,20 @@
           "id": "r735",
           "type": "collaboration",
           "text": "Synthesizer",
+          "year": "2006",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
+            },
+            {
+              "label": "Volk (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Volk_(album)"
             }
           ]
         }
@@ -20136,11 +20928,20 @@
           "id": "r736",
           "type": "collaboration",
           "text": "Vocals",
+          "year": "1988",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
+            },
+            {
+              "label": "Anja Rupel - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Anja_Rupel"
             }
           ]
         }
@@ -20155,11 +20956,20 @@
           "id": "r737",
           "type": "collaboration",
           "text": "Electronics and production",
+          "year": "1983-",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
+            },
+            {
+              "label": "Laibach Revisited - Discogs credits",
+              "url": "https://www.discogs.com/release/14727890-Laibach-Laibach-Revisited"
             }
           ]
         }
@@ -20174,11 +20984,20 @@
           "id": "r738",
           "type": "collaboration",
           "text": "Synthesizer",
+          "year": "2003",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
+            },
+            {
+              "label": "Damjan Bizilj obituary - Nadlani",
+              "url": "https://www.nadlani.si/novice/slavni/slovenska-glasba-v-soku-umrl-je-damjan/"
             }
           ]
         }
@@ -20193,11 +21012,16 @@
           "id": "r739",
           "type": "collaboration",
           "text": "Vocals and percussion",
+          "year": "2003, 2006",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
             }
           ]
         }
@@ -20212,11 +21036,16 @@
           "id": "r740",
           "type": "collaboration",
           "text": "Saxophone",
+          "year": "1984-1985",
           "verified": true,
           "sources": [
             {
               "label": "Laibach - personnel",
               "url": "https://www.discogs.com/artist/25404-Laibach"
+            },
+            {
+              "label": "Laibach - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laibach"
             }
           ]
         }
@@ -20231,11 +21060,16 @@
           "id": "r741",
           "type": "member",
           "text": "Lead vocals",
+          "year": "1980-",
           "verified": true,
           "sources": [
             {
               "label": "Depeche Mode - personnel",
               "url": "https://theshfl.com/guide/The-Depeche-Mode-Journey"
+            },
+            {
+              "label": "Depeche Mode - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Depeche_Mode"
             }
           ]
         }
@@ -20250,11 +21084,16 @@
           "id": "r742",
           "type": "member",
           "text": "Songwriter, keyboards, guitar and vocals",
+          "year": "1980-",
           "verified": true,
           "sources": [
             {
               "label": "Depeche Mode - personnel",
               "url": "https://theshfl.com/guide/The-Depeche-Mode-Journey"
+            },
+            {
+              "label": "Depeche Mode - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Depeche_Mode"
             }
           ]
         }
@@ -20269,11 +21108,16 @@
           "id": "r743",
           "type": "member",
           "text": "Keyboards",
+          "year": "1980-2022",
           "verified": true,
           "sources": [
             {
               "label": "Depeche Mode - personnel",
               "url": "https://theshfl.com/guide/The-Depeche-Mode-Journey"
+            },
+            {
+              "label": "Depeche Mode - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Depeche_Mode"
             }
           ]
         }
@@ -20288,11 +21132,16 @@
           "id": "r744",
           "type": "member",
           "text": "Founding member; keyboards and songwriting",
+          "year": "1980-1981",
           "verified": true,
           "sources": [
             {
               "label": "Depeche Mode - personnel",
               "url": "https://theshfl.com/guide/The-Depeche-Mode-Journey"
+            },
+            {
+              "label": "Depeche Mode - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Depeche_Mode"
             }
           ]
         }
@@ -20307,11 +21156,16 @@
           "id": "r745",
           "type": "member",
           "text": "Keyboards and arrangements",
+          "year": "1982-1995",
           "verified": true,
           "sources": [
             {
               "label": "Depeche Mode - personnel",
               "url": "https://theshfl.com/guide/The-Depeche-Mode-Journey"
+            },
+            {
+              "label": "Depeche Mode - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Depeche_Mode"
             }
           ]
         }
@@ -20326,6 +21180,7 @@
           "id": "r746",
           "type": "touring",
           "text": "Touring drums",
+          "year": "1997-2024",
           "verified": true,
           "sources": [
             {
@@ -20345,6 +21200,7 @@
           "id": "r747",
           "type": "touring",
           "text": "Touring keyboards, bass and vocals",
+          "year": "1998-2024",
           "verified": true,
           "sources": [
             {
@@ -20364,6 +21220,7 @@
           "id": "r748",
           "type": "touring",
           "text": "Touring backing vocals",
+          "year": "1993-1994",
           "verified": true,
           "sources": [
             {
@@ -20383,6 +21240,7 @@
           "id": "r749",
           "type": "touring",
           "text": "Touring backing vocals",
+          "year": "1993-1994",
           "verified": true,
           "sources": [
             {
@@ -20402,6 +21260,7 @@
           "id": "r750",
           "type": "touring",
           "text": "Touring keyboards in place of Andy Fletcher",
+          "year": "1994",
           "verified": true,
           "sources": [
             {
@@ -20421,6 +21280,7 @@
           "id": "r751",
           "type": "touring",
           "text": "Keyboards at the 1997 Ultra Party performances",
+          "year": "1997",
           "verified": true,
           "sources": [
             {
@@ -20440,6 +21300,7 @@
           "id": "r752",
           "type": "touring",
           "text": "Touring backing vocals",
+          "year": "1998",
           "verified": true,
           "sources": [
             {
@@ -20459,6 +21320,7 @@
           "id": "r753",
           "type": "touring",
           "text": "Touring backing vocals",
+          "year": "1998, 2001, 2005-2006",
           "verified": true,
           "sources": [
             {
@@ -20478,6 +21340,7 @@
           "id": "r754",
           "type": "touring",
           "text": "Touring backing vocals",
+          "year": "2001, 2005-2006",
           "verified": true,
           "sources": [
             {
@@ -20497,6 +21360,7 @@
           "id": "r755",
           "type": "member",
           "text": "Founding vocalist and instrumentalist",
+          "year": "1980-",
           "verified": true,
           "sources": [
             {
@@ -20516,6 +21380,7 @@
           "id": "r756",
           "type": "member",
           "text": "Founding percussionist",
+          "year": "1980-",
           "verified": true,
           "sources": [
             {
@@ -20535,6 +21400,7 @@
           "id": "r757",
           "type": "member",
           "text": "Early bassist",
+          "year": "1980",
           "verified": true,
           "sources": [
             {
@@ -20554,6 +21420,7 @@
           "id": "r758",
           "type": "member",
           "text": "Early keyboardist",
+          "year": "1980",
           "verified": true,
           "sources": [
             {
@@ -20573,6 +21440,7 @@
           "id": "r759",
           "type": "member",
           "text": "Bass, guitar and electronics",
+          "year": "1981-2025",
           "verified": true,
           "sources": [
             {
@@ -20592,6 +21460,7 @@
           "id": "r760",
           "type": "member",
           "text": "Percussion",
+          "year": "1981-1995",
           "verified": true,
           "sources": [
             {
@@ -20611,6 +21480,7 @@
           "id": "r761",
           "type": "member",
           "text": "Bass",
+          "year": "1981-1994",
           "verified": true,
           "sources": [
             {
@@ -20630,6 +21500,7 @@
           "id": "r762",
           "type": "member",
           "text": "Bass and keyboards",
+          "year": "1995",
           "verified": true,
           "sources": [
             {
@@ -20649,6 +21520,7 @@
           "id": "r763",
           "type": "member",
           "text": "Guitar",
+          "year": "1997-",
           "verified": true,
           "sources": [
             {
@@ -20668,6 +21540,7 @@
           "id": "r764",
           "type": "member",
           "text": "Percussion",
+          "year": "1997-",
           "verified": true,
           "sources": [
             {
@@ -20687,6 +21560,7 @@
           "id": "r765",
           "type": "member",
           "text": "Bass",
+          "year": "2026-",
           "verified": true,
           "sources": [
             {
@@ -20706,6 +21580,7 @@
           "id": "r766",
           "type": "touring",
           "text": "Touring keyboards",
+          "year": "1997-2013",
           "verified": true,
           "sources": [
             {
@@ -20725,6 +21600,7 @@
           "id": "r767",
           "type": "touring",
           "text": "Touring keyboards",
+          "year": "2014-",
           "verified": true,
           "sources": [
             {
@@ -20744,6 +21620,7 @@
           "id": "r768",
           "type": "member",
           "text": "Vocals, sampler and guitar",
+          "year": "1985-",
           "verified": true,
           "sources": [
             {
@@ -20763,6 +21640,7 @@
           "id": "r769",
           "type": "member",
           "text": "Sampler",
+          "year": "1985-1988, 2012-",
           "verified": true,
           "sources": [
             {
@@ -20782,6 +21660,7 @@
           "id": "r770",
           "type": "member",
           "text": "Drums",
+          "year": "1985-1987",
           "verified": true,
           "sources": [
             {
@@ -20801,6 +21680,7 @@
           "id": "r771",
           "type": "member",
           "text": "Drums",
+          "year": "1986-1996",
           "verified": true,
           "sources": [
             {
@@ -20820,6 +21700,7 @@
           "id": "r772",
           "type": "member",
           "text": "Sampler and guitar; also known as Al Comet",
+          "year": "1989-2012",
           "verified": true,
           "sources": [
             {
@@ -20839,6 +21720,7 @@
           "id": "r773",
           "type": "member",
           "text": "Drums and electronics",
+          "year": "1997-",
           "verified": true,
           "sources": [
             {
@@ -20858,6 +21740,7 @@
           "id": "r774",
           "type": "member",
           "text": "Guitar and electronics",
+          "year": "2006-2011",
           "verified": true,
           "sources": [
             {
@@ -20877,6 +21760,7 @@
           "id": "r775",
           "type": "production",
           "text": "Longtime studio producer",
+          "year": "1985-1995, 2006-2010",
           "verified": true,
           "sources": [
             {
@@ -20896,6 +21780,7 @@
           "id": "r776",
           "type": "member",
           "text": "Vocals, programming and instruments",
+          "year": "1982-",
           "verified": true,
           "sources": [
             {
@@ -20915,6 +21800,7 @@
           "id": "r777",
           "type": "member",
           "text": "Vocals and guitar",
+          "year": "1982-2025",
           "verified": true,
           "sources": [
             {
@@ -20934,6 +21820,7 @@
           "id": "r778",
           "type": "member",
           "text": "Keyboards and percussion",
+          "year": "1982-1987, 2019-",
           "verified": true,
           "sources": [
             {
@@ -20953,6 +21840,7 @@
           "id": "r779",
           "type": "member",
           "text": "Drums",
+          "year": "1992-1995, 2007-2019, 2025-",
           "verified": true,
           "sources": [
             {
@@ -20972,6 +21860,7 @@
           "id": "r780",
           "type": "member",
           "text": "Drums",
+          "year": "1987-1988",
           "verified": true,
           "sources": [
             {
@@ -20991,6 +21880,7 @@
           "id": "r781",
           "type": "member",
           "text": "Drums",
+          "year": "1989-1992",
           "verified": true,
           "sources": [
             {
@@ -21010,6 +21900,7 @@
           "id": "r782",
           "type": "touring",
           "text": "Live drums",
+          "year": "1994-1995",
           "verified": true,
           "sources": [
             {
@@ -21029,6 +21920,7 @@
           "id": "r783",
           "type": "touring",
           "text": "Live guitar and percussion",
+          "year": "1995",
           "verified": true,
           "sources": [
             {
@@ -21048,6 +21940,7 @@
           "id": "r784",
           "type": "touring",
           "text": "Live drums",
+          "year": "2006-2007",
           "verified": true,
           "sources": [
             {
@@ -21067,6 +21960,7 @@
           "id": "r785",
           "type": "touring",
           "text": "Live percussion",
+          "year": "2024",
           "verified": true,
           "sources": [
             {
@@ -21086,6 +21980,7 @@
           "id": "r786",
           "type": "collaboration",
           "text": "Songwriter and art director associated with the group",
+          "year": "2026",
           "verified": true,
           "sources": [
             {
@@ -21105,6 +22000,7 @@
           "id": "r787",
           "type": "member",
           "text": "Vocals and guitar",
+          "year": "1976-1980, 1985-1992, 1999-",
           "verified": true,
           "sources": [
             {
@@ -21124,6 +22020,7 @@
           "id": "r788",
           "type": "member",
           "text": "Bass and vocals",
+          "year": "1976-1980, 1985-1992, 1999-",
           "verified": true,
           "sources": [
             {
@@ -21143,6 +22040,7 @@
           "id": "r789",
           "type": "member",
           "text": "Drums; also known as Robert Gotobed",
+          "year": "1976-1980, 1985-1990, 1999-",
           "verified": true,
           "sources": [
             {
@@ -21162,6 +22060,7 @@
           "id": "r790",
           "type": "member",
           "text": "Guitar",
+          "year": "1976-1980, 1985-1992, 1999-2004",
           "verified": true,
           "sources": [
             {
@@ -21181,6 +22080,7 @@
           "id": "r791",
           "type": "member",
           "text": "Early lead guitar",
+          "year": "1976-1977",
           "verified": true,
           "sources": [
             {
@@ -21200,6 +22100,7 @@
           "id": "r792",
           "type": "member",
           "text": "Guitar",
+          "year": "2010-",
           "verified": true,
           "sources": [
             {
@@ -21379,6 +22280,7 @@
           "id": "r801",
           "type": "influence",
           "text": "Named after the Swans EP Young God",
+          "year": "1985",
           "verified": true,
           "sources": [
             {
@@ -21558,11 +22460,16 @@
           "id": "r810",
           "type": "label",
           "text": "Released recordings including Play",
+          "year": "1995-2024",
           "verified": true,
           "sources": [
             {
               "label": "Moby / Mute Records - release or label history",
               "url": "https://old.mute.com/about"
+            },
+            {
+              "label": "Moby discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Moby_discography"
             }
           ]
         }
@@ -21577,11 +22484,16 @@
           "id": "r811",
           "type": "label",
           "text": "Label roster includes Throbbing Gristle",
+          "year": "1986, 2004, 2007",
           "verified": true,
           "sources": [
             {
               "label": "Throbbing Gristle / Mute Records - release or label history",
               "url": "https://old.mute.com/about"
+            },
+            {
+              "label": "Throbbing Gristle discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Throbbing_Gristle_discography"
             }
           ]
         }
@@ -21596,11 +22508,16 @@
           "id": "r812",
           "type": "label",
           "text": "Label roster includes Cabaret Voltaire",
+          "year": "1990-1991, 2002-2003, 2011, 2013-2014, 2019-2021",
           "verified": true,
           "sources": [
             {
               "label": "Cabaret Voltaire / Mute Records - release or label history",
               "url": "https://old.mute.com/about"
+            },
+            {
+              "label": "Cabaret Voltaire discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Cabaret_Voltaire_discography"
             }
           ]
         }
@@ -21615,11 +22532,16 @@
           "id": "r813",
           "type": "label",
           "text": "Label roster includes Can",
+          "year": "2021-2026",
           "verified": true,
           "sources": [
             {
               "label": "Can / Mute Records - release or label history",
               "url": "https://old.mute.com/about"
+            },
+            {
+              "label": "Can discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Can_discography"
             }
           ]
         }
@@ -21634,11 +22556,20 @@
           "id": "r814",
           "type": "label",
           "text": "Released recordings by Ministry",
+          "year": "1981, 1984-1985, 1987",
           "verified": true,
           "sources": [
             {
               "label": "Ministry / Wax Trax! Records - release or label history",
               "url": "https://en.wikipedia.org/wiki/Wax_Trax!_Records"
+            },
+            {
+              "label": "Wax Trax! Records discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Wax_Trax!_Records_discography"
+            },
+            {
+              "label": "Ministry discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Ministry_discography"
             }
           ]
         }
@@ -21653,11 +22584,20 @@
           "id": "r815",
           "type": "label",
           "text": "Released recordings by Front 242",
+          "year": "1983-1988",
           "verified": true,
           "sources": [
             {
               "label": "Front 242 / Wax Trax! Records - release or label history",
               "url": "https://en.wikipedia.org/wiki/Wax_Trax!_Records"
+            },
+            {
+              "label": "Wax Trax! Records discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Wax_Trax!_Records_discography"
+            },
+            {
+              "label": "Front 242 discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Front_242_discography"
             }
           ]
         }
@@ -21672,11 +22612,20 @@
           "id": "r816",
           "type": "label",
           "text": "Released recordings by Front Line Assembly",
+          "year": "1988-1990",
           "verified": true,
           "sources": [
             {
               "label": "Front Line Assembly / Wax Trax! Records - release or label history",
               "url": "https://en.wikipedia.org/wiki/Wax_Trax!_Records"
+            },
+            {
+              "label": "Wax Trax! Records discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Wax_Trax!_Records_discography"
+            },
+            {
+              "label": "Front Line Assembly discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Front_Line_Assembly_discography"
             }
           ]
         }
@@ -21691,11 +22640,20 @@
           "id": "r817",
           "type": "label",
           "text": "Released recordings by The Young Gods",
+          "year": "1987-1988",
           "verified": true,
           "sources": [
             {
               "label": "The Young Gods / Wax Trax! Records - release or label history",
               "url": "https://en.wikipedia.org/wiki/Wax_Trax!_Records"
+            },
+            {
+              "label": "Wax Trax! Records discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Wax_Trax!_Records_discography"
+            },
+            {
+              "label": "The Young Gods (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Young_Gods_(album)"
             }
           ]
         }
@@ -21710,11 +22668,20 @@
           "id": "r818",
           "type": "label",
           "text": "Released recordings by Coil",
+          "year": "1984-1994",
           "verified": true,
           "sources": [
             {
               "label": "Coil / Wax Trax! Records - release or label history",
               "url": "https://en.wikipedia.org/wiki/Wax_Trax!_Records"
+            },
+            {
+              "label": "Wax Trax! Records discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Wax_Trax!_Records_discography"
+            },
+            {
+              "label": "Coil - ihrtn.net band profile",
+              "url": "https://www.ihrtn.net/band-profile-coil/"
             }
           ]
         }
@@ -21729,11 +22696,16 @@
           "id": "r819",
           "type": "label",
           "text": "Released recordings by Laibach",
+          "year": "1986-1987",
           "verified": true,
           "sources": [
             {
               "label": "Laibach / Wax Trax! Records - release or label history",
               "url": "https://en.wikipedia.org/wiki/Wax_Trax!_Records"
+            },
+            {
+              "label": "Wax Trax! Records discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Wax_Trax!_Records_discography"
             }
           ]
         }
@@ -21748,11 +22720,16 @@
           "id": "r820",
           "type": "label",
           "text": "Released recordings by The Fall",
+          "year": "1980-1983",
           "verified": true,
           "sources": [
             {
               "label": "The Fall / Rough Trade Records - release or label history",
               "url": "https://shopusa.roughtraderecords.com/pages/about"
+            },
+            {
+              "label": "The Fall discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Fall_discography"
             }
           ]
         }
@@ -21767,11 +22744,16 @@
           "id": "r821",
           "type": "label",
           "text": "Released recordings by Cabaret Voltaire",
+          "year": "1978-1982",
           "verified": true,
           "sources": [
             {
               "label": "Cabaret Voltaire / Rough Trade Records - release or label history",
               "url": "https://shopusa.roughtraderecords.com/pages/about"
+            },
+            {
+              "label": "Cabaret Voltaire discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Cabaret_Voltaire_discography"
             }
           ]
         }
@@ -21786,11 +22768,16 @@
           "id": "r822",
           "type": "label",
           "text": "Released recordings by The Smiths",
+          "year": "1984-1988",
           "verified": true,
           "sources": [
             {
               "label": "The Smiths / Rough Trade Records - release or label history",
               "url": "https://shopusa.roughtraderecords.com/pages/about"
+            },
+            {
+              "label": "The Smiths discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Smiths_discography"
             }
           ]
         }
@@ -21865,11 +22852,16 @@
           "id": "r826",
           "type": "label",
           "text": "Released recordings during the 1980s",
+          "year": "1986-1987",
           "verified": true,
           "sources": [
             {
               "label": "Sonic Youth / SST Records - release or label history",
               "url": "https://en.wikipedia.org/wiki/SST_Records"
+            },
+            {
+              "label": "Sonic Youth discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sonic_Youth_discography"
             }
           ]
         }
@@ -21884,11 +22876,16 @@
           "id": "r827",
           "type": "label",
           "text": "Released recordings during the 1980s",
+          "year": "1988",
           "verified": true,
           "sources": [
             {
               "label": "Soundgarden / SST Records - release or label history",
               "url": "https://en.wikipedia.org/wiki/SST_Records"
+            },
+            {
+              "label": "Soundgarden discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Soundgarden_discography"
             }
           ]
         }
@@ -21923,11 +22920,16 @@
           "id": "r829",
           "type": "label",
           "text": "Handled US releases in the 1980s",
+          "year": "1987-1988",
           "verified": true,
           "sources": [
             {
               "label": "The Smiths / Sire Records - release or label history",
               "url": "https://www.loudersound.com/features/sire-records-the-best-albums"
+            },
+            {
+              "label": "The Smiths discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Smiths_discography"
             }
           ]
         }
@@ -21942,11 +22944,20 @@
           "id": "r830",
           "type": "label",
           "text": "Handled US releases in the 1980s",
+          "year": "1981-1993",
           "verified": true,
           "sources": [
             {
               "label": "Depeche Mode / Sire Records - release or label history",
               "url": "https://www.loudersound.com/features/sire-records-the-best-albums"
+            },
+            {
+              "label": "Speak & Spell - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Speak_%26_Spell_(album)"
+            },
+            {
+              "label": "Songs of Faith and Devotion - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Songs_of_Faith_and_Devotion"
             }
           ]
         }
@@ -21961,11 +22972,16 @@
           "id": "r831",
           "type": "label",
           "text": "Handled US releases in the 1980s",
+          "year": "1983-1984",
           "verified": true,
           "sources": [
             {
               "label": "The Cure / Sire Records - release or label history",
               "url": "https://www.loudersound.com/features/sire-records-the-best-albums"
+            },
+            {
+              "label": "The Cure discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Cure_discography"
             }
           ]
         }
@@ -21980,11 +22996,16 @@
           "id": "r832",
           "type": "label",
           "text": "Released Ministry recordings",
+          "year": "1985-1992",
           "verified": true,
           "sources": [
             {
               "label": "Ministry / Sire Records - release or label history",
               "url": "https://www.loudersound.com/features/sire-records-the-best-albums"
+            },
+            {
+              "label": "Ministry discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Ministry_discography"
             }
           ]
         }
@@ -21999,11 +23020,16 @@
           "id": "r833",
           "type": "label",
           "text": "Released their albums",
+          "year": "1967-1978",
           "verified": true,
           "sources": [
             {
               "label": "The Doors / Elektra Records - release or label history",
               "url": "https://ugly-things.com/elektra-records-75th-anniversary-2/"
+            },
+            {
+              "label": "The Doors discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Doors_discography"
             }
           ]
         }
@@ -22038,11 +23064,20 @@
           "id": "r835",
           "type": "label",
           "text": "Released Marquee Moon and Adventure",
+          "year": "1977-1978",
           "verified": true,
           "sources": [
             {
               "label": "Television / Elektra Records - release or label history",
               "url": "https://ugly-things.com/elektra-records-75th-anniversary-2/"
+            },
+            {
+              "label": "Marquee Moon - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marquee_Moon"
+            },
+            {
+              "label": "Adventure - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Adventure_(Television_album)"
             }
           ]
         }
@@ -22137,11 +23172,16 @@
           "id": "r842",
           "type": "label",
           "text": "Released recordings by Public Image Ltd",
+          "year": "1978-1992, 2018",
           "verified": true,
           "sources": [
             {
               "label": "Public Image Ltd / Virgin Records - release or label history",
               "url": "https://en.wikipedia.org/wiki/List_of_Virgin_Records_artists"
+            },
+            {
+              "label": "Public Image Ltd discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Public_Image_Ltd_discography"
             }
           ]
         }
@@ -22156,11 +23196,16 @@
           "id": "r843",
           "type": "label",
           "text": "Released recordings by Cabaret Voltaire",
+          "year": "1983-1985, 1992, 2001",
           "verified": true,
           "sources": [
             {
               "label": "Cabaret Voltaire / Virgin Records - release or label history",
               "url": "https://en.wikipedia.org/wiki/List_of_Virgin_Records_artists"
+            },
+            {
+              "label": "Cabaret Voltaire discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Cabaret_Voltaire_discography"
             }
           ]
         }
@@ -22175,11 +23220,16 @@
           "id": "r844",
           "type": "label",
           "text": "Released recordings by The Chemical Brothers",
+          "year": "1997-2019",
           "verified": true,
           "sources": [
             {
               "label": "The Chemical Brothers / Virgin Records - release or label history",
               "url": "https://en.wikipedia.org/wiki/List_of_Virgin_Records_artists"
+            },
+            {
+              "label": "The Chemical Brothers discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Chemical_Brothers_discography"
             }
           ]
         }
@@ -22194,11 +23244,16 @@
           "id": "r845",
           "type": "label",
           "text": "Released recordings by Neneh Cherry",
+          "year": "1989-1997",
           "verified": true,
           "sources": [
             {
               "label": "Neneh Cherry / Virgin Records - release or label history",
               "url": "https://en.wikipedia.org/wiki/List_of_Virgin_Records_artists"
+            },
+            {
+              "label": "Neneh Cherry discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Neneh_Cherry_discography"
             }
           ]
         }
@@ -22213,11 +23268,16 @@
           "id": "r846",
           "type": "label",
           "text": "Released recordings by Phil Collins",
+          "year": "1981-1993",
           "verified": true,
           "sources": [
             {
               "label": "Phil Collins / Virgin Records - release or label history",
               "url": "https://en.wikipedia.org/wiki/List_of_Virgin_Records_artists"
+            },
+            {
+              "label": "Phil Collins discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Phil_Collins_discography"
             }
           ]
         }
@@ -22252,11 +23312,16 @@
           "id": "r848",
           "type": "label",
           "text": "Released recordings by Front 242",
+          "year": "1988, 1994",
           "verified": true,
           "sources": [
             {
               "label": "Front 242 / Play It Again Sam - release or label history",
               "url": "https://en.wikipedia.org/wiki/PIAS_Recordings"
+            },
+            {
+              "label": "Front 242 discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Front_242_discography"
             }
           ]
         }
@@ -22271,11 +23336,16 @@
           "id": "r849",
           "type": "label",
           "text": "Released recordings by The Young Gods",
+          "year": "1987",
           "verified": true,
           "sources": [
             {
               "label": "The Young Gods / Play It Again Sam - release or label history",
               "url": "https://en.wikipedia.org/wiki/PIAS_Recordings"
+            },
+            {
+              "label": "The Young Gods (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Young_Gods_(album)"
             }
           ]
         }
@@ -22290,11 +23360,16 @@
           "id": "r850",
           "type": "label",
           "text": "Released recordings by Skinny Puppy",
+          "year": "1985-1987",
           "verified": true,
           "sources": [
             {
               "label": "Skinny Puppy / Play It Again Sam - release or label history",
               "url": "https://en.wikipedia.org/wiki/PIAS_Recordings"
+            },
+            {
+              "label": "Skinny Puppy discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Skinny_Puppy_discography"
             }
           ]
         }
@@ -22349,11 +23424,16 @@
           "id": "r853",
           "type": "label",
           "text": "Released the band\u2019s early albums on its own label",
+          "year": "1976-1980, 2002, 2004, 2007-2009, 2012",
           "verified": true,
           "sources": [
             {
               "label": "Throbbing Gristle / Industrial Records - release or label history",
               "url": "https://en.wikipedia.org/wiki/Throbbing_Gristle"
+            },
+            {
+              "label": "Throbbing Gristle discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Throbbing_Gristle_discography"
             }
           ]
         }
@@ -22368,11 +23448,16 @@
           "id": "r854",
           "type": "label",
           "text": "Released Mask and other records",
+          "year": "1981-1983",
           "verified": true,
           "sources": [
             {
               "label": "Bauhaus / Beggars Banquet Records - release or label history",
               "url": "https://en.wikipedia.org/wiki/Bauhaus_(band)"
+            },
+            {
+              "label": "Bauhaus discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bauhaus_discography"
             }
           ]
         }
@@ -22447,6 +23532,7 @@
           "id": "r858",
           "type": "label",
           "text": "Established to release Can\u2019s music",
+          "year": "1979-",
           "verified": true,
           "sources": [
             {
@@ -22466,6 +23552,7 @@
           "id": "r859",
           "type": "label",
           "text": "Released albums including Meddle and The Dark Side of the Moon",
+          "year": "1970-1979",
           "verified": true,
           "sources": [
             {
@@ -22485,11 +23572,16 @@
           "id": "r860",
           "type": "label",
           "text": "Released solo recordings",
+          "year": "1970",
           "verified": true,
           "sources": [
             {
               "label": "Syd Barrett / Harvest Records - release or label history",
               "url": "https://en.wikipedia.org/wiki/Harvest_Records"
+            },
+            {
+              "label": "The Madcap Laughs - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Madcap_Laughs"
             }
           ]
         }
@@ -22544,6 +23636,7 @@
           "id": "r864",
           "type": "label",
           "text": "Released the Berlin Trilogy albums",
+          "year": "1977-1979",
           "verified": true,
           "sources": [
             {
@@ -22663,11 +23756,16 @@
           "id": "r870",
           "type": "label",
           "text": "Released Broken and The Downward Spiral",
+          "year": "1992-2005",
           "verified": true,
           "sources": [
             {
               "label": "Nine Inch Nails / Nothing Records - release or label history",
               "url": "https://en.wikipedia.org/wiki/Nothing_Records"
+            },
+            {
+              "label": "Nine Inch Nails discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nine_Inch_Nails_discography"
             }
           ]
         }
@@ -22702,11 +23800,16 @@
           "id": "r873",
           "type": "label",
           "text": "Released Broken and later albums",
+          "year": "1992-2007, 2025-2026",
           "verified": true,
           "sources": [
             {
               "label": "Nine Inch Nails / Interscope Records - release or label history",
               "url": "https://en.wikipedia.org/wiki/Nine_Inch_Nails"
+            },
+            {
+              "label": "Nine Inch Nails discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nine_Inch_Nails_discography"
             }
           ]
         }
@@ -22901,6 +24004,7 @@
           "id": "r883",
           "type": "label",
           "text": "Released Portishead and Roseland NYC Live",
+          "year": "1997-1998",
           "verified": true,
           "sources": [
             {
