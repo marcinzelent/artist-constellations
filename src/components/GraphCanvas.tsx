@@ -531,7 +531,7 @@ export default function GraphCanvas({
         const url = URL.createObjectURL(svgBlob);
         const a = document.createElement("a");
         a.href = url;
-        a.download = "constellations-graph.svg";
+        a.download = "artist-constellations-graph.svg";
         a.click();
         URL.revokeObjectURL(url);
         return;
@@ -555,7 +555,7 @@ export default function GraphCanvas({
             const pngUrl = URL.createObjectURL(pngBlob);
             const a = document.createElement("a");
             a.href = pngUrl;
-            a.download = "constellations-graph.png";
+            a.download = "artist-constellations-graph.png";
             a.click();
             URL.revokeObjectURL(pngUrl);
           }, "image/png");

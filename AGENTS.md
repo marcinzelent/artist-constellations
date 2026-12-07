@@ -1,7 +1,7 @@
-# Constellations: guide for agents
+# Artist Constellations: guide for agents
 
-Constellations is a read-only, browse-only map of how musicians, writers and
-filmmakers connect (React + Vite + d3-force, built to a single
+Artist Constellations is a read-only, browse-only map of how musicians,
+writers and filmmakers connect (React + Vite + d3-force, built to a single
 `dist/index.html`). The app has no editor. All content lives in
 [`public/data/graph.json`](public/data/graph.json), and most work here means
 editing that file.

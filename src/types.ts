@@ -171,7 +171,7 @@ export function emptyGraphData(): GraphData {
   return {
     version: 1,
     meta: {
-      title: "Constellations",
+      title: "Artist Constellations",
       subtitle: "Interactive relationship graph",
     },
     nodeKinds: { ...DEFAULT_KIND_META },

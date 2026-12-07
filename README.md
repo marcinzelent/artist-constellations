@@ -1,4 +1,4 @@
-# Constellations
+# Artist Constellations
 
 An interactive map of how musicians, writers and filmmakers connect.
 

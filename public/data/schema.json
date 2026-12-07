@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Constellations Graph Dataset",
+  "title": "Artist Constellations Graph Dataset",
   "description": "External JSON format for artist/entity relationship graphs. Only `nodes` and `links` are required; link/reason IDs, metadata, scenes, nodeKinds, and reasonTypes are optional.",
   "type": "object",
   "required": ["nodes", "links"],

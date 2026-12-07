@@ -2,7 +2,7 @@
   "$schema": "./schema.json",
   "version": 1,
   "meta": {
-    "title": "Constellations",
+    "title": "Artist Constellations",
     "subtitle": "An interactive map of how musicians, writers and filmmakers connect",
     "headline": "Explore how artists connect",
     "description": "Click any node to see its connections and how far everyone else is. Hover or click a line to read why two artists are linked \u2014 each connection can carry multiple reasons, and more (and stronger) reasons draw a thicker line.",

@@ -169,7 +169,7 @@ export default function App() {
   const reasonKeys = useMemo(() => Object.keys(reasonMap), [reasonMap]);
   const sceneKeys = useMemo(() => Object.keys(sceneMap), [sceneMap]);
 
-  const title = data.meta?.title || "Constellations";
+  const title = data.meta?.title || "Artist Constellations";
   const subtitle = data.meta?.subtitle || "Interactive relationship graph";
 
   useEffect(() => {

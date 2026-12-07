@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Checks a Constellations dataset for problems the app would silently hide
+// Checks an Artist Constellations dataset for problems the app would silently hide
 // (dangling links, duplicate IDs, unknown kinds/scenes/types) and for data
 // quality issues worth fixing (disconnected clusters, missing years).
 //
