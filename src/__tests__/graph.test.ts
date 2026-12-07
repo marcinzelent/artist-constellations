@@ -32,19 +32,19 @@ const sampleGraph: GraphData = normalizeGraphData({
   ],
   links: [
     // Direct weak 2-hop route A -> D -> E (label links, weight 2 each)
-    { source: "a", target: "d", reasons: [{ type: "label", text: "Signed to D", year: "1982–1984", verified: true }] },
+    { source: "a", target: "d", reasons: [{ type: "label", text: "Signed to D", year: "1982-1984", verified: true }] },
     { source: "d", target: "e", reasons: [{ type: "label", text: "Also on D", year: "1985", verified: false }] },
     // Longer 3-hop route with strong member/collaboration ties A -> B -> C -> E
     {
       source: "a",
       target: "b",
       reasons: [
-        { type: "member", text: "Founder of B", year: "1979–1983", verified: true },
+        { type: "member", text: "Founder of B", year: "1979-1983", verified: true },
         { type: "production", text: "Produced debut", year: "1980", verified: true },
       ],
     },
     { source: "b", target: "c", reasons: [{ type: "member", text: "Co-member", year: "early 1980s", verified: true }] },
-    { source: "c", target: "e", reasons: [{ type: "collaboration", text: "Duo LP", year: "1991–92", verified: true }] },
+    { source: "c", target: "e", reasons: [{ type: "collaboration", text: "Duo LP", year: "1991-92", verified: true }] },
   ],
 });
 
@@ -98,19 +98,19 @@ describe("pathfinding and Yen's k-shortest paths", () => {
 describe("year parsing and timeline bounds", () => {
   it("parses single years, ranges, shorthand ranges, open-ended ranges, and decades", () => {
     expect(parseYearRange("1984")).toEqual([1984, 1984]);
-    expect(parseYearRange("1979–1984")).toEqual([1979, 1984]);
-    expect(parseYearRange("1981–82")).toEqual([1981, 1982]);
+    expect(parseYearRange("1979-1984")).toEqual([1979, 1984]);
+    expect(parseYearRange("1981-82")).toEqual([1981, 1982]);
     expect(parseYearRange("early 1980s")).toEqual([1980, 1983]);
     expect(parseYearRange("mid-1980s")).toEqual([1984, 1986]);
     expect(parseYearRange("late 1970s")).toEqual([1977, 1979]);
     expect(parseYearRange("1990s")).toEqual([1990, 1999]);
-    expect(parseYearRange("1982–")).toEqual([1982, new Date().getFullYear()]);
-    expect(parseYearRange("1982–1997, 2010–")).toEqual([1982, new Date().getFullYear()]);
+    expect(parseYearRange("1982-")).toEqual([1982, new Date().getFullYear()]);
+    expect(parseYearRange("1982-1997, 2010-")).toEqual([1982, new Date().getFullYear()]);
     expect(parseYearRange(undefined)).toBeNull();
   });
 
   it("filters reasons by year span and computes node years", () => {
-    const r = { id: "r1", type: "member", text: "Test", year: "1981–82" };
+    const r = { id: "r1", type: "member", text: "Test", year: "1981-82" };
     expect(reasonMatchesYearRange(r, 1980, 1985)).toBe(true);
     expect(reasonMatchesYearRange(r, 1983, 1990)).toBe(false);
     expect(datasetYearBounds(sampleGraph)).toEqual([1970, 1992]);

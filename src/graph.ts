@@ -67,7 +67,7 @@ export function edgeCost(
 /**
  * Dijkstra's shortest path supporting both link exclusions and node exclusions.
  * mode "shortest": fewest hops, ties broken by preferring stronger links.
- * mode "strongest": minimises sum of 1/score — favours chains of strong ties even if longer.
+ * mode "strongest": minimises sum of 1/score - favours chains of strong ties even if longer.
  */
 export function findPath(
   adj: Adj,
@@ -243,10 +243,10 @@ export function getSuggestedPaths(data: GraphData, adj: Adj, limit = 6): [string
 /* ---------------- Year & Timeline utilities ---------------- */
 
 /**
- * Parses a human-readable year or year span (e.g. "1984", "1979–1984", "1981–82", "early 1980s", "1990s")
+ * Parses a human-readable year or year span (e.g. "1984", "1979-1984", "1981-82", "early 1980s", "1990s")
  * into [startYear, endYear]. Returns null if no year can be extracted.
  */
-/** Open-ended spans ("1982–") run up to this year. */
+/** Open-ended spans ("1982-") run up to this year. */
 export const CURRENT_YEAR = new Date().getFullYear();
 
 export function parseYearRange(yearStr?: string): [number, number] | null {
@@ -256,7 +256,7 @@ export function parseYearRange(yearStr?: string): [number, number] | null {
 
   // Match decade expressions like "early 1980s", "mid-1980s", "late 1970s", "1990s"
   const decadeMatch = s.match(/(early|mid|late)?[\s-]*((?:19|20)\d0)s/i);
-  if (decadeMatch && !/(?:19|20)\d\d.*[-–].*(?:19|20)\d\d/.test(s)) {
+  if (decadeMatch && !/(?:19|20)\d\d.*-.*(?:19|20)\d\d/.test(s)) {
     const base = parseInt(decadeMatch[2], 10);
     const mod = (decadeMatch[1] ?? "").toLowerCase();
     if (mod === "early") return [base, base + 3];
@@ -270,16 +270,16 @@ export function parseYearRange(yearStr?: string): [number, number] | null {
   if (fourDigit.length === 0) return null;
 
   const first = fourDigit[0];
-  // Check for shorthand range like "1981–82" or "1976-79"
-  const shortRange = s.match(/\b((?:19|20)\d{2})\s*[-–—]\s*(\d{2})\b/);
+  // Check for shorthand range like "1981-82" or "1976-79"
+  const shortRange = s.match(/\b((?:19|20)\d{2})\s*-\s*(\d{2})\b/);
   if (shortRange && fourDigit.length === 1) {
     const century = Math.floor(first / 100) * 100;
     const second = century + parseInt(shortRange[2], 10);
     return [Math.min(first, second), Math.max(first, second)];
   }
 
-  // Check for open-ended range like "1982–"
-  if (/((?:19|20)\d{2})\s*[-–—]\s*$/.test(s)) {
+  // Check for open-ended range like "1982-"
+  if (/((?:19|20)\d{2})\s*-\s*$/.test(s)) {
     return [first, Math.max(first, CURRENT_YEAR)];
   }
 

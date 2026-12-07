@@ -59,7 +59,7 @@ Only `nodes` and `links` are required:
       "source": "gira",
       "target": "swans",
       "reasons": [
-        { "type": "member", "text": "Founded Swans", "year": "1982–1997, 2010–", "verified": true }
+        { "type": "member", "text": "Founded Swans", "year": "1982-1997, 2010-", "verified": true }
       ]
     }
   ]

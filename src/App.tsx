@@ -173,7 +173,7 @@ export default function App() {
   const subtitle = data.meta?.subtitle || "Interactive relationship graph";
 
   useEffect(() => {
-    document.title = data.meta?.subtitle ? `${title} — ${data.meta.subtitle}` : title;
+    document.title = data.meta?.subtitle ? `${title} - ${data.meta.subtitle}` : title;
   }, [title, data.meta?.subtitle]);
 
   // Visible nodes (respecting scene filters) & visible links (respecting type, strength, verified, and year range)
@@ -708,7 +708,7 @@ export default function App() {
                 <div className="mb-1.5 flex items-center justify-between text-xs">
                   <span className="font-semibold text-zinc-400">Year span</span>
                   <span className="font-mono text-amber-300">
-                    {yearFilter[0]} – {yearFilter[1]}
+                    {yearFilter[0]} - {yearFilter[1]}
                   </span>
                 </div>
                 <div className="grid grid-cols-2 gap-2">
@@ -941,7 +941,7 @@ function Overview({
   const headline = data.meta?.headline || "Explore the network";
   const description =
     data.meta?.description ||
-    "Click any node to see its connections and how far everyone else is. Hover or click a line to read why two nodes are linked — each connection can carry multiple reasons, and stronger reasons draw a thicker line.";
+    "Click any node to see its connections and how far everyone else is. Hover or click a line to read why two nodes are linked - each connection can carry multiple reasons, and stronger reasons draw a thicker line.";
   const sceneKeys = Object.keys(sceneMap);
   const sortedNodes = useMemo(() => [...data.nodes].sort((a, b) => a.name.localeCompare(b.name)), [data.nodes]);
 

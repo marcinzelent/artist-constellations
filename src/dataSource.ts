@@ -98,7 +98,7 @@ export async function fetchGraphFromUrl(url: string, signal?: AbortSignal): Prom
 
   const hint =
     window.location.protocol === "file:"
-      ? " Browsers block fetching local files over file:// — serve the app over HTTP."
+      ? " Browsers block fetching local files over file:// - serve the app over HTTP."
       : url !== DEFAULT_DATA_URL
         ? " Check the URL and confirm the server allows cross-origin (CORS) requests."
         : "";

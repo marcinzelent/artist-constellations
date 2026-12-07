@@ -58,8 +58,8 @@ order, and a trailing newline.
 ```json
 { "id": "l1", "source": "gira", "target": "swans", "reasons": [
   { "id": "r1", "type": "member", "text": "Founded Swans; singer, songwriter and sole constant member",
-    "year": "1982–1997, 2010–", "verified": true,
-    "sources": [{ "label": "Swans (band) — Wikipedia", "url": "https://en.wikipedia.org/wiki/Swans_(band)" }] } ] }
+    "year": "1982-1997, 2010-", "verified": true,
+    "sources": [{ "label": "Swans (band) - Wikipedia", "url": "https://en.wikipedia.org/wiki/Swans_(band)" }] } ] }
 ```
 
 - **One link per pair.** If two nodes are already linked, add a reason to the
@@ -89,7 +89,7 @@ order, and a trailing newline.
   influence). Example: Sonic Youth → Glenn Branca. Set `"directed": true` on
   influence reasons.
 - `year`: give it whenever a source states it. Accepted forms: `"1984"`,
-  `"1979–1984"`, `"1981–82"`, `"1982–"` (ongoing), `"1982–1997, 2010–"`,
+  `"1979-1984"`, `"1981-82"`, `"1982-"` (ongoing), `"1982-1997, 2010-"`,
   `"1990s"`, `"early 1980s"`. Leave it out rather than guess.
 - `sources`: at least one `{ "label", "url" }` per reason. The page must
   actually support the claim: an article on the artist, release or event, a
