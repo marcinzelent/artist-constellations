@@ -208,7 +208,7 @@ export default function GraphCanvas({
   useEffect(() => {
     const svg = select(svgRef.current!);
     const z = d3zoom<SVGSVGElement, unknown>()
-      .scaleExtent([0.16, 4])
+      .scaleExtent([0.08, 4])
       .filter((ev: Event) => {
         const t = ev.target as Element;
         if (ev.type !== "wheel" && t.closest?.(".gnode")) return false;
@@ -264,7 +264,7 @@ export default function GraphCanvas({
       const pad = isolatedNodeSet ? 220 : 160;
       const spanX = Math.max(180, x1 - x0 + pad);
       const spanY = Math.max(180, y1 - y0 + pad);
-      const k = Math.max(0.2, Math.min(1.45, 0.86 / Math.max(spanX / size.w, spanY / size.h)));
+      const k = Math.max(0.08, Math.min(1.45, 0.86 / Math.max(spanX / size.w, spanY / size.h)));
       const target = zoomIdentity
         .translate(size.w / 2 - ((x0 + x1) / 2) * k, size.h / 2 - ((y0 + y1) / 2) * k)
         .scale(k);
