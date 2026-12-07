@@ -250,18 +250,19 @@ export default function GraphCanvas({
   }, [effectiveIsolated, hasPath, pathNodes, selectedNode, visibleLinks]);
 
   const fitAll = useCallback(
-    (animate = true) => {
+    (animate = true, only?: Set<string>) => {
       const sourceMap = isolatedPositions ?? posRef.current;
+      const keep = only ?? isolatedNodeSet;
       const pts: { x?: number; y?: number }[] = [];
       for (const [id, p] of sourceMap) {
-        if (isolatedNodeSet && !isolatedNodeSet.has(id)) continue;
+        if (keep && !keep.has(id)) continue;
         pts.push(p);
       }
       if (!pts.length || !zoomRef.current || size.w < 10 || size.h < 10) return;
       const xs = pts.map((p) => p.x ?? 0);
       const ys = pts.map((p) => p.y ?? 0);
       const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
-      const pad = isolatedNodeSet ? 220 : 160;
+      const pad = keep ? 220 : 160;
       const spanX = Math.max(180, x1 - x0 + pad);
       const spanY = Math.max(180, y1 - y0 + pad);
       const k = Math.max(0.08, Math.min(1.45, 0.86 / Math.max(spanX / size.w, spanY / size.h)));
@@ -274,6 +275,9 @@ export default function GraphCanvas({
     },
     [isolatedPositions, isolatedNodeSet, size.w, size.h]
   );
+
+  const framedPathRef = useRef<string[]>([]);
+  framedPathRef.current = hasPath && !effectiveIsolated ? pathNodes : [];
 
   const zoomBy = useCallback((f: number) => {
     if (!zoomRef.current || !svgRef.current) return;
@@ -446,7 +450,11 @@ export default function GraphCanvas({
   // Fit viewport when dataset or layout mode changes
   useEffect(() => {
     if (!data.nodes.length || !zoomRef.current || size.w < 10) return;
-    const timer = setTimeout(() => fitAll(true), 160);
+    // A shared path link loads with a path already traced: frame it, not the whole graph.
+    const timer = setTimeout(() => {
+      const path = framedPathRef.current;
+      fitAll(true, path.length ? new Set(path) : undefined);
+    }, 160);
     return () => clearTimeout(timer);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [datasetKey, layoutMode, size.w > 10]);
@@ -484,6 +492,14 @@ export default function GraphCanvas({
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [effectiveIsolated, selectedNode, pathNodes.join(",")]);
+
+  // Frame a traced path (Isolate mode frames it in the effect above)
+  useEffect(() => {
+    if (!hasPath || effectiveIsolated || !zoomRef.current || size.w < 10) return;
+    const t = setTimeout(() => fitAll(true, new Set(pathNodes)), 40);
+    return () => clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pathNodes.join(","), effectiveIsolated]);
 
   // Focus on a node (skipped when Isolate mode auto-frames the ego graph)
   useEffect(() => {
