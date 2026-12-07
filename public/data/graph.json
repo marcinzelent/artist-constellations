@@ -6793,7 +6793,7 @@
         {
           "id": "r57",
           "type": "member",
-          "text": "Singer",
+          "text": "Nick Cave sang for The Birthday Party throughout the band's career",
           "year": "1978-1983",
           "verified": true,
           "sources": [
@@ -6813,7 +6813,7 @@
         {
           "id": "r58",
           "type": "member",
-          "text": "Guitarist",
+          "text": "Rowland S. Howard played guitar and wrote songs for The Birthday Party",
           "year": "1978-1983",
           "verified": true,
           "sources": [
@@ -8293,8 +8293,8 @@
         {
           "id": "r130",
           "type": "member",
-          "text": "Co-founder, vocals",
-          "year": "1981-1998",
+          "text": "Brendan Perry co-founded Dead Can Dance and sang vocals for the group",
+          "year": "1981-1998, 2005, 2011-",
           "verified": true,
           "sources": [
             {
@@ -8317,8 +8317,8 @@
         {
           "id": "r131",
           "type": "member",
-          "text": "Co-founder, vocals",
-          "year": "1981-1998",
+          "text": "Lisa Gerrard co-founded Dead Can Dance and sang vocals and percussion",
+          "year": "1981-1998, 2005, 2011-2022",
           "verified": true,
           "sources": [
             {
@@ -8385,7 +8385,7 @@
         {
           "id": "r135",
           "type": "member",
-          "text": "Singer and lyricist",
+          "text": "Ian Curtis sang vocals and wrote lyrics for Joy Division from 1976 to 1980",
           "year": "1976-1980",
           "verified": true,
           "sources": [
@@ -8409,7 +8409,7 @@
         {
           "id": "r136",
           "type": "member",
-          "text": "Bass",
+          "text": "Peter Hook co-founded Joy Division and played bass from 1976 to 1980",
           "year": "1976-1980",
           "verified": true,
           "sources": [
@@ -8433,7 +8433,7 @@
         {
           "id": "r137",
           "type": "member",
-          "text": "Guitar and vocals",
+          "text": "Bernard Sumner co-founded Joy Division and played guitar and keyboards",
           "year": "1976-1980",
           "verified": true,
           "sources": [
@@ -8508,9 +8508,9 @@
       "reasons": [
         {
           "id": "r140",
-          "type": "label",
-          "text": "Factory's in-house producer",
-          "year": "1978-",
+          "type": "production",
+          "text": "Martin Hannett co-founded Factory Records and produced records for its roster",
+          "year": "1978-1991",
           "verified": true,
           "sources": [
             {
