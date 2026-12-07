@@ -155,11 +155,54 @@ describe("schema validation, aliases, duplicate detection, and CSV round-trip", 
     for (const node of data.nodes) {
       expect(adj.get(node.id)?.length ?? 0).toBeGreaterThan(0);
     }
-    // Every link must be sourced and verified.
+    // Uncertain claims may be explicitly unverified, but all reasons need sources.
     for (const link of data.links) {
       for (const reason of link.reasons) {
-        expect(reason.verified).toBe(true);
+        expect(typeof reason.verified).toBe("boolean");
         expect(reason.sources?.length ?? 0).toBeGreaterThan(0);
+      }
+    }
+    const byName = new Map(data.nodes.map((node) => [node.name, node.id]));
+    // Representative historic label links are sourced release relationships, not current contracts.
+    for (const [artist, label] of [
+      ["Depeche Mode", "Mute Records"], ["Front 242", "Wax Trax! Records"],
+      ["Skinny Puppy", "Nettwerk"], ["Green River", "Sub Pop"],
+      ["Wire", "Harvest Records"], ["Bauhaus", "4AD"],
+      ["Nirvana", "DGC Records"], ["Pearl Jam", "Epic Records"],
+      ["The B-52s", "Warner Bros. Records"],
+    ]) {
+      const artistId = byName.get(artist);
+      const labelId = byName.get(label);
+      expect(data.nodes.find((node) => node.id === labelId)?.kind).toBe("label");
+      const link = data.links.find((item) =>
+        (item.source === artistId && item.target === labelId) ||
+        (item.target === artistId && item.source === labelId));
+      expect(link?.reasons.some((reason) => reason.type === "label" && reason.verified && reason.sources?.length)).toBe(true);
+    }
+    for (const [band, people] of [
+      ["Green River", ["Mark Arm", "Steve Turner", "Alex Vincent", "Jeff Ament", "Stone Gossard", "Bruce Fairweather", "Chuck Treece"]],
+      ["Temple of the Dog", ["Chris Cornell", "Jeff Ament", "Stone Gossard", "Mike McCready", "Matt Cameron", "Eddie Vedder", "Rick Parashar"]],
+      ["Front 242", ["Daniel Bressanutti", "Jean-Luc De Meyer", "Richard 23"]],
+      ["Front Line Assembly", ["Bill Leeb", "Rhys Fulber"]],
+      ["Skinny Puppy", ["Bill Leeb", "cEvin Key", "Nivek Ogre"]],
+      ["Ministry", ["Al Jourgensen", "Paul Raven"]],
+      ["The B-52s", ["Kate Pierson", "Sara Lee"]],
+      ["Laibach", ["Milan Fras", "Dejan Knez"]],
+      ["Depeche Mode", ["Dave Gahan", "Alan Wilder"]],
+      ["Einstürzende Neubauten", ["Blixa Bargeld", "N.U. Unruh"]],
+      ["The Young Gods", ["Franz Treichler", "Roli Mosimann"]],
+      ["Nitzer Ebb", ["Bon Harris", "Douglas McCarthy"]],
+      ["Wire", ["Colin Newman", "Robert Grey"]],
+    ] as const) {
+      const bandId = byName.get(band);
+      expect(bandId).toBeDefined();
+      for (const person of people) {
+        const personId = byName.get(person);
+        expect(personId).toBeDefined();
+        const link = data.links.find((item) =>
+          (item.source === personId && item.target === bandId) ||
+          (item.target === personId && item.source === bandId));
+        expect(link?.reasons.some((reason) => reason.verified && reason.sources?.length)).toBe(true);
       }
     }
   });
