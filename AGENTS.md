@@ -75,7 +75,7 @@ order, and a trailing newline.
   |---|---|
   | `member` | Was in the band or project (founder, member, touring member listed as personnel). |
   | `collaboration` | Made a record, song or work together without being bandmates. |
-  | `personal` | Partners, spouses, family. |
+  | `personal` | A documented close personal relationship, such as partners, spouses, family or close friends. |
   | `production` | Produced, engineered or mixed their record. |
   | `label` | Released records on the label (a historical release, not just a current contract). |
   | `touring` | Played in their live band, backed them on tour, filled in on stage, or toured with them (as support or co-headliner). |

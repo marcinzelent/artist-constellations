@@ -22867,6 +22867,47 @@
           "year": "1975"
         }
       ]
+    },
+    {
+      "id": "l853",
+      "source": "swans",
+      "target": "sonicyouth",
+      "reasons": [
+        {
+          "id": "r886",
+          "type": "personal",
+          "text": "Michael Gira and Thurston Moore were friends; the bands supported each other in their early days",
+          "year": "early 1980s",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Art and Instinct: Michael Gira of the Swans \u2014 Whopperjaw",
+              "url": "https://whopperjaw.net/swans/"
+            },
+            {
+              "label": "Please Kill Me interview \u2014 Young God Records",
+              "url": "https://younggodrecords.com/blogs/press/please-kill-me-interview"
+            }
+          ]
+        },
+        {
+          "id": "r887",
+          "type": "touring",
+          "text": "Toured together in the early 1980s",
+          "year": "early 1980s",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Interview: Michael Gira, musician \u2014 The Scotsman",
+              "url": "https://www.scotsman.com/arts-and-culture/interview-michael-gira-musician-1704494"
+            },
+            {
+              "label": "Please Kill Me interview \u2014 Young God Records",
+              "url": "https://younggodrecords.com/blogs/press/please-kill-me-interview"
+            }
+          ]
+        }
+      ]
     }
   ],
   "scenes": {
