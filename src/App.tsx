@@ -74,6 +74,7 @@ export default function App() {
   // Filters & view state
   const [minStrength, setMinStrength] = useState(1);
   const [verifiedOnly, setVerifiedOnly] = useState(false);
+  const [backboneOnly, setBackboneOnly] = useState(false);
   const [disabledTypes, setDisabledTypes] = useState<Set<string>>(new Set());
   const [disabledScenes, setDisabledScenes] = useState<Set<string>>(new Set());
   const [yearBounds, setYearBounds] = useState<[number, number]>([1970, 2025]);
@@ -124,6 +125,7 @@ export default function App() {
     setDisabledTypes(new Set());
     setDisabledScenes(new Set());
     setVerifiedOnly(false);
+    setBackboneOnly(false);
     setMinStrength(1);
     setPast([]);
     setFuture([]);
@@ -424,19 +426,19 @@ export default function App() {
     document.title = data.meta?.subtitle ? `${title} — ${data.meta.subtitle}` : title;
   }, [title, data.meta?.subtitle]);
 
-  // Visible nodes (respecting scene filter) & visible links (respecting type, strength, verified, and year range)
-  const visibleNodes = useMemo(
+  // Visible nodes (respecting scene & backbone filters) & visible links (respecting type, strength, verified, and year range)
+  const sceneFilteredNodes = useMemo(
     () => data.nodes.filter((n) => !n.scene || !disabledScenes.has(n.scene)),
     [data.nodes, disabledScenes]
   );
-  const visibleNodeIdSet = useMemo(() => new Set(visibleNodes.map((n) => n.id)), [visibleNodes]);
+  const sceneNodeIdSet = useMemo(() => new Set(sceneFilteredNodes.map((n) => n.id)), [sceneFilteredNodes]);
 
   const isYearFiltered = yearFilter[0] > yearBounds[0] || yearFilter[1] < yearBounds[1] || !includeUndated;
 
-  const visibleLinks = useMemo(
+  const baseVisibleLinks = useMemo(
     () =>
       data.links
-        .filter((l) => visibleNodeIdSet.has(l.source) && visibleNodeIdSet.has(l.target))
+        .filter((l) => sceneNodeIdSet.has(l.source) && sceneNodeIdSet.has(l.target))
         .map((l) => ({
           ...l,
           reasons: l.reasons.filter((r) => {
@@ -451,7 +453,7 @@ export default function App() {
         .filter((l) => l.reasons.length > 0 && strengthLevel(linkScore(l, reasonMap)) >= minStrength),
     [
       data.links,
-      visibleNodeIdSet,
+      sceneNodeIdSet,
       disabledTypes,
       verifiedOnly,
       isYearFiltered,
@@ -461,6 +463,23 @@ export default function App() {
       reasonMap,
     ]
   );
+
+  const visibleNodes = useMemo(() => {
+    if (!backboneOnly) return sceneFilteredNodes;
+    const deg = new Map<string, number>();
+    for (const l of baseVisibleLinks) {
+      deg.set(l.source, (deg.get(l.source) ?? 0) + 1);
+      deg.set(l.target, (deg.get(l.target) ?? 0) + 1);
+    }
+    return sceneFilteredNodes.filter((n) => (deg.get(n.id) ?? 0) >= 2);
+  }, [backboneOnly, sceneFilteredNodes, baseVisibleLinks]);
+
+  const visibleNodeIdSet = useMemo(() => new Set(visibleNodes.map((n) => n.id)), [visibleNodes]);
+
+  const visibleLinks = useMemo(() => {
+    if (!backboneOnly) return baseVisibleLinks;
+    return baseVisibleLinks.filter((l) => visibleNodeIdSet.has(l.source) && visibleNodeIdSet.has(l.target));
+  }, [backboneOnly, baseVisibleLinks, visibleNodeIdSet]);
 
   const filteredData = useMemo(() => ({ ...data, nodes: visibleNodes, links: visibleLinks }), [data, visibleNodes, visibleLinks]);
   const adj = useMemo(() => buildAdj(filteredData), [filteredData]);
@@ -482,6 +501,10 @@ export default function App() {
     setSelectedLink(null);
     if (!id && colorMode === "distance") setColorMode("kind");
     if (id) {
+      if (backboneOnly && !visibleNodeIdSet.has(id) && sceneNodeIdSet.has(id)) {
+        setBackboneOnly(false);
+        showToast("Disabled backbone filter to reveal single-connection node");
+      }
       if (tab === "edit" || tab === "data") setTab("explore");
       setSidebarOpen(true);
       if (focus) setFocusRequest({ id, n: Date.now() });
@@ -548,6 +571,7 @@ export default function App() {
   const activeFilterCount =
     (minStrength > 1 ? 1 : 0) +
     (verifiedOnly ? 1 : 0) +
+    (backboneOnly ? 1 : 0) +
     (isYearFiltered ? 1 : 0) +
     reasonKeys.filter((k) => disabledTypes.has(k)).length +
     sceneKeys.filter((k) => disabledScenes.has(k)).length;
@@ -555,6 +579,7 @@ export default function App() {
   const resetAllFilters = () => {
     setMinStrength(1);
     setVerifiedOnly(false);
+    setBackboneOnly(false);
     setDisabledTypes(new Set());
     setDisabledScenes(new Set());
     setYearFilter(yearBounds);
@@ -1036,6 +1061,22 @@ export default function App() {
                     type="checkbox"
                     checked={verifiedOnly}
                     onChange={(e) => setVerifiedOnly(e.target.checked)}
+                    className="accent-amber-400"
+                  />
+                </label>
+              </div>
+
+              {/* Backbone / hide single-link leaves */}
+              <div className="mt-2.5 border-t border-white/5 pt-2.5">
+                <label
+                  className="flex cursor-pointer items-center justify-between text-xs text-zinc-300"
+                  title="Hide nodes with only one connection to see the core network"
+                >
+                  <span>Backbone only (hide leaves)</span>
+                  <input
+                    type="checkbox"
+                    checked={backboneOnly}
+                    onChange={(e) => setBackboneOnly(e.target.checked)}
                     className="accent-amber-400"
                   />
                 </label>

@@ -26,6 +26,19 @@ import {
   type SceneMeta,
 } from "../types";
 import { computeNodeYears, datasetYearBounds, linkScore, strengthLevel, STRENGTH_LABELS } from "../graph";
+import {
+  computeIsolatedRadialPositions,
+  computeLabelPlacements,
+  computeLeafTierOffsets,
+  computeLinkLabelPlacements,
+  computeNodeStats,
+  computeSceneAnchors,
+  computeSceneClusters,
+  computeTimelineGeometry,
+  dominantReasonForLink,
+  initializeForcePositions,
+  nodeRadius,
+} from "../layout";
 
 interface SimNode extends SimulationNodeDatum {
   id: string;
@@ -61,14 +74,47 @@ interface Props {
   zoomCommand?: { action: "in" | "out" | "fit"; n: number } | null;
 }
 
-function dominantReason(l: Link, reasonMap: Record<string, ReasonMeta>) {
-  let best = l.reasons[0];
-  for (const r of l.reasons) {
-    if (!best || getReasonMeta(reasonMap, r.type).weight > getReasonMeta(reasonMap, best.type).weight) {
-      best = r;
-    }
+function linkControlPoint(
+  ax: number,
+  ay: number,
+  bx: number,
+  by: number,
+  idx: number,
+  isTimeline: boolean,
+  isIsolatedChord: boolean
+): { curved: boolean; cx: number; cy: number } {
+  const mx = (ax + bx) / 2;
+  const my = (ay + by) / 2;
+  const dx = bx - ax;
+  const dy = by - ay;
+  const dist = Math.hypot(dx, dy) || 1;
+
+  if (isTimeline && Math.abs(dy) < 38 && dist > 60) {
+    const sign = idx % 2 === 0 ? -1 : 1;
+    const arch = sign * Math.min(48, dist * 0.14);
+    return { curved: true, cx: mx, cy: my + arch };
   }
-  return best;
+
+  if (isIsolatedChord) {
+    // Bow neighbor-to-neighbor chords slightly away from center (0, 0) so they avoid crossing the hub
+    const mLen = Math.hypot(mx, my);
+    const push = Math.min(75, dist * 0.25);
+    if (mLen > 1) {
+      return { curved: true, cx: mx + (mx / mLen) * push, cy: my + (my / mLen) * push };
+    }
+    return { curved: true, cx: mx - (dy / dist) * push, cy: my + (dx / dist) * push };
+  }
+
+  return { curved: false, cx: mx, cy: my };
+}
+
+function simEndpointId(v: string | number | SimNode): string {
+  return typeof v === "object" ? v.id : String(v);
+}
+
+function quadPoint(ax: number, ay: number, cx: number, cy: number, bx: number, by: number, t: number): [number, number] {
+  const u = 1 - t;
+  return [u * u * ax + 2 * u * t * cx + t * t * bx, u * u * ay + 2 * u * t * cy + t * t * by];
 }
 
 export default function GraphCanvas({
@@ -96,6 +142,8 @@ export default function GraphCanvas({
   const svgRef = useRef<SVGSVGElement>(null);
   const simRef = useRef<Simulation<SimNode, SimLink> | null>(null);
   const posRef = useRef<Map<string, SimNode>>(new Map());
+  const forceCacheRef = useRef<Map<string, { x: number; y: number }>>(new Map());
+  const lastLayoutRef = useRef<LayoutMode>(layoutMode);
   const nodeElemRef = useRef<Map<string, SVGGElement>>(new Map());
   const zoomRef = useRef<ZoomBehavior<SVGSVGElement, unknown> | null>(null);
   const [transform, setTransform] = useState<ZoomTransform>(zoomIdentity);
@@ -104,33 +152,29 @@ export default function GraphCanvas({
   const rafRef = useRef<number | null>(null);
   const [hover, setHover] = useState<string | null>(null);
   const [hoverLink, setHoverLink] = useState<string | null>(null);
+  const [isolated, setIsolated] = useState(false);
   const [size, setSize] = useState({ w: 800, h: 600 });
   const dragRef = useRef<{ id: string; moved: boolean; sx: number; sy: number } | null>(null);
 
-  // Weighted strength per node & link count per node
-  const nodeStats = useMemo(() => {
-    const strength = new Map<string, number>();
-    const count = new Map<string, number>();
-    for (const l of visibleLinks) {
-      const s = linkScore(l, reasonMap);
-      strength.set(l.source, (strength.get(l.source) ?? 0) + s);
-      strength.set(l.target, (strength.get(l.target) ?? 0) + s);
-      count.set(l.source, (count.get(l.source) ?? 0) + 1);
-      count.set(l.target, (count.get(l.target) ?? 0) + 1);
-    }
-    return { strength, count };
-  }, [visibleLinks, reasonMap]);
+  const hasPath = pathLinks.length > 0;
+  const effectiveIsolated = isolated && Boolean(selectedNode || hasPath);
 
-  // Node radius scaled by total connection strength (not just raw degree)
+  // Automatically clear isolate toggle when selection/path clears
+  useEffect(() => {
+    if (!selectedNode && !hasPath) {
+      setIsolated(false);
+    }
+  }, [selectedNode, hasPath]);
+
+  // Weighted strength per node, degree count & adjacency
+  const nodeStats = useMemo(() => computeNodeStats(visibleLinks, reasonMap), [visibleLinks, reasonMap]);
+
   const radius = useCallback(
-    (id: string) => {
-      const totalScore = nodeStats.strength.get(id) ?? 0;
-      return 6.5 + Math.min(15, Math.sqrt(totalScore) * 1.65);
-    },
+    (id: string) => nodeRadius(nodeStats.strength.get(id) ?? 0),
     [nodeStats.strength]
   );
 
-  // Timeline coordinates computation
+  // Timeline coordinates computation with proportional scene lanes
   const [minYear, maxYear] = useMemo(() => datasetYearBounds(data), [data]);
   const nodeYears = useMemo(() => computeNodeYears(data), [data]);
   const sceneKeys = useMemo(() => {
@@ -138,23 +182,9 @@ export default function GraphCanvas({
     return keys.length ? keys : ["default"];
   }, [sceneMap]);
 
-  const timelineWidth = 1100;
-  const timelineHeight = Math.max(460, sceneKeys.length * 95);
-  const yearToX = useCallback(
-    (yr: number) => {
-      const span = Math.max(1, maxYear - minYear);
-      return ((yr - minYear) / span - 0.5) * timelineWidth;
-    },
-    [minYear, maxYear]
-  );
-  const sceneToY = useCallback(
-    (scene?: string) => {
-      const idx = scene ? sceneKeys.indexOf(scene) : -1;
-      const row = idx >= 0 ? idx : 0;
-      const count = Math.max(1, sceneKeys.length);
-      return ((row + 0.5) / count - 0.5) * timelineHeight;
-    },
-    [sceneKeys, timelineHeight]
+  const timelineGeo = useMemo(
+    () => computeTimelineGeometry(data.nodes, sceneKeys, minYear, maxYear),
+    [data.nodes, sceneKeys, minYear, maxYear]
   );
 
   // Resize observer
@@ -169,7 +199,7 @@ export default function GraphCanvas({
   useEffect(() => {
     const svg = select(svgRef.current!);
     const z = d3zoom<SVGSVGElement, unknown>()
-      .scaleExtent([0.18, 4])
+      .scaleExtent([0.16, 4])
       .filter((ev: Event) => {
         const t = ev.target as Element;
         if (ev.type !== "wheel" && t.closest?.(".gnode")) return false;
@@ -186,16 +216,46 @@ export default function GraphCanvas({
     };
   }, []);
 
+  const isolatedPositions = useMemo(() => {
+    if (!effectiveIsolated || !selectedNode || hasPath || layoutMode !== "force") return null;
+    return computeIsolatedRadialPositions(selectedNode, data.nodes, visibleLinks, nodeStats, reasonMap);
+  }, [effectiveIsolated, selectedNode, hasPath, layoutMode, data.nodes, visibleLinks, nodeStats, reasonMap]);
+
+  const activePositions: Map<string, { x?: number; y?: number }> = isolatedPositions ?? posRef.current;
+
+  // Subset of nodes when Isolate mode is active
+  const isolatedNodeSet = useMemo(() => {
+    if (!effectiveIsolated) return null;
+    if (hasPath) return new Set(pathNodes);
+    if (selectedNode) {
+      const s = new Set<string>([selectedNode]);
+      for (const l of visibleLinks) {
+        if (l.source === selectedNode || l.target === selectedNode) {
+          s.add(l.source);
+          s.add(l.target);
+        }
+      }
+      return s;
+    }
+    return null;
+  }, [effectiveIsolated, hasPath, pathNodes, selectedNode, visibleLinks]);
+
   const fitAll = useCallback(
     (animate = true) => {
-      const pts = [...posRef.current.values()];
+      const sourceMap = isolatedPositions ?? posRef.current;
+      const pts: { x?: number; y?: number }[] = [];
+      for (const [id, p] of sourceMap) {
+        if (isolatedNodeSet && !isolatedNodeSet.has(id)) continue;
+        pts.push(p);
+      }
       if (!pts.length || !zoomRef.current || size.w < 10 || size.h < 10) return;
       const xs = pts.map((p) => p.x ?? 0);
       const ys = pts.map((p) => p.y ?? 0);
       const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
-      const spanX = Math.max(140, x1 - x0 + 160);
-      const spanY = Math.max(140, y1 - y0 + 160);
-      const k = Math.max(0.22, Math.min(1.5, 0.86 / Math.max(spanX / size.w, spanY / size.h)));
+      const pad = isolatedNodeSet ? 220 : 160;
+      const spanX = Math.max(180, x1 - x0 + pad);
+      const spanY = Math.max(180, y1 - y0 + pad);
+      const k = Math.max(0.2, Math.min(1.45, 0.86 / Math.max(spanX / size.w, spanY / size.h)));
       const target = zoomIdentity
         .translate(size.w / 2 - ((x0 + x1) / 2) * k, size.h / 2 - ((y0 + y1) / 2) * k)
         .scale(k);
@@ -203,7 +263,7 @@ export default function GraphCanvas({
       if (animate) sel.transition().duration(500).call(zoomRef.current.transform, target);
       else sel.call(zoomRef.current.transform, target);
     },
-    [size.w, size.h]
+    [isolatedPositions, isolatedNodeSet, size.w, size.h]
   );
 
   const zoomBy = useCallback((f: number) => {
@@ -221,20 +281,46 @@ export default function GraphCanvas({
 
   const lastDatasetKey = useRef(datasetKey);
 
-  // Simulation with requestAnimationFrame-throttled ticks
+  // Simulation with hub-aware spacing, scene cohesion, and rAF-throttled ticks
   useEffect(() => {
     const isNewDataset = lastDatasetKey.current !== datasetKey;
+    const prevLayout = lastLayoutRef.current;
+    const layoutChanged = prevLayout !== layoutMode;
     lastDatasetKey.current = datasetKey;
-    const old = isNewDataset ? new Map<string, SimNode>() : posRef.current;
+    lastLayoutRef.current = layoutMode;
 
+    if (isNewDataset) {
+      forceCacheRef.current.clear();
+    } else if (layoutChanged && prevLayout === "force") {
+      const snap = new Map<string, { x: number; y: number }>();
+      for (const [id, p] of posRef.current) {
+        if (p.x !== undefined && p.y !== undefined) snap.set(id, { x: p.x, y: p.y });
+      }
+      forceCacheRef.current = snap;
+    }
+
+    const old = isNewDataset ? new Map<string, SimNode>() : posRef.current;
     const nodeById = new Map(data.nodes.map((n) => [n.id, n]));
-    const nodes: SimNode[] = data.nodes.map((n) => {
-      const o = old.get(n.id);
-      if (o) return { ...o, id: n.id, fx: null, fy: null };
-      const initX = layoutMode === "timeline" ? yearToX(nodeYears.get(n.id) ?? minYear) : (Math.random() - 0.5) * 460;
-      const initY = layoutMode === "timeline" ? sceneToY(n.scene) : (Math.random() - 0.5) * 460;
-      return { id: n.id, x: initX, y: initY };
-    });
+    const stats = computeNodeStats(data.links, reasonMap);
+    const sceneAnchors = computeSceneAnchors(data.nodes);
+    const leafTiers = computeLeafTierOffsets(data.nodes, stats);
+
+    let nodes: SimNode[];
+    if (layoutMode === "timeline") {
+      nodes = data.nodes.map((n, idx) => {
+        const initX = timelineGeo.yearToX(nodeYears.get(n.id) ?? minYear) + ((idx % 5) - 2) * 4;
+        const initY = timelineGeo.sceneToY(n.scene) + (((idx * 7) % 11) - 5) * 6;
+        return { id: n.id, x: initX, y: initY };
+      });
+    } else {
+      const seedMap = layoutChanged && forceCacheRef.current.size > 0 ? forceCacheRef.current : old;
+      const initPos = initializeForcePositions(data.nodes, stats, sceneAnchors, leafTiers, seedMap);
+      nodes = data.nodes.map((n) => {
+        const p = initPos.get(n.id) ?? { x: 0, y: 0 };
+        return { id: n.id, x: p.x, y: p.y };
+      });
+    }
+
     const map = new Map(nodes.map((n) => [n.id, n]));
     posRef.current = map;
 
@@ -251,6 +337,7 @@ export default function GraphCanvas({
     };
 
     const sim = forceSimulation<SimNode>(nodes);
+    const hasMultipleScenes = sceneAnchors.size > 1;
 
     if (layoutMode === "timeline") {
       sim
@@ -258,40 +345,81 @@ export default function GraphCanvas({
           "link",
           forceLink<SimNode, SimLink>(links)
             .id((d) => d.id)
-            .distance(90)
-            .strength(0.06)
+            .distance(85)
+            .strength(0.05)
         )
-        .force("charge", forceManyBody().strength(-110).distanceMax(260))
+        .force("charge", forceManyBody().strength(-110).distanceMax(240))
         .force(
           "x",
-          forceX<SimNode>((d) => yearToX(nodeYears.get(d.id) ?? minYear)).strength(0.85)
+          forceX<SimNode>((d) => timelineGeo.yearToX(nodeYears.get(d.id) ?? minYear)).strength(0.86)
         )
         .force(
           "y",
-          forceY<SimNode>((d) => sceneToY(nodeById.get(d.id)?.scene)).strength(0.65)
+          forceY<SimNode>((d) => timelineGeo.sceneToY(nodeById.get(d.id)?.scene)).strength(0.72)
         )
-        .force("collide", forceCollide<SimNode>().radius((d) => radius(d.id) + 13).iterations(2))
+        .force("collide", forceCollide<SimNode>().radius((d) => radius(d.id) + 14).iterations(2))
         .alpha(0.85);
     } else {
-      // Cluster slightly by scene when in force mode if scenes exist
       sim
         .force(
           "link",
           forceLink<SimNode, SimLink>(links)
             .id((d) => d.id)
-            .distance((l) => 170 - strengthLevel(l.score) * 16)
-            .strength((l) => 0.25 + strengthLevel(l.score) * 0.1)
+            .distance((l) => {
+              const sId = simEndpointId(l.source);
+              const tId = simEndpointId(l.target);
+              const degA = stats.count.get(sId) ?? 1;
+              const degB = stats.count.get(tId) ?? 1;
+              const maxD = Math.max(degA, degB);
+              const minD = Math.min(degA, degB);
+              const base = 112 - strengthLevel(l.score) * 6;
+              if (minD === 1) {
+                const leafId = degA === 1 ? sId : tId;
+                const tier = leafTiers.get(leafId) ?? 0;
+                return base + Math.min(130, Math.max(0, maxD - 3) * 3.4) + tier;
+              }
+              return base + Math.min(170, Math.sqrt(degA + degB) * 16);
+            })
+            .strength((l) => {
+              const sId = simEndpointId(l.source);
+              const tId = simEndpointId(l.target);
+              const minD = Math.min(stats.count.get(sId) ?? 1, stats.count.get(tId) ?? 1);
+              return minD === 1 ? 0.72 : 0.3 + strengthLevel(l.score) * 0.08;
+            })
         )
-        .force("charge", forceManyBody().strength(-520).distanceMax(880))
+        .force(
+          "charge",
+          forceManyBody<SimNode>()
+            .strength((d) => {
+              const deg = stats.count.get(d.id) ?? 1;
+              return deg === 1 ? -190 : -380 - Math.min(1800, deg * 40);
+            })
+            .distanceMax(460)
+        )
         .force("center", forceCenter(0, 0))
-        .force("x", forceX(0).strength(0.045))
-        .force("y", forceY(0).strength(0.045))
-        .force("collide", forceCollide<SimNode>().radius((d) => radius(d.id) + 18))
-        .alpha(old.size ? 0.5 : 1);
+        .force(
+          "x",
+          forceX<SimNode>((d) => {
+            if (!hasMultipleScenes || (stats.count.get(d.id) ?? 0) === 1) return 0;
+            const sc = nodeById.get(d.id)?.scene;
+            return (sc && sceneAnchors.get(sc)?.[0]) || 0;
+          }).strength((d) => ((stats.count.get(d.id) ?? 0) === 1 ? 0.0 : hasMultipleScenes ? 0.04 : 0.035))
+        )
+        .force(
+          "y",
+          forceY<SimNode>((d) => {
+            if (!hasMultipleScenes || (stats.count.get(d.id) ?? 0) === 1) return 0;
+            const sc = nodeById.get(d.id)?.scene;
+            return (sc && sceneAnchors.get(sc)?.[1]) || 0;
+          }).strength((d) => ((stats.count.get(d.id) ?? 0) === 1 ? 0.0 : hasMultipleScenes ? 0.04 : 0.035))
+        )
+        .force("collide", forceCollide<SimNode>().radius((d) => radius(d.id) + 23).iterations(2))
+        .alpha(old.size && !layoutChanged ? 0.45 : 0.9);
     }
 
-    if (nodes.length > 0 && (isNewDataset || old.size === 0)) {
-      for (let i = 0; i < 75; i++) sim.tick();
+    if (nodes.length > 0 && (isNewDataset || old.size === 0 || layoutChanged)) {
+      const preTicks = layoutMode === "timeline" ? 75 : 105;
+      for (let i = 0; i < preTicks; i++) sim.tick();
       setTick((t) => t + 1);
     }
 
@@ -304,7 +432,7 @@ export default function GraphCanvas({
         rafRef.current = null;
       }
     };
-  }, [data, datasetKey, reasonMap, layoutMode, yearToX, sceneToY, nodeYears, minYear, radius]);
+  }, [data, datasetKey, reasonMap, layoutMode, timelineGeo, nodeYears, minYear, radius]);
 
   // Fit viewport when dataset or layout mode changes
   useEffect(() => {
@@ -314,12 +442,46 @@ export default function GraphCanvas({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [datasetKey, layoutMode, size.w > 10]);
 
-  // Focus on a node
+  const prevIsolatedRef = useRef(false);
+
+  // Fit viewport when toggling Isolate mode, changing selection while Isolated, or exiting Isolate
   useEffect(() => {
-    if (!focusRequest || !zoomRef.current) return;
+    const wasIsolated = prevIsolatedRef.current;
+    prevIsolatedRef.current = effectiveIsolated;
+    if (!zoomRef.current || size.w < 10) return;
+
+    if (effectiveIsolated) {
+      const t = setTimeout(() => fitAll(true), 40);
+      return () => clearTimeout(t);
+    }
+
+    if (wasIsolated) {
+      if (selectedNode) {
+        const p = posRef.current.get(selectedNode);
+        if (p && p.x !== undefined && p.y !== undefined) {
+          const k = Math.min(1.1, Math.max(0.7, transformRef.current.k));
+          select(svgRef.current!)
+            .transition()
+            .duration(500)
+            .call(
+              zoomRef.current.transform,
+              zoomIdentity.translate(size.w / 2 - p.x * k, size.h / 2 - p.y * k).scale(k)
+            );
+          return;
+        }
+      }
+      const t = setTimeout(() => fitAll(true), 40);
+      return () => clearTimeout(t);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [effectiveIsolated, selectedNode, pathNodes.join(",")]);
+
+  // Focus on a node (skipped when Isolate mode auto-frames the ego graph)
+  useEffect(() => {
+    if (!focusRequest || !zoomRef.current || effectiveIsolated) return;
     const p = posRef.current.get(focusRequest.id);
     if (!p) return;
-    const k = Math.max(transformRef.current.k, 1.1);
+    const k = Math.max(transformRef.current.k, 1.05);
     select(svgRef.current!)
       .transition()
       .duration(550)
@@ -416,6 +578,10 @@ export default function GraphCanvas({
     const d = dragRef.current;
     if (!d) return;
     if (!d.moved && Math.hypot(e.clientX - d.sx, e.clientY - d.sy) < 4) return;
+    if (isolatedPositions) {
+      d.moved = true;
+      return;
+    }
     if (!d.moved) simRef.current?.alphaTarget(0.25).restart();
     d.moved = true;
     const p = posRef.current.get(d.id);
@@ -429,13 +595,13 @@ export default function GraphCanvas({
     dragRef.current = null;
     if (!d) return;
     const p = posRef.current.get(id);
-    simRef.current?.alphaTarget(0);
-    if (d.moved) {
+    if (!isolatedPositions) simRef.current?.alphaTarget(0);
+    if (d.moved && !isolatedPositions) {
       if (p) {
         p.fx = null;
         p.fy = null;
       }
-    } else {
+    } else if (!d.moved) {
       onSelectNode(selectedNode === id ? null : id);
     }
   };
@@ -456,7 +622,7 @@ export default function GraphCanvas({
     const dir = dirMap[e.key];
     if (!dir) return;
     e.preventDefault();
-    const curPos = posRef.current.get(id);
+    const curPos = activePositions.get(id);
     if (!curPos) return;
 
     const neighbors = visibleLinks
@@ -467,7 +633,8 @@ export default function GraphCanvas({
     let bestId: string | null = null;
     let bestScore = -Infinity;
     for (const cid of candidates) {
-      const cp = posRef.current.get(cid);
+      if (isolatedNodeSet && !isolatedNodeSet.has(cid)) continue;
+      const cp = activePositions.get(cid);
       if (!cp) continue;
       const dx = (cp.x ?? 0) - (curPos.x ?? 0);
       const dy = (cp.y ?? 0) - (curPos.y ?? 0);
@@ -488,11 +655,10 @@ export default function GraphCanvas({
     }
   };
 
-  // Highlight logic
+  // Highlight logic (in Isolate mode, keep hovered node's highlight soft so sibling labels don't vanish)
   const pathNodeSet = new Set(pathNodes);
   const pathLinkSet = new Set(pathLinks);
-  const hasPath = pathLinks.length > 0;
-  const focus = hover ?? selectedNode;
+  const focus = effectiveIsolated && selectedNode && !hasPath ? selectedNode : hover ?? selectedNode;
   const neighborSet = new Set<string>();
   const focusLinks = new Set<string>();
   if (focus) {
@@ -506,11 +672,32 @@ export default function GraphCanvas({
     }
   }
 
-  const nodeDim = (id: string) => {
-    if (hasPath) return !pathNodeSet.has(id) && !(hover && neighborSet.has(id));
-    if (focus) return !neighborSet.has(id);
-    return false;
-  };
+  const hoverFocusLinks = new Set<string>();
+  if (effectiveIsolated && hover && hover !== focus) {
+    for (const l of visibleLinks) {
+      if (l.source === hover || l.target === hover) {
+        hoverFocusLinks.add(l.id);
+      }
+    }
+  }
+
+  const dimmedNodes = new Set<string>();
+  for (const n of data.nodes) {
+    const dim = hasPath
+      ? !pathNodeSet.has(n.id) && !(hover && neighborSet.has(n.id))
+      : focus
+        ? !neighborSet.has(n.id)
+        : false;
+    if (dim) dimmedNodes.add(n.id);
+  }
+
+  const dimmedLinks = new Set<string>();
+  for (const l of visibleLinks) {
+    const onPath = pathLinkSet.has(l.id);
+    const isFocus = focusLinks.has(l.id);
+    const dim = hasPath ? !onPath && !isFocus : focus ? !isFocus : false;
+    if (dim) dimmedLinks.add(l.id);
+  }
 
   const maxDist = distances ? Math.max(1, ...distances.values()) : 1;
   const distColor = (d: number) => {
@@ -519,80 +706,117 @@ export default function GraphCanvas({
     return `hsl(${(hue + 360) % 360} 85% 60%)`;
   };
 
-  const pos = posRef.current;
+  // Visible nodes & links (filtered in Isolate mode)
+  const renderNodes = useMemo(
+    () => (isolatedNodeSet ? data.nodes.filter((n) => isolatedNodeSet.has(n.id)) : data.nodes),
+    [data.nodes, isolatedNodeSet]
+  );
+
+  const renderLinks = useMemo(() => {
+    if (!isolatedNodeSet) return visibleLinks;
+    return visibleLinks.filter((l) => {
+      if (!isolatedNodeSet.has(l.source) || !isolatedNodeSet.has(l.target)) return false;
+      if (hasPath) return true;
+      return true;
+    });
+  }, [visibleLinks, isolatedNodeSet, hasPath]);
 
   // Scene cluster halos when coloring by scene in Force mode
   const sceneClusters = useMemo(() => {
-    if (colorMode !== "scene" || layoutMode !== "force") return [];
-    const groups = new Map<string, { xs: number[]; ys: number[] }>();
-    for (const n of data.nodes) {
-      if (!n.scene) continue;
-      const p = pos.get(n.id);
-      if (!p || p.x === undefined || p.y === undefined) continue;
-      const g = groups.get(n.scene) ?? { xs: [], ys: [] };
-      g.xs.push(p.x);
-      g.ys.push(p.y);
-      groups.set(n.scene, g);
-    }
-    const out: { scene: string; cx: number; cy: number; rx: number; ry: number; color: string; label: string }[] = [];
-    for (const [scene, { xs, ys }] of groups) {
-      if (xs.length < 2) continue;
-      const cx = xs.reduce((a, b) => a + b, 0) / xs.length;
-      const cy = ys.reduce((a, b) => a + b, 0) / ys.length;
-      const devX = Math.sqrt(xs.reduce((s, x) => s + (x - cx) ** 2, 0) / xs.length);
-      const devY = Math.sqrt(ys.reduce((s, y) => s + (y - cy) ** 2, 0) / ys.length);
-      const meta = getSceneMeta(sceneMap, scene);
-      if (!meta) continue;
-      out.push({
-        scene,
-        cx,
-        cy,
-        rx: Math.max(70, devX * 1.55 + 45),
-        ry: Math.max(60, devY * 1.55 + 45),
-        color: meta.color,
-        label: meta.label,
-      });
-    }
-    return out;
+    if (colorMode !== "scene" || layoutMode !== "force" || effectiveIsolated) return [];
+    return computeSceneClusters(data.nodes, posRef.current, sceneMap);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [colorMode, layoutMode, data.nodes, sceneMap, pos.size, transform]);
+  }, [colorMode, layoutMode, effectiveIsolated, data.nodes, sceneMap, posRef.current.size, transform]);
 
-  // Greedy bounding-box label overlap avoidance
-  const labelVisible = new Set<string>();
-  const forcedLabels = new Set<string>([
-    ...pathNodes,
-    ...(selectedNode ? [selectedNode] : []),
-    ...(hover ? [hover] : []),
-    ...(focus ? [...neighborSet] : []),
-  ]);
-  const placedLabels: { x: number; y: number; w: number; h: number }[] = [];
-  const showAllLabels = transform.k >= 1.3;
-  const invScale = 1 / Math.max(0.35, transform.k);
+  // Collision-free node label placement
+  const { placements: labelPlacements, occupied } = useMemo(
+    () =>
+      computeLabelPlacements({
+        nodes: renderNodes,
+        positions: activePositions,
+        strengthMap: nodeStats.strength,
+        radiusFn: radius,
+        zoomScale: transform.k,
+        selectedNode,
+        hover,
+        focus,
+        hasPath,
+        pathNodeSet,
+        neighborSet,
+        dimmedSet: dimmedNodes,
+      }),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [renderNodes, activePositions, nodeStats.strength, radius, transform, selectedNode, hover, focus, hasPath, pathNodes, visibleLinks]
+  );
 
-  [...data.nodes]
-    .sort((a, b) => {
-      const af = forcedLabels.has(a.id) ? 1 : 0;
-      const bf = forcedLabels.has(b.id) ? 1 : 0;
-      if (af !== bf) return bf - af;
-      return (nodeStats.strength.get(b.id) ?? 0) - (nodeStats.strength.get(a.id) ?? 0);
-    })
-    .forEach((n) => {
-      const p = pos.get(n.id);
-      if (!p) return;
-      if (showAllLabels || n.id === selectedNode || n.id === hover || pathNodeSet.has(n.id)) {
-        labelVisible.add(n.id);
-        return;
-      }
-      const w = Math.max(32, n.name.length * 6.5) * invScale;
-      const h = 15 * invScale;
-      const x = (p.x ?? 0) - w / 2;
-      const y = (p.y ?? 0) + radius(n.id) + 4;
-      const hit = placedLabels.some((q) => !(x + w < q.x || q.x + q.w < x || y + h < q.y || q.y + q.h < y));
-      if (!hit) {
-        labelVisible.add(n.id);
-        placedLabels.push({ x, y, w, h });
-      }
-    });
+  const shortLinkLabel = useCallback(
+    (l: Link) => {
+      const dom = dominantReasonForLink(l, reasonMap);
+      if (!dom) return "";
+      const domMeta = getReasonMeta(reasonMap, dom.type);
+      return `${domMeta.label.split(" ")[0]}${dom.year ? ` '${dom.year.slice(-2)}` : ""}${
+        l.reasons.length > 1 ? ` +${l.reasons.length - 1}` : ""
+      }`;
+    },
+    [reasonMap]
+  );
+
+  // Index map for deterministic timeline curve alternation
+  const linkIndexMap = useMemo(() => {
+    const m = new Map<string, number>();
+    renderLinks.forEach((l, i) => m.set(l.id, i));
+    return m;
+  }, [renderLinks]);
+
+  // Collision-free link label placement
+  const { linkLabels, countBadges } = useMemo(
+    () =>
+      computeLinkLabelPlacements({
+        links: renderLinks,
+        positions: activePositions,
+        occupied,
+        focusLinks,
+        selectedLink,
+        hoverLink,
+        pathLinkSet,
+        dimmedLinks,
+        zoomScale: transform.k,
+        isolated: effectiveIsolated,
+        shortLabelFor: shortLinkLabel,
+        curveMidpointFor: (l, ax, ay, bx, by, t) => {
+          const isChord = Boolean(isolatedPositions && selectedNode && l.source !== selectedNode && l.target !== selectedNode);
+          const ctrl = linkControlPoint(
+            ax,
+            ay,
+            bx,
+            by,
+            linkIndexMap.get(l.id) ?? 0,
+            layoutMode === "timeline",
+            isChord
+          );
+          if (!ctrl.curved) return [ax + (bx - ax) * t, ay + (by - ay) * t];
+          return quadPoint(ax, ay, ctrl.cx, ctrl.cy, bx, by, t);
+        },
+      }),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [
+      renderLinks,
+      activePositions,
+      occupied,
+      focusLinks,
+      selectedLink,
+      hoverLink,
+      pathLinks,
+      dimmedLinks,
+      transform.k,
+      effectiveIsolated,
+      shortLinkLabel,
+      isolatedPositions,
+      selectedNode,
+      linkIndexMap,
+      layoutMode,
+    ]
+  );
 
   // Timeline decade ticks
   const timelineTicks = useMemo(() => {
@@ -603,6 +827,7 @@ export default function GraphCanvas({
   }, [minYear, maxYear]);
 
   const hoveredNodeObj = hover ? data.nodes.find((n) => n.id === hover) : null;
+  const hasActiveFocus = Boolean(focus || hasPath);
 
   return (
     <div className="relative h-full w-full">
@@ -636,23 +861,32 @@ export default function GraphCanvas({
           {layoutMode === "timeline" && (
             <g pointerEvents="none">
               {sceneKeys.map((sk) => {
-                const y = sceneToY(sk);
+                const lane = timelineGeo.lanes.get(sk);
+                if (!lane) return null;
                 const sm = getSceneMeta(sceneMap, sk);
                 return (
                   <g key={sk}>
                     <line
-                      x1={-timelineWidth / 2 - 80}
-                      x2={timelineWidth / 2 + 80}
-                      y1={y}
-                      y2={y}
+                      x1={-timelineGeo.width / 2 - 80}
+                      x2={timelineGeo.width / 2 + 80}
+                      y1={lane.top}
+                      y2={lane.top}
+                      stroke="rgba(255,255,255,0.04)"
+                      strokeWidth={1}
+                    />
+                    <line
+                      x1={-timelineGeo.width / 2 - 80}
+                      x2={timelineGeo.width / 2 + 80}
+                      y1={lane.center}
+                      y2={lane.center}
                       stroke={sm?.color ?? "#3f3f46"}
                       strokeOpacity={0.14}
                       strokeDasharray="4 6"
                     />
                     {sm && (
                       <text
-                        x={-timelineWidth / 2 - 90}
-                        y={y + 4}
+                        x={-timelineGeo.width / 2 - 90}
+                        y={lane.center + 4}
                         textAnchor="end"
                         fontSize="12"
                         fontWeight="700"
@@ -666,20 +900,20 @@ export default function GraphCanvas({
                 );
               })}
               {timelineTicks.map((yr) => {
-                const x = yearToX(yr);
+                const x = timelineGeo.yearToX(yr);
                 return (
                   <g key={yr}>
                     <line
                       x1={x}
                       x2={x}
-                      y1={-timelineHeight / 2 - 40}
-                      y2={timelineHeight / 2 + 40}
+                      y1={-timelineGeo.height / 2 - 40}
+                      y2={timelineGeo.height / 2 + 40}
                       stroke="rgba(255,255,255,0.07)"
                       strokeWidth={yr % 10 === 0 ? 1.5 : 0.8}
                     />
                     <text
                       x={x}
-                      y={timelineHeight / 2 + 62}
+                      y={timelineGeo.height / 2 + 62}
                       textAnchor="middle"
                       fontSize={yr % 10 === 0 ? "13" : "11"}
                       fontWeight={yr % 10 === 0 ? "700" : "500"}
@@ -693,7 +927,7 @@ export default function GraphCanvas({
             </g>
           )}
 
-          {/* Scene cluster halos in force mode */}
+          {/* Scene cluster halos in force mode (dimmed quietly when focusing a node/path) */}
           {sceneClusters.length > 0 && (
             <g pointerEvents="none">
               {sceneClusters.map((c) => (
@@ -704,22 +938,24 @@ export default function GraphCanvas({
                     rx={c.rx}
                     ry={c.ry}
                     fill={c.color}
-                    fillOpacity={0.045}
+                    fillOpacity={hasActiveFocus ? 0.012 : 0.04}
                     stroke={c.color}
-                    strokeOpacity={0.18}
+                    strokeOpacity={hasActiveFocus ? 0.05 : 0.16}
                     strokeDasharray="6 6"
                   />
-                  <text
-                    x={c.cx}
-                    y={c.cy - c.ry + 16}
-                    textAnchor="middle"
-                    fontSize="11"
-                    fontWeight="700"
-                    fill={c.color}
-                    opacity={0.55}
-                  >
-                    {c.label}
-                  </text>
+                  {!hasActiveFocus && (
+                    <text
+                      x={c.cx}
+                      y={c.cy - c.ry + 16}
+                      textAnchor="middle"
+                      fontSize="11"
+                      fontWeight="700"
+                      fill={c.color}
+                      opacity={0.55}
+                    >
+                      {c.label}
+                    </text>
+                  )}
                 </g>
               ))}
             </g>
@@ -727,9 +963,9 @@ export default function GraphCanvas({
 
           {/* Links */}
           <g>
-            {visibleLinks.map((l) => {
-              const a = pos.get(l.source);
-              const b = pos.get(l.target);
+            {renderLinks.map((l, idx) => {
+              const a = activePositions.get(l.source);
+              const b = activePositions.get(l.target);
               if (!a || !b) return null;
               const ax = a.x ?? 0;
               const ay = a.y ?? 0;
@@ -738,24 +974,42 @@ export default function GraphCanvas({
               const dx = bx - ax;
               const dy = by - ay;
               const dist = Math.hypot(dx, dy) || 1;
-              const ux = dx / dist;
-              const uy = dy / dist;
+
+              const isIsolatedChord = Boolean(
+                isolatedPositions && selectedNode && l.source !== selectedNode && l.target !== selectedNode
+              );
+              const ctrl = linkControlPoint(
+                ax,
+                ay,
+                bx,
+                by,
+                idx,
+                layoutMode === "timeline",
+                isIsolatedChord
+              );
 
               const score = linkScore(l, reasonMap);
               const lvl = strengthLevel(score);
               const onPath = pathLinkSet.has(l.id);
               const isFocus = focusLinks.has(l.id);
+              const isHoverBridge = hoverFocusLinks.has(l.id);
               const isSel = selectedLink === l.id || hoverLink === l.id;
-              const dim = hasPath ? !onPath && !isFocus : focus ? !isFocus : false;
+              const dim = dimmedLinks.has(l.id);
 
-              const dom = dominantReason(l, reasonMap);
+              const dom = dominantReasonForLink(l, reasonMap);
               const domMeta = getReasonMeta(reasonMap, dom?.type ?? "collaboration");
               const color = domMeta.color;
               const strokeColor = onPath ? "#fde047" : color;
               const w = 0.8 + lvl * 1.15;
               const dash = strokeDashForPattern(domMeta.pattern, lvl);
 
-              // Directed arrowhead if any reason is directed or of type "influence"
+              // Tangent at target end for directed arrowheads
+              const tanX = ctrl.curved ? bx - ctrl.cx : dx;
+              const tanY = ctrl.curved ? by - ctrl.cy : dy;
+              const tanLen = Math.hypot(tanX, tanY) || 1;
+              const ux = tanX / tanLen;
+              const uy = tanY / tanLen;
+
               const isDirected = l.reasons.some((r) => r.directed || r.type === "influence");
               const targetRad = radius(l.target) + 4;
               const x2 = isDirected && dist > targetRad + 12 ? bx - ux * targetRad : bx;
@@ -765,42 +1019,71 @@ export default function GraphCanvas({
                 ? `${x2},${y2} ${x2 - ux * arrowSize * 1.7 + uy * arrowSize},${y2 - uy * arrowSize * 1.7 - ux * arrowSize} ${x2 - ux * arrowSize * 1.7 - uy * arrowSize},${y2 - uy * arrowSize * 1.7 + ux * arrowSize}`
                 : "";
 
-              const mx = (ax + bx) / 2;
-              const my = (ay + by) / 2;
-              const showLinkLabel =
-                !dim &&
-                (isSel || onPath || (transform.k >= 1.2 && (isFocus || transform.k >= 1.55)));
-              const shortLabel = dom
-                ? `${domMeta.label.split(" ")[0]}${dom.year ? ` '${dom.year.slice(-2)}` : ""}${
-                    l.reasons.length > 1 ? ` +${l.reasons.length - 1}` : ""
-                  }`
-                : "";
+              const labelPlace = linkLabels.get(l.id);
+              const showBadge = countBadges.has(l.id);
+              const shortLabel = labelPlace ? shortLinkLabel(l) : "";
+              const [badgeX, badgeY] = ctrl.curved
+                ? quadPoint(ax, ay, ctrl.cx, ctrl.cy, bx, by, 0.5)
+                : [(ax + bx) / 2, (ay + by) / 2];
+
+              const opacity = dim
+                ? 0.035
+                : isIsolatedChord && !isSel && !isHoverBridge
+                  ? 0.32
+                  : onPath || isSel || isFocus || isHoverBridge
+                    ? 0.92
+                    : 0.24 + lvl * 0.1;
+
+              const pathD = ctrl.curved ? `M ${ax} ${ay} Q ${ctrl.cx} ${ctrl.cy} ${x2} ${y2}` : "";
+              const hitPathD = ctrl.curved ? `M ${ax} ${ay} Q ${ctrl.cx} ${ctrl.cy} ${bx} ${by}` : "";
 
               return (
                 <g key={l.id}>
-                  {onPath && (
+                  {onPath &&
+                    (ctrl.curved ? (
+                      <path
+                        d={pathD}
+                        fill="none"
+                        stroke="#fde047"
+                        strokeWidth={w + 8}
+                        strokeOpacity={0.35}
+                        filter="url(#glow)"
+                      />
+                    ) : (
+                      <line
+                        x1={ax}
+                        y1={ay}
+                        x2={bx}
+                        y2={by}
+                        stroke="#fde047"
+                        strokeWidth={w + 8}
+                        strokeOpacity={0.35}
+                        filter="url(#glow)"
+                      />
+                    ))}
+                  {ctrl.curved ? (
+                    <path
+                      d={pathD}
+                      fill="none"
+                      stroke={strokeColor}
+                      strokeWidth={isSel || isHoverBridge ? w + 2 : w}
+                      strokeOpacity={opacity}
+                      strokeDasharray={dash}
+                      strokeLinecap="round"
+                    />
+                  ) : (
                     <line
                       x1={ax}
                       y1={ay}
-                      x2={bx}
-                      y2={by}
-                      stroke="#fde047"
-                      strokeWidth={w + 8}
-                      strokeOpacity={0.35}
-                      filter="url(#glow)"
+                      x2={x2}
+                      y2={y2}
+                      stroke={strokeColor}
+                      strokeWidth={isSel || isHoverBridge ? w + 2 : w}
+                      strokeOpacity={opacity}
+                      strokeDasharray={dash}
+                      strokeLinecap="round"
                     />
                   )}
-                  <line
-                    x1={ax}
-                    y1={ay}
-                    x2={x2}
-                    y2={y2}
-                    stroke={strokeColor}
-                    strokeWidth={isSel ? w + 2 : w}
-                    strokeOpacity={dim ? 0.06 : onPath || isSel || isFocus ? 0.95 : 0.24 + lvl * 0.1}
-                    strokeDasharray={dash}
-                    strokeLinecap="round"
-                  />
                   {isDirected && !dim && (
                     <polygon
                       points={arrowPoints}
@@ -808,23 +1091,42 @@ export default function GraphCanvas({
                       fillOpacity={onPath || isSel || isFocus ? 0.95 : 0.45 + lvl * 0.08}
                     />
                   )}
-                  <line
-                    x1={ax}
-                    y1={ay}
-                    x2={bx}
-                    y2={by}
-                    stroke="transparent"
-                    strokeWidth={14}
-                    className="cursor-pointer"
-                    onMouseEnter={() => setHoverLink(l.id)}
-                    onMouseLeave={() => setHoverLink(null)}
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      onSelectLink(l.id);
-                    }}
-                  />
-                  {showLinkLabel ? (
-                    <g transform={`translate(${mx},${my})`} pointerEvents="none">
+                  {ctrl.curved ? (
+                    <path
+                      d={hitPathD}
+                      fill="none"
+                      stroke="transparent"
+                      strokeWidth={14}
+                      className="cursor-pointer"
+                      onMouseEnter={() => setHoverLink(l.id)}
+                      onMouseLeave={() => setHoverLink(null)}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        onSelectLink(l.id);
+                      }}
+                    />
+                  ) : (
+                    <line
+                      x1={ax}
+                      y1={ay}
+                      x2={bx}
+                      y2={by}
+                      stroke="transparent"
+                      strokeWidth={14}
+                      className="cursor-pointer"
+                      onMouseEnter={() => setHoverLink(l.id)}
+                      onMouseLeave={() => setHoverLink(null)}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        onSelectLink(l.id);
+                      }}
+                    />
+                  )}
+                  {labelPlace ? (
+                    <g
+                      transform={`translate(${labelPlace.x},${labelPlace.y}) scale(${labelPlace.scale})`}
+                      pointerEvents="none"
+                    >
                       <rect
                         x={-Math.max(24, shortLabel.length * 3.1)}
                         y={-7.5}
@@ -832,7 +1134,7 @@ export default function GraphCanvas({
                         height={15}
                         rx={7.5}
                         fill="#0b0b12"
-                        fillOpacity={0.9}
+                        fillOpacity={0.92}
                         stroke={strokeColor}
                         strokeWidth={1.2}
                       />
@@ -841,10 +1143,9 @@ export default function GraphCanvas({
                       </text>
                     </g>
                   ) : (
-                    (isSel || isFocus || onPath) &&
-                    l.reasons.length > 1 &&
+                    showBadge &&
                     !dim && (
-                      <g transform={`translate(${mx},${my})`} pointerEvents="none">
+                      <g transform={`translate(${badgeX},${badgeY})`} pointerEvents="none">
                         <circle r={8} fill="#0b0b12" stroke={strokeColor} strokeWidth={1.5} />
                         <text textAnchor="middle" dy="3.5" fontSize="9" fontWeight="700" fill="#fff">
                           {l.reasons.length}
@@ -857,14 +1158,15 @@ export default function GraphCanvas({
             })}
           </g>
 
-          {/* Nodes */}
+          {/* Nodes (render shapes first, then non-colliding labels on top layer) */}
           <g>
-            {data.nodes.map((n) => {
-              const p = pos.get(n.id);
+            {renderNodes.map((n) => {
+              const p = activePositions.get(n.id);
               if (!p) return null;
               const rad = radius(n.id);
-              const dim = nodeDim(n.id);
+              const dim = dimmedNodes.has(n.id);
               const isSel = selectedNode === n.id;
+              const isHov = hover === n.id;
               const onPath = pathNodeSet.has(n.id);
               const isEnd = hasPath && (pathNodes[0] === n.id || pathNodes[pathNodes.length - 1] === n.id);
               const d = distances?.get(n.id);
@@ -893,7 +1195,7 @@ export default function GraphCanvas({
                   aria-pressed={isSel}
                   className="gnode cursor-pointer outline-none"
                   transform={`translate(${p.x},${p.y})`}
-                  opacity={dim ? 0.18 : 1}
+                  opacity={dim ? 0.1 : 1}
                   onPointerDown={(e) => onNodeDown(e, n.id)}
                   onPointerMove={onNodeMove}
                   onPointerUp={() => onNodeUp(n.id)}
@@ -913,6 +1215,9 @@ export default function GraphCanvas({
                       strokeDasharray="3 3"
                       className="spin-slow"
                     />
+                  )}
+                  {isHov && !isSel && (
+                    <circle r={rad + 5} fill="none" stroke="#fbbf24" strokeWidth={1.6} strokeOpacity={0.85} />
                   )}
                   {onPath && <circle r={rad + 4} fill="#fde047" opacity={0.3} filter="url(#glow)" />}
                   {n.kind === "person" ? (
@@ -943,22 +1248,36 @@ export default function GraphCanvas({
                       {d}
                     </text>
                   )}
-                  {labelVisible.has(n.id) && (
-                    <text
-                      y={rad + 14}
-                      textAnchor="middle"
-                      fontSize={isSel || onPath ? 13 : 11.5}
-                      fontWeight={isSel || onPath ? 700 : 500}
-                      fill={onPath ? "#fef08a" : "#e4e4e7"}
-                      stroke="#0b0b12"
-                      strokeWidth={3.5}
-                      paintOrder="stroke"
-                      pointerEvents="none"
-                    >
-                      {n.name}
-                    </text>
-                  )}
                 </g>
+              );
+            })}
+          </g>
+
+          {/* Dedicated crisp labels layer so node shapes never occlude adjacent labels */}
+          <g pointerEvents="none">
+            {renderNodes.map((n) => {
+              const p = activePositions.get(n.id);
+              const lp = labelPlacements.get(n.id);
+              if (!p || !lp) return null;
+              const isSel = selectedNode === n.id;
+              const isHov = hover === n.id;
+              const onPath = pathNodeSet.has(n.id);
+              return (
+                <text
+                  key={`lbl-${n.id}`}
+                  x={(p.x ?? 0) + lp.dx}
+                  y={(p.y ?? 0) + lp.dy}
+                  textAnchor={lp.textAnchor}
+                  fontSize={lp.fontSize}
+                  fontWeight={isSel || onPath || isHov ? 700 : 500}
+                  fill={onPath ? "#fef08a" : isHov ? "#fde68a" : "#e4e4e7"}
+                  stroke="#0b0b12"
+                  strokeWidth={Math.max(2.4, lp.fontSize * 0.28)}
+                  strokeLinejoin="round"
+                  paintOrder="stroke"
+                >
+                  {n.name}
+                </text>
               );
             })}
           </g>
@@ -1007,6 +1326,25 @@ export default function GraphCanvas({
             </button>
           ))}
         </div>
+
+        {(selectedNode || hasPath) && (
+          <button
+            type="button"
+            onClick={() => setIsolated((v) => !v)}
+            title={
+              effectiveIsolated
+                ? "Exit isolate mode and show full network"
+                : "Isolate active selection into a clean constellation"
+            }
+            className={`rounded-lg border px-3 py-1.5 text-xs font-semibold shadow-lg backdrop-blur transition ${
+              effectiveIsolated
+                ? "border-amber-400/60 bg-amber-400 text-zinc-950"
+                : "border-white/10 bg-zinc-900/90 text-zinc-300 hover:bg-zinc-800 hover:text-white"
+            }`}
+          >
+            {effectiveIsolated ? `Isolated (${renderNodes.length}) ✕` : "Isolate"}
+          </button>
+        )}
       </div>
 
       {/* Hover tooltip for link */}
