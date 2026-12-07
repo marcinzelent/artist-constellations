@@ -8173,8 +8173,8 @@
         {
           "id": "r125",
           "type": "member",
-          "text": "Founder, producer",
-          "year": "1990-2019",
+          "text": "Liam Howlett founded The Prodigy and produces its music",
+          "year": "1990-",
           "verified": true,
           "sources": [
             {
@@ -8197,7 +8197,7 @@
         {
           "id": "r126",
           "type": "member",
-          "text": "Vocals and dance",
+          "text": "Keith Flint danced with The Prodigy before becoming its vocalist in 1996",
           "year": "1990-2019",
           "verified": true,
           "sources": [
@@ -8245,8 +8245,8 @@
         {
           "id": "r128",
           "type": "member",
-          "text": "Founder",
-          "year": "1989-",
+          "text": "Tom Rowlands co-founded The Chemical Brothers in 1992 and remains a member",
+          "year": "1992-",
           "verified": true,
           "sources": [
             {
@@ -8269,8 +8269,8 @@
         {
           "id": "r129",
           "type": "member",
-          "text": "Founder",
-          "year": "1989-",
+          "text": "Ed Simons co-founded The Chemical Brothers in 1992 and remains a member",
+          "year": "1992-",
           "verified": true,
           "sources": [
             {
@@ -8642,7 +8642,7 @@
         {
           "id": "r147",
           "type": "member",
-          "text": "DJ and producer",
+          "text": "Nellee Hooper joined The Wild Bunch as a DJ before becoming a producer",
           "year": "1980s",
           "verified": true,
           "sources": [
@@ -8790,7 +8790,7 @@
         {
           "id": "r153",
           "type": "member",
-          "text": "Vocals",
+          "text": "Beth Gibbons sang vocals and wrote lyrics for Portishead from its 1991 formation",
           "year": "1991-",
           "verified": true,
           "sources": [
@@ -8814,7 +8814,7 @@
         {
           "id": "r154",
           "type": "member",
-          "text": "Founder and producer",
+          "text": "Geoff Barrow co-founded Portishead and contributed production to its albums",
           "year": "1991-",
           "verified": true,
           "sources": [
@@ -23291,12 +23291,16 @@
         {
           "id": "r847",
           "type": "label",
-          "text": "Released Blue Lines",
+          "text": "Massive Attack released Blue Lines on Virgin Records in 1991",
           "verified": true,
           "sources": [
             {
               "label": "Massive Attack / Virgin Records - release or label history",
               "url": "https://en.wikipedia.org/wiki/Massive_Attack"
+            },
+            {
+              "label": "Blue Lines - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Blue_Lines"
             }
           ],
           "year": "1991"
