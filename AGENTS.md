@@ -78,7 +78,7 @@ order, and a trailing newline.
   | `personal` | Partners, spouses, family. |
   | `production` | Produced, engineered or mixed their record. |
   | `label` | Released records on the label (a historical release, not just a current contract). |
-  | `touring` | Played in each other's live band, backed them on tour, or filled in on stage. |
+  | `touring` | Played in their live band, backed them on tour, filled in on stage, or toured with them (as support or co-headliner). |
   | `influence` | A documented influence, a cover, a tribute or a name taken from their work. |
 
 - **A connection is something they did together.** Playing the same festival,

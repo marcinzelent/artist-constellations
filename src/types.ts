@@ -75,7 +75,7 @@ export const DEFAULT_REASON_META: Record<string, ReasonMeta> = {
   personal: { label: "Personal relationship", weight: 4, color: "#ec4899", pattern: "longdash" },
   production: { label: "Production / engineering", weight: 3, color: "#a855f7", pattern: "dashdot" },
   label: { label: "Record label", weight: 2, color: "#06b6d4", pattern: "shortdash" },
-  touring: { label: "Touring / shared scene", weight: 1.5, color: "#22c55e", pattern: "dotted" },
+  touring: { label: "Touring / live band", weight: 1.5, color: "#22c55e", pattern: "dotted" },
   influence: { label: "Influence / cover", weight: 1, color: "#94a3b8", pattern: "faintdash" },
 };
 

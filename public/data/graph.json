@@ -94,7 +94,7 @@
       "color": "#06b6d4"
     },
     "touring": {
-      "label": "Touring / shared scene",
+      "label": "Touring / live band",
       "weight": 1.5,
       "color": "#22c55e"
     },
@@ -7735,8 +7735,8 @@
     },
     {
       "id": "l86",
-      "source": "burroughs",
-      "target": "cobain",
+      "source": "cobain",
+      "target": "burroughs",
       "reasons": [
         {
           "id": "r105",
@@ -7772,8 +7772,8 @@
     },
     {
       "id": "l87",
-      "source": "burroughs",
-      "target": "tg",
+      "source": "tg",
+      "target": "burroughs",
       "reasons": [
         {
           "id": "r107",
@@ -17793,8 +17793,8 @@
     },
     {
       "id": "l586",
-      "source": "andrewwood",
-      "target": "templeofthedog",
+      "source": "templeofthedog",
+      "target": "andrewwood",
       "reasons": [
         {
           "id": "r619",
