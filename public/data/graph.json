@@ -4474,13 +4474,17 @@
         {
           "id": "r159",
           "type": "collaboration",
-          "text": "The Immaculate Consumptive: a three-night collaborative revue with Lydia Lunch and JG Thirlwell",
+          "text": "Co-founded The Immaculate Consumptive, a four-person group with Lydia Lunch, Nick Cave and Clint Ruin (JG Thirlwell), that played three shows in 1983",
           "year": "1983",
           "verified": true,
           "sources": [
             {
               "label": "The Immaculate Consumptive — Wikipedia",
               "url": "https://en.wikipedia.org/wiki/The_Immaculate_Consumptive"
+            },
+            {
+              "label": "The Immaculate Consumptive — Discogs",
+              "url": "https://www.discogs.com/artist/13692817-The-Immaculate-Consumptive"
             },
             {
               "label": "Fugitive Soul: The Strange World Of JG Thirlwell — The Quietus",
@@ -4511,13 +4515,17 @@
         {
           "id": "r162",
           "type": "collaboration",
-          "text": "Shared the three-night The Immaculate Consumptive revue with Cave, Lydia Lunch and Marc Almond",
+          "text": "Bandmates with Cave in The Immaculate Consumptive, the 1983 four-person group led by Lydia Lunch",
           "year": "1983",
           "verified": true,
           "sources": [
             {
               "label": "The Immaculate Consumptive — Wikipedia",
               "url": "https://en.wikipedia.org/wiki/The_Immaculate_Consumptive"
+            },
+            {
+              "label": "Fugitive Soul: The Strange World Of JG Thirlwell — The Quietus",
+              "url": "https://thequietus.com/interviews/strange-world-of/jg-thirlwell-interview/"
             }
           ]
         }
@@ -4976,6 +4984,34 @@
             {
               "label": "The Chemical Brothers — Wikipedia",
               "url": "https://en.wikipedia.org/wiki/The_Chemical_Brothers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l158",
+      "source": "lydia",
+      "target": "almond",
+      "reasons": [
+        {
+          "id": "r191",
+          "type": "member",
+          "text": "Bandmates in The Immaculate Consumptive, the four-person group with Nick Cave and JG Thirlwell that played New York and Washington in October–November 1983",
+          "year": "1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Immaculate Consumptive — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Immaculate_Consumptive"
+            },
+            {
+              "label": "The Immaculate Consumptive — Discogs",
+              "url": "https://www.discogs.com/artist/13692817-The-Immaculate-Consumptive"
+            },
+            {
+              "label": "Fugitive Soul: The Strange World Of JG Thirlwell — The Quietus",
+              "url": "https://thequietus.com/interviews/strange-world-of/jg-thirlwell-interview/"
             }
           ]
         }
