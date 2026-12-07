@@ -13,6 +13,7 @@ import {
   alternativePaths,
   bfsDistances,
   buildAdj,
+  CURRENT_YEAR,
   datasetYearBounds,
   getSuggestedPaths,
   linkScore,
@@ -58,8 +59,8 @@ export default function App() {
   const [backboneOnly, setBackboneOnly] = useState(false);
   const [disabledTypes, setDisabledTypes] = useState<Set<string>>(new Set());
   const [disabledScenes, setDisabledScenes] = useState<Set<string>>(new Set());
-  const [yearBounds, setYearBounds] = useState<[number, number]>([1970, 2025]);
-  const [yearFilter, setYearFilter] = useState<[number, number]>([1970, 2025]);
+  const [yearBounds, setYearBounds] = useState<[number, number]>([1970, CURRENT_YEAR]);
+  const [yearFilter, setYearFilter] = useState<[number, number]>([1970, CURRENT_YEAR]);
   const [includeUndated, setIncludeUndated] = useState(true);
 
   const [layoutMode, setLayoutMode] = useState<LayoutMode>("force");

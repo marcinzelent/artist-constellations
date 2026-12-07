@@ -103,7 +103,8 @@ describe("year parsing and timeline bounds", () => {
     expect(parseYearRange("mid-1980s")).toEqual([1984, 1986]);
     expect(parseYearRange("late 1970s")).toEqual([1977, 1979]);
     expect(parseYearRange("1990s")).toEqual([1990, 1999]);
-    expect(parseYearRange("1982–")).toEqual([1982, 2025]);
+    expect(parseYearRange("1982–")).toEqual([1982, new Date().getFullYear()]);
+    expect(parseYearRange("1982–1997, 2010–")).toEqual([1982, new Date().getFullYear()]);
     expect(parseYearRange(undefined)).toBeNull();
   });
 

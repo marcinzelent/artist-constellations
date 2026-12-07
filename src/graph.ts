@@ -246,6 +246,9 @@ export function getSuggestedPaths(data: GraphData, adj: Adj, limit = 6): [string
  * Parses a human-readable year or year span (e.g. "1984", "1979–1984", "1981–82", "early 1980s", "1990s")
  * into [startYear, endYear]. Returns null if no year can be extracted.
  */
+/** Open-ended spans ("1982–") run up to this year. */
+export const CURRENT_YEAR = new Date().getFullYear();
+
 export function parseYearRange(yearStr?: string): [number, number] | null {
   if (!yearStr) return null;
   const s = yearStr.trim();
@@ -277,7 +280,7 @@ export function parseYearRange(yearStr?: string): [number, number] | null {
 
   // Check for open-ended range like "1982–"
   if (/((?:19|20)\d{2})\s*[-–—]\s*$/.test(s)) {
-    return [first, Math.max(first, 2025)];
+    return [first, Math.max(first, CURRENT_YEAR)];
   }
 
   const minY = Math.min(...fourDigit);
@@ -309,8 +312,8 @@ export function datasetYearBounds(data: GraphData): [number, number] {
       }
     }
   }
-  if (!Number.isFinite(min) || !Number.isFinite(max)) return [1970, 2025];
-  return [Math.min(min, 1970), Math.min(2025, Math.max(max, min + 5))];
+  if (!Number.isFinite(min) || !Number.isFinite(max)) return [1970, CURRENT_YEAR];
+  return [Math.min(min, 1970), Math.min(CURRENT_YEAR, Math.max(max, min + 5))];
 }
 
 /**
