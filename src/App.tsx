@@ -72,7 +72,11 @@ export default function App() {
   const [zoomCommand, setZoomCommand] = useState<{ action: "in" | "out" | "fit"; n: number } | null>(null);
   const [showFilters, setShowFilters] = useState(false);
   const [showHelp, setShowHelp] = useState(false);
-  const [sidebarOpen, setSidebarOpen] = useState(true);
+  // On phones the sidebar is a drawer over the graph: start closed unless a
+  // shared path link needs it. Selecting a node or link opens it.
+  const [sidebarOpen, setSidebarOpen] = useState(
+    () => window.matchMedia("(min-width: 768px)").matches || /[?&](from|to)=/.test(window.location.search)
+  );
 
   const searchInputRef = useRef<HTMLInputElement>(null);
   const abortRef = useRef<AbortController | null>(null);
