@@ -833,7 +833,7 @@ export default function App() {
           )}
 
           {/* Legend */}
-          <div className="pointer-events-none absolute bottom-4 left-4 hidden rounded-xl bg-zinc-900/85 px-4 py-3 text-[11px] text-zinc-400 ring-1 ring-white/10 backdrop-blur sm:block">
+          <div className={`pointer-events-none absolute bottom-4 left-4 hidden rounded-xl bg-zinc-900/85 px-4 py-3 text-[11px] text-zinc-400 ring-1 ring-white/10 backdrop-blur ${sidebarOpen ? "lg:block" : "sm:block"}`}>
             <div className="mb-1.5 flex flex-wrap gap-3">
               {Object.keys(kindMap).map((k) => (
                 <span key={k} className="flex items-center gap-1.5">
