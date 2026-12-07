@@ -7699,17 +7699,13 @@
         {
           "id": "r97",
           "type": "member",
-          "text": "Fred Frith co-founded Massacre on guitar and rejoined its 1998 lineup",
-          "year": "1980-1981, 1998-2008",
+          "text": "Fred Frith co-founded the original Massacre with Bill Laswell and Fred Maher, then re-formed it with Laswell and Charles Hayward in 1998.",
+          "year": "1980-1982, 1998-2008",
           "verified": true,
           "sources": [
             {
-              "label": "Massacre (experimental band) - Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Massacre_(experimental_band)"
-            },
-            {
-              "label": "Fred Frith - Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Fred_Frith"
+              "label": "AllMusic - Massacre biography",
+              "url": "https://www.allmusic.com/artist/massacre-mn0000860394#biography"
             }
           ]
         }
@@ -10756,21 +10752,12 @@
         {
           "id": "r253",
           "type": "member",
-          "text": "Dominic Garcia co-founded Deftones on bass and later switched to drums",
-          "year": "1988-1991",
+          "text": "Dominic Garcia was a founding member of Deftones on bass, then moved to drums after Abe Cunningham left around 1991 or 1992.",
           "verified": true,
           "sources": [
             {
-              "label": "Deftones - Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Deftones"
-            },
-            {
               "label": "Guitar.com - Original Deftones bassist interview",
               "url": "https://guitar.com/news/music-news/original-deftones-bassist-says-he-used-to-make-fun-of-stephen-carpenters-guitar-skills/"
-            },
-            {
-              "label": "Exclaim! - Deftones: Beauty and Brutality",
-              "url": "https://exclaim.ca/music/article/deftones-beauty_and_brutality"
             }
           ]
         }
@@ -13936,13 +13923,17 @@
         {
           "id": "r408",
           "type": "member",
-          "text": "Performed with Kraftwerk",
-          "year": "1970-",
+          "text": "Ralf Hütter co-founded Kraftwerk with Florian Schneider, briefly left to finish his architecture studies, and returned in 1972.",
+          "year": "1970-1971, 1972-",
           "verified": true,
           "sources": [
             {
-              "label": "Kraftwerk - band history and personnel",
-              "url": "https://rock.fandom.com/wiki/Kraftwerk"
+              "label": "Uncut - Kraftwerk, Autobahn and a new era of electronic music",
+              "url": "https://www.uncut.co.uk/features/kraftwerk-autobahn-new-era-electronic-music-like-artificial-joke-91136/2/"
+            },
+            {
+              "label": "Electronic Sound - Kraftwerk: Auf Der Autobahn Mit Kraftwerk",
+              "url": "https://www.electronicsound.co.uk/features/long-reads/kraftwerk-auf-der-autobahn-mit-kraftwerk/"
             }
           ]
         }
@@ -13956,13 +13947,17 @@
         {
           "id": "r409",
           "type": "member",
-          "text": "Performed with Kraftwerk",
+          "text": "Florian Schneider co-founded Kraftwerk with Ralf Hütter and left the band in 2008.",
           "year": "1970-2008",
           "verified": true,
           "sources": [
             {
-              "label": "Kraftwerk - band history and personnel",
-              "url": "https://rock.fandom.com/wiki/Kraftwerk"
+              "label": "The Guardian - Florian Schneider obituary",
+              "url": "https://www.theguardian.com/music/2020/may/07/florian-schneider-obituary"
+            },
+            {
+              "label": "The Quietus - RIP Kraftwerk’s Florian Schneider",
+              "url": "https://thequietus.com/news/florian-schneider-kraftwerk-rip/"
             }
           ]
         }
@@ -13976,13 +13971,25 @@
         {
           "id": "r410",
           "type": "member",
-          "text": "Performed with Kraftwerk",
-          "year": "1987-",
-          "verified": true,
+          "text": "Fritz Hilpert replaced Wolfgang Flür as Kraftwerk’s live percussionist in 1990; Falk Grieffenhagen took over that stage role in 2023.",
+          "year": "1990-2022",
+          "verified": false,
           "sources": [
             {
-              "label": "Kraftwerk - band history and personnel",
-              "url": "https://rock.fandom.com/wiki/Kraftwerk"
+              "label": "Electronic Sound - Kraftwerk: Auf Der Autobahn Mit Kraftwerk",
+              "url": "https://www.electronicsound.co.uk/features/long-reads/kraftwerk-auf-der-autobahn-mit-kraftwerk/"
+            },
+            {
+              "label": "Consequence - Kraftwerk Kick Off North American 3D Tour",
+              "url": "https://consequence.net/2022/05/kraftwerk-3d-tour-review-setlist/"
+            },
+            {
+              "label": "setlist.fm - Kraftwerk at Vivo Rio, 18 May 2023",
+              "url": "https://www.setlist.fm/setlist/kraftwerk/2023/vivo-rio-rio-de-janeiro-brazil-33b9d4a9.html"
+            },
+            {
+              "label": "The Kraftwerk FAQ - Members of Kraftwerk",
+              "url": "http://kraftwerkfaq.hu/members.html"
             }
           ]
         }
@@ -13996,13 +14003,17 @@
         {
           "id": "r411",
           "type": "member",
-          "text": "Performed with Kraftwerk",
+          "text": "Henning Schmitz joined Kraftwerk’s touring lineup in 1991, replacing Fernando Abrantes.",
           "year": "1991-",
           "verified": true,
           "sources": [
             {
-              "label": "Kraftwerk - band history and personnel",
-              "url": "https://rock.fandom.com/wiki/Kraftwerk"
+              "label": "Electronic Sound - Kraftwerk: Auf Der Autobahn Mit Kraftwerk",
+              "url": "https://www.electronicsound.co.uk/features/long-reads/kraftwerk-auf-der-autobahn-mit-kraftwerk/"
+            },
+            {
+              "label": "Consequence - Kraftwerk Kick Off North American 3D Tour",
+              "url": "https://consequence.net/2022/05/kraftwerk-3d-tour-review-setlist/"
             }
           ]
         }
@@ -14016,13 +14027,17 @@
         {
           "id": "r412",
           "type": "member",
-          "text": "Performed with Kraftwerk",
+          "text": "Houschäng Néjadepour played guitar with Kraftwerk’s early lineup, including its February 1971 Leverkusen concert.",
           "year": "1970-1971",
           "verified": true,
           "sources": [
             {
-              "label": "Kraftwerk - band history and personnel",
-              "url": "https://rock.fandom.com/wiki/Kraftwerk"
+              "label": "Eberhard Kranemann - Kraftwerk (first-hand account)",
+              "url": "https://www.e-kranemann.de/kraftw1/start.htm"
+            },
+            {
+              "label": "Kölner Stadt-Anzeiger - Kraftwerk: Über Leverkusen in den Musik-Olymp",
+              "url": "https://www.ksta.de/region/leverkusen/stadt-leverkusen/kraftwerk-ueber-leverkusen-in-den-musik-olymp-244312"
             }
           ]
         }
@@ -14036,13 +14051,17 @@
         {
           "id": "r413",
           "type": "member",
-          "text": "Performed with Kraftwerk",
-          "year": "1970",
-          "verified": true,
+          "text": "Plato Kostic played bass in Kraftwerk’s early live lineup; sources place him on 1972 concert posters and in a 1973 touring lineup.",
+          "year": "1972-1973",
+          "verified": false,
           "sources": [
             {
-              "label": "Kraftwerk - band history and personnel",
-              "url": "https://rock.fandom.com/wiki/Kraftwerk"
+              "label": "Reiffenvatter Repress - Kraftwerk 1971 concert poster reprint",
+              "url": "https://reiffenvatterrepress.bandcamp.com/merch/kraftwerk-1971-concert-poster-reprint-limited-edition"
+            },
+            {
+              "label": "Plato Kostic - Kraftwerk Wiki",
+              "url": "https://kraftwerk.fandom.com/wiki/Plato_Kostic"
             }
           ]
         }
@@ -14056,13 +14075,17 @@
         {
           "id": "r414",
           "type": "member",
-          "text": "Performed with Kraftwerk",
-          "year": "1970",
+          "text": "Peter Schmidt drummed in Kraftwerk’s early lineup before Michael Rother replaced him shortly before the February 1971 Leverkusen concert.",
+          "year": "1970-1971",
           "verified": true,
           "sources": [
             {
-              "label": "Kraftwerk - band history and personnel",
-              "url": "https://rock.fandom.com/wiki/Kraftwerk"
+              "label": "Kölner Stadt-Anzeiger - Kraftwerk: Über Leverkusen in den Musik-Olymp",
+              "url": "https://www.ksta.de/region/leverkusen/stadt-leverkusen/kraftwerk-ueber-leverkusen-in-den-musik-olymp-244312"
+            },
+            {
+              "label": "Kraftwerk - JazzRockSoul",
+              "url": "https://jazzrocksoul.com/artists/kraftwerk/"
             }
           ]
         }
@@ -14076,13 +14099,17 @@
         {
           "id": "r415",
           "type": "member",
-          "text": "Performed with Kraftwerk",
+          "text": "Charly Weiss played drums with Florian Schneider and Eberhard Kranemann at Kraftwerk’s 26 December 1970 Cream Cheese performance.",
           "year": "1970",
           "verified": true,
           "sources": [
             {
-              "label": "Kraftwerk - band history and personnel",
-              "url": "https://rock.fandom.com/wiki/Kraftwerk"
+              "label": "Eberhard Kranemann - Kraftwerk (first-hand account)",
+              "url": "https://www.e-kranemann.de/kraftw1/start.htm"
+            },
+            {
+              "label": "The Quietus - Düsseldorf 1970: The Crucible of Krautrock",
+              "url": "https://thequietus.com/interviews/kraftwerk-krautrock-dusseldorf/"
             }
           ]
         }
@@ -14096,13 +14123,17 @@
         {
           "id": "r416",
           "type": "member",
-          "text": "Performed with Kraftwerk",
+          "text": "Thomas Lohmann played drums in an early Kraftwerk quartet with founders Ralf Hütter and Florian Schneider and bassist Eberhard Kranemann.",
           "year": "1970",
-          "verified": true,
+          "verified": false,
           "sources": [
             {
-              "label": "Kraftwerk - band history and personnel",
-              "url": "https://rock.fandom.com/wiki/Kraftwerk"
+              "label": "Eberhard Kranemann - Kraftwerk (first-hand account)",
+              "url": "https://www.e-kranemann.de/kraftw1/start.htm"
+            },
+            {
+              "label": "The Quietus - Düsseldorf 1970: The Crucible of Krautrock",
+              "url": "https://thequietus.com/interviews/kraftwerk-krautrock-dusseldorf/"
             }
           ]
         }
@@ -14115,14 +14146,14 @@
       "reasons": [
         {
           "id": "r417",
-          "type": "member",
-          "text": "Performed with Kraftwerk",
+          "type": "collaboration",
+          "text": "Andreas Hohmann played drums on “Ruckzuck” and “Stratovarius” on Kraftwerk’s 1970 debut album.",
           "year": "1970",
           "verified": true,
           "sources": [
             {
-              "label": "Kraftwerk - band history and personnel",
-              "url": "https://rock.fandom.com/wiki/Kraftwerk"
+              "label": "Kraftwerk (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kraftwerk_(album)"
             }
           ]
         }
@@ -14136,13 +14167,17 @@
         {
           "id": "r418",
           "type": "member",
-          "text": "Performed with Kraftwerk",
+          "text": "Eberhard Kranemann played bass, cello and Hawaiian guitar with Kraftwerk’s early lineups in 1970–71.",
           "year": "1970-1971",
           "verified": true,
           "sources": [
             {
-              "label": "Kraftwerk - band history and personnel",
-              "url": "https://rock.fandom.com/wiki/Kraftwerk"
+              "label": "Eberhard Kranemann - Kraftwerk (first-hand account)",
+              "url": "https://www.e-kranemann.de/kraftw1/start.htm"
+            },
+            {
+              "label": "The Quietus - Düsseldorf 1970: The Crucible of Krautrock",
+              "url": "https://thequietus.com/interviews/kraftwerk-krautrock-dusseldorf/"
             }
           ]
         }
@@ -14156,13 +14191,17 @@
         {
           "id": "r419",
           "type": "member",
-          "text": "Performed with Kraftwerk",
+          "text": "Klaus Dinger drummed on “Vom Himmel Hoch” and performed with Kraftwerk before leaving with Michael Rother to form Neu! in 1971.",
           "year": "1970-1971",
           "verified": true,
           "sources": [
             {
-              "label": "Kraftwerk - band history and personnel",
-              "url": "https://rock.fandom.com/wiki/Kraftwerk"
+              "label": "Kraftwerk (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kraftwerk_(album)"
+            },
+            {
+              "label": "The Quietus - Düsseldorf 1970: The Crucible of Krautrock",
+              "url": "https://thequietus.com/interviews/kraftwerk-krautrock-dusseldorf/"
             }
           ]
         }
@@ -14176,13 +14215,17 @@
         {
           "id": "r420",
           "type": "member",
-          "text": "Performed with Kraftwerk",
+          "text": "Michael Rother joined Kraftwerk as a guitarist in 1971 while Hütter was away, then left with Klaus Dinger to form Neu!.",
           "year": "1971",
           "verified": true,
           "sources": [
             {
-              "label": "Kraftwerk - band history and personnel",
-              "url": "https://rock.fandom.com/wiki/Kraftwerk"
+              "label": "Uncut - Kraftwerk, Autobahn and a new era of electronic music",
+              "url": "https://www.uncut.co.uk/features/kraftwerk-autobahn-new-era-electronic-music-like-artificial-joke-91136/2/"
+            },
+            {
+              "label": "Kölner Stadt-Anzeiger - Kraftwerk: Über Leverkusen in den Musik-Olymp",
+              "url": "https://www.ksta.de/region/leverkusen/stadt-leverkusen/kraftwerk-ueber-leverkusen-in-den-musik-olymp-244312"
             }
           ]
         }
@@ -14196,13 +14239,17 @@
         {
           "id": "r421",
           "type": "member",
-          "text": "Performed with Kraftwerk",
+          "text": "Emil Schult briefly played guitar with Kraftwerk in 1973 before becoming a regular collaborator on its visual design and lyrics.",
           "year": "1973",
           "verified": true,
           "sources": [
             {
-              "label": "Kraftwerk - band history and personnel",
-              "url": "https://rock.fandom.com/wiki/Kraftwerk"
+              "label": "Uncut - Kraftwerk, Autobahn and a new era of electronic music",
+              "url": "https://www.uncut.co.uk/features/kraftwerk-autobahn-new-era-electronic-music-like-artificial-joke-91136/2/"
+            },
+            {
+              "label": "The News-Press - Kraftwerk’s Emil Schult performs Saturday at FSW College",
+              "url": "https://www.news-press.com/story/entertainment/2015/04/28/kraftwerks-emil-schult-performs-saturday-fsw-college/26515271/"
             }
           ]
         }
@@ -14216,13 +14263,17 @@
         {
           "id": "r422",
           "type": "member",
-          "text": "Performed with Kraftwerk",
+          "text": "Wolfgang Flür joined Kraftwerk for its 1973 Aspekte TV performance and played electronic percussion through 1987.",
           "year": "1973-1987",
           "verified": true,
           "sources": [
             {
-              "label": "Kraftwerk - band history and personnel",
-              "url": "https://rock.fandom.com/wiki/Kraftwerk"
+              "label": "Electronic Sound - Kraftwerk: Auf Der Autobahn Mit Kraftwerk",
+              "url": "https://www.electronicsound.co.uk/features/long-reads/kraftwerk-auf-der-autobahn-mit-kraftwerk/"
+            },
+            {
+              "label": "AllMusic - Wolfgang Flür biography",
+              "url": "https://www.allmusic.com/artist/wolfgang-fl%C3%BCr-mn0000571879#biography"
             }
           ]
         }
@@ -14236,13 +14287,17 @@
         {
           "id": "r423",
           "type": "member",
-          "text": "Performed with Kraftwerk",
+          "text": "Klaus Röder joined Kraftwerk on violin and guitar in 1974, then left after a few months.",
           "year": "1974",
           "verified": true,
           "sources": [
             {
-              "label": "Kraftwerk - band history and personnel",
-              "url": "https://rock.fandom.com/wiki/Kraftwerk"
+              "label": "Uncut - Kraftwerk, Autobahn and a new era of electronic music",
+              "url": "https://www.uncut.co.uk/features/kraftwerk-autobahn-new-era-electronic-music-like-artificial-joke-91136/2/"
+            },
+            {
+              "label": "Electronic Sound - Kraftwerk: Auf Der Autobahn Mit Kraftwerk",
+              "url": "https://www.electronicsound.co.uk/features/long-reads/kraftwerk-auf-der-autobahn-mit-kraftwerk/"
             }
           ]
         }
@@ -14256,13 +14311,17 @@
         {
           "id": "r424",
           "type": "member",
-          "text": "Performed with Kraftwerk",
-          "year": "1975-1991",
+          "text": "Karl Bartos joined Kraftwerk as an electronic percussionist for the 1975 Autobahn tour and left in 1990.",
+          "year": "1975-1990",
           "verified": true,
           "sources": [
             {
-              "label": "Kraftwerk - band history and personnel",
-              "url": "https://rock.fandom.com/wiki/Kraftwerk"
+              "label": "DW - How Kraftwerk pioneered electronic music without computers",
+              "url": "https://www.dw.com/en/how-kraftwerk-pioneered-electronic-music-without-computers/a-40224544"
+            },
+            {
+              "label": "Electronic Sound - Kraftwerk: Auf Der Autobahn Mit Kraftwerk",
+              "url": "https://www.electronicsound.co.uk/features/long-reads/kraftwerk-auf-der-autobahn-mit-kraftwerk/"
             }
           ]
         }
@@ -14276,13 +14335,17 @@
         {
           "id": "r425",
           "type": "member",
-          "text": "Performed with Kraftwerk",
+          "text": "Fernando Abrantes joined Kraftwerk for its 1991 tour before Henning Schmitz replaced him.",
           "year": "1991",
           "verified": true,
           "sources": [
             {
-              "label": "Kraftwerk - band history and personnel",
-              "url": "https://rock.fandom.com/wiki/Kraftwerk"
+              "label": "Electronic Sound - Kraftwerk: Auf Der Autobahn Mit Kraftwerk",
+              "url": "https://www.electronicsound.co.uk/features/long-reads/kraftwerk-auf-der-autobahn-mit-kraftwerk/"
+            },
+            {
+              "label": "The Kraftwerk FAQ - Members of Kraftwerk",
+              "url": "http://kraftwerkfaq.hu/members.html"
             }
           ]
         }
