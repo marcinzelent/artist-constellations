@@ -5668,6 +5668,7 @@
           "id": "r4",
           "type": "personal",
           "text": "Long-term romantic and creative partners",
+          "year": "1985",
           "verified": true,
           "sources": [
             {
@@ -5684,11 +5685,16 @@
           "id": "r5",
           "type": "collaboration",
           "text": "Co-wrote much of Swans' late-80s and 90s material",
+          "year": "1987",
           "verified": true,
           "sources": [
             {
               "label": "Swans (band) \u2014 Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Swans_(band)"
+            },
+            {
+              "label": "Children of God \u2014 track writing credits",
+              "url": "https://en.wikipedia.org/wiki/Children_of_God_(Swans_album)"
             }
           ]
         }
@@ -5795,6 +5801,7 @@
           "id": "r10",
           "type": "label",
           "text": "Swans' later catalogue released on Young God",
+          "year": "1991\u20131996, 2010\u20132025",
           "verified": true,
           "sources": [
             {
@@ -5804,6 +5811,10 @@
             {
               "label": "Swans (band) \u2014 Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Swans_(band)"
+            },
+            {
+              "label": "Swans discography \u2014 Young God releases",
+              "url": "https://en.wikipedia.org/wiki/Swans_discography"
             }
           ]
         }
@@ -5899,6 +5910,7 @@
           "id": "r16",
           "type": "touring",
           "text": "Akron/Family served as Gira's backing band on tour",
+          "year": "2005",
           "verified": true,
           "sources": [
             {
@@ -6143,6 +6155,7 @@
           "id": "r28",
           "type": "collaboration",
           "text": "Co-founded Sonic Youth; side projects incl. Ciccone Youth",
+          "year": "1988",
           "verified": true,
           "sources": [
             {
@@ -6166,6 +6179,7 @@
           "id": "r29",
           "type": "collaboration",
           "text": "Twin guitar partnership in Sonic Youth",
+          "year": "1983",
           "verified": true,
           "sources": [
             {
@@ -6178,6 +6192,7 @@
           "id": "r30",
           "type": "collaboration",
           "text": "Both played in Glenn Branca's guitar ensemble before/while forming Sonic Youth",
+          "year": "1981",
           "verified": true,
           "sources": [
             {
@@ -6187,6 +6202,10 @@
             {
               "label": "Glenn Branca \u2014 Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Glenn_Branca"
+            },
+            {
+              "label": "Glenn Branca \u2014 Symphony No. 1 personnel and recording",
+              "url": "https://www.glennbranca.com/symphony1.html"
             }
           ]
         }
@@ -6201,11 +6220,20 @@
           "id": "r31",
           "type": "collaboration",
           "text": "Shelley drums on several Thurston Moore solo records",
+          "year": "1995, 2007",
           "verified": true,
           "sources": [
             {
               "label": "Steve Shelley \u2014 Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Steve_Shelley"
+            },
+            {
+              "label": "Thurston Moore biography \u2014 AllMusic via All Tomorrow\u2019s Parties",
+              "url": "https://www.atpfestival.com/artist/thurstonmoore/"
+            },
+            {
+              "label": "Psychic Hearts \u2014 1995 release",
+              "url": "https://en.wikipedia.org/wiki/Psychic_Hearts"
             }
           ]
         }
@@ -6333,6 +6361,7 @@
           "type": "influence",
           "text": "Branca's alternate tunings and massed guitars shaped early Sonic Youth",
           "directed": true,
+          "year": "1984",
           "verified": true,
           "sources": [
             {
@@ -6342,6 +6371,10 @@
             {
               "label": "Sonic Youth \u2014 Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Sonic_Youth"
+            },
+            {
+              "label": "Confusion Is Sex \u2014 1984 review of Branca influence",
+              "url": "https://en.wikipedia.org/wiki/Confusion_Is_Sex"
             }
           ]
         },
@@ -6349,11 +6382,20 @@
           "id": "r38",
           "type": "label",
           "text": "Branca's label put out their first records",
+          "year": "1982\u20131983",
           "verified": true,
           "sources": [
             {
               "label": "Neutral Records \u2014 Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Neutral_Records"
+            },
+            {
+              "label": "Sonic Youth EP \u2014 1982 Neutral release",
+              "url": "https://en.wikipedia.org/wiki/Sonic_Youth_(EP)"
+            },
+            {
+              "label": "Confusion Is Sex \u2014 1983 Neutral release",
+              "url": "https://en.wikipedia.org/wiki/Confusion_Is_Sex"
             }
           ]
         }
@@ -6786,6 +6828,7 @@
           "id": "r59",
           "type": "collaboration",
           "text": "Bandmates; Howard wrote 'Shivers' sung by Cave",
+          "year": "1979",
           "verified": true,
           "sources": [
             {
@@ -6925,11 +6968,16 @@
           "id": "r65",
           "type": "collaboration",
           "text": "Worked together during the Mambas era",
+          "year": "1983",
           "verified": true,
           "sources": [
             {
               "label": "JG Thirlwell interview (The Quietus) \u2014 the Mambas and Immaculate Consumptive years",
               "url": "https://thequietus.com/interviews/strange-world-of/jg-thirlwell-interview/"
+            },
+            {
+              "label": "Marc and the Mambas oral history \u2014 The Quietus",
+              "url": "https://thequietus.com/opinion-and-essays/anniversary/marc-and-the-mambas-torment-and-toreros-review/"
             }
           ]
         },
@@ -7190,6 +7238,7 @@
           "id": "r77",
           "type": "collaboration",
           "text": "Coil's core creative duo",
+          "year": "1983\u20132004",
           "verified": true,
           "sources": [
             {
@@ -7325,6 +7374,7 @@
           "id": "r83",
           "type": "collaboration",
           "text": "Chris & Cosey, Carter Tutti",
+          "year": "1981",
           "verified": true,
           "sources": [
             {
@@ -7416,6 +7466,7 @@
           "id": "r87",
           "type": "collaboration",
           "text": "Bandmates in Throbbing Gristle and Psychic TV",
+          "year": "1983",
           "verified": true,
           "sources": [
             {
@@ -7483,6 +7534,7 @@
           "id": "r90",
           "type": "collaboration",
           "text": "Core This Heat duo",
+          "year": "1979",
           "verified": true,
           "sources": [
             {
@@ -7559,6 +7611,7 @@
           "id": "r94",
           "type": "member",
           "text": "Guitarist and leader",
+          "year": "1970\u20131972, 1975",
           "verified": true,
           "sources": [
             {
@@ -7670,6 +7723,7 @@
           "id": "r99",
           "type": "collaboration",
           "text": "Massacre and many downtown NYC projects",
+          "year": "1981",
           "verified": true,
           "sources": [
             {
@@ -7974,11 +8028,16 @@
           "type": "influence",
           "text": "Cobain was a Sonic Youth fan; the two bands shared an alt-rock moment",
           "directed": true,
+          "year": "1992",
           "verified": true,
           "sources": [
             {
               "label": "Sonic Youth recommended Nirvana to DGC (The Independent, 2024)",
               "url": "https://www.the-independent.com/arts-entertainment/music/features/sonic-youth-walls-have-ears-nirvana-b2491505.html"
+            },
+            {
+              "label": "Nirvana on Sonic Youth influence \u2014 BBC",
+              "url": "https://www.bbc.co.uk/programmes/articles/3QyNq7TM6lJdC0N8xd8xJzY/10-acts-influenced-by-sonic-youth"
             }
           ]
         }
@@ -12868,6 +12927,7 @@
           "id": "r360",
           "type": "member",
           "text": "Performed with The Stooges",
+          "year": "1967\u20131971, 1972\u20131974, 2003\u20132016",
           "verified": true,
           "sources": [
             {
@@ -12887,6 +12947,7 @@
           "id": "r361",
           "type": "member",
           "text": "Performed with The Stooges",
+          "year": "1967\u20131971, 1972\u20131974, 2003\u20132009",
           "verified": true,
           "sources": [
             {
@@ -12906,6 +12967,7 @@
           "id": "r362",
           "type": "member",
           "text": "Performed with The Stooges",
+          "year": "1967\u20131971, 1972\u20131974, 2003\u20132014",
           "verified": true,
           "sources": [
             {
@@ -12925,6 +12987,7 @@
           "id": "r363",
           "type": "member",
           "text": "Performed with The Stooges",
+          "year": "1967\u20131970",
           "verified": true,
           "sources": [
             {
@@ -12944,6 +13007,7 @@
           "id": "r364",
           "type": "member",
           "text": "Performed with The Stooges",
+          "year": "1970\u20131971, 1972\u20131974, 2009\u20132016",
           "verified": true,
           "sources": [
             {
@@ -12963,6 +13027,7 @@
           "id": "r365",
           "type": "member",
           "text": "Performed with The Stooges",
+          "year": "1970, 2003\u20132015",
           "verified": true,
           "sources": [
             {
@@ -12982,6 +13047,7 @@
           "id": "r366",
           "type": "member",
           "text": "Performed with The Stooges",
+          "year": "2003\u20132016",
           "verified": true,
           "sources": [
             {
@@ -13001,6 +13067,7 @@
           "id": "r367",
           "type": "member",
           "text": "Performed with The Stooges",
+          "year": "1970",
           "verified": true,
           "sources": [
             {
@@ -13020,6 +13087,7 @@
           "id": "r368",
           "type": "member",
           "text": "Performed with The Stooges",
+          "year": "1971",
           "verified": true,
           "sources": [
             {
@@ -13039,6 +13107,7 @@
           "id": "r369",
           "type": "member",
           "text": "Performed with The Stooges",
+          "year": "1970",
           "verified": true,
           "sources": [
             {
@@ -13058,6 +13127,7 @@
           "id": "r370",
           "type": "member",
           "text": "Performed with The Stooges",
+          "year": "1973",
           "verified": true,
           "sources": [
             {
@@ -13077,6 +13147,7 @@
           "id": "r371",
           "type": "member",
           "text": "Performed with The Stooges",
+          "year": "1973\u20131974, 2010, 2013",
           "verified": true,
           "sources": [
             {
@@ -13096,6 +13167,7 @@
           "id": "r372",
           "type": "member",
           "text": "Performed with The Stooges",
+          "year": "1973",
           "verified": true,
           "sources": [
             {
@@ -13115,6 +13187,7 @@
           "id": "r373",
           "type": "member",
           "text": "Performed with The Stooges",
+          "year": "2011\u20132016",
           "verified": true,
           "sources": [
             {
@@ -13134,6 +13207,7 @@
           "id": "r374",
           "type": "member",
           "text": "Performed with The Velvet Underground",
+          "year": "1964\u20131970, 1990, 1992\u20131993, 1996",
           "verified": true,
           "sources": [
             {
@@ -13153,6 +13227,7 @@
           "id": "r375",
           "type": "member",
           "text": "Performed with The Velvet Underground",
+          "year": "1964\u20131968, 1990, 1992\u20131993, 1996",
           "verified": true,
           "sources": [
             {
@@ -13172,6 +13247,7 @@
           "id": "r376",
           "type": "member",
           "text": "Performed with The Velvet Underground",
+          "year": "1964\u20131971, 1990, 1992\u20131993",
           "verified": true,
           "sources": [
             {
@@ -13210,6 +13286,7 @@
           "id": "r378",
           "type": "member",
           "text": "Performed with The Velvet Underground",
+          "year": "1964\u20131965, 1966",
           "verified": true,
           "sources": [
             {
@@ -13229,6 +13306,7 @@
           "id": "r379",
           "type": "member",
           "text": "Performed with The Velvet Underground",
+          "year": "1968\u20131973",
           "verified": true,
           "sources": [
             {
@@ -13305,11 +13383,16 @@
           "id": "r383",
           "type": "member",
           "text": "Performed with The Velvet Underground",
+          "year": "1972",
           "verified": true,
           "sources": [
             {
               "label": "The Velvet Underground \u2014 band history and personnel",
               "url": "https://en.wikipedia.org/wiki/The_Velvet_Underground"
+            },
+            {
+              "label": "Squeeze \u2014 1972 touring lineup",
+              "url": "https://en.wikipedia.org/wiki/Squeeze_(The_Velvet_Underground_album)"
             }
           ]
         }
