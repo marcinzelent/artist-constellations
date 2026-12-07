@@ -70,6 +70,28 @@ These are optional:
 When a kind, scene or reason type is missing from them, it gets a default
 label and colour. Each reason can also list `sources` (`{ label, url }`).
 
+### Validating the data
+
+```sh
+npm run validate                         # checks public/data/graph.json
+node scripts/validate-data.mjs other.json --verbose
+```
+
+The app quietly drops or merges broken entries, so check the dataset after
+every change. These are errors and fail CI:
+
+- duplicate node, link or reason IDs
+- links to missing nodes, self-links, and a second link for the same pair
+  (add a reason to the existing link instead)
+- unknown kinds, scenes, reason types or fields
+- nodes with no connections
+- reasons without `verified`, a source, or a valid `year`
+- suggested paths with no route between their ends
+
+Warnings are reported but don't fail: clusters cut off from the main graph,
+reasons without a year, nodes sharing a name or alias, and thin or unused
+scenes.
+
 ## Development
 
 Requires Node 22+.
