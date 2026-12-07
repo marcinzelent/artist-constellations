@@ -39,6 +39,7 @@ rock, prog and art rock, literature and cinema.
 The default dataset is [`public/data/graph.json`](public/data/graph.json). The
 app is read-only: change the data by editing that file. To view another
 dataset, pass its URL with `?data=<url>`.
+[`AGENTS.md`](AGENTS.md) has the conventions for editing it.
 
 The format is described by [`public/data/schema.json`](public/data/schema.json).
 Only `nodes` and `links` are required:
@@ -108,5 +109,6 @@ The build inlines everything into a single `dist/index.html`
 
 ## Deployment
 
-Each push to `master` runs the tests, builds the site and deploys it to GitHub
-Pages (`.github/workflows/deploy.yml`).
+Each push to `master` validates the data, runs the tests, builds the site and
+deploys it to GitHub Pages (`.github/workflows/deploy.yml`). Pull requests run
+the same checks without deploying (`.github/workflows/check.yml`).
