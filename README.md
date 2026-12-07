@@ -18,6 +18,10 @@ rock, prog and art rock, literature and cinema.
 - **Paths:** trace the shortest or the strongest path between two nodes,
   avoid chosen nodes, and browse alternative routes. The path is kept in the
   URL (`?from=…&to=…&mode=…&avoid=…`), so you can share it.
+- **Rosters:** band members with no other connections are folded into their
+  band, shown as a `+N` badge. Click the badge to unfold them; searching for a
+  member or tracing a path to one shows it automatically. Turn folding off
+  under Filters.
 - **Views:** force or timeline layout. Colour nodes by kind, scene or
   distance. Filter by reason type, scene, year range, minimum link strength
   or verified reasons only.

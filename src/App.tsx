@@ -15,6 +15,7 @@ import {
   buildAdj,
   CURRENT_YEAR,
   datasetYearBounds,
+  findFoldableLeaves,
   getSuggestedPaths,
   linkScore,
   reasonMatchesYearRange,
@@ -56,7 +57,8 @@ export default function App() {
   // Filters & view state
   const [minStrength, setMinStrength] = useState(1);
   const [verifiedOnly, setVerifiedOnly] = useState(false);
-  const [backboneOnly, setBackboneOnly] = useState(false);
+  const [foldRosters, setFoldRosters] = useState(true);
+  const [expandedHubs, setExpandedHubs] = useState<Set<string>>(new Set());
   const [disabledTypes, setDisabledTypes] = useState<Set<string>>(new Set());
   const [disabledScenes, setDisabledScenes] = useState<Set<string>>(new Set());
   const [yearBounds, setYearBounds] = useState<[number, number]>([1970, CURRENT_YEAR]);
@@ -71,20 +73,9 @@ export default function App() {
   const [showFilters, setShowFilters] = useState(false);
   const [showHelp, setShowHelp] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState(true);
-  const [toast, setToast] = useState<string | null>(null);
 
   const searchInputRef = useRef<HTMLInputElement>(null);
   const abortRef = useRef<AbortController | null>(null);
-
-  const showToast = useCallback((msg: string) => {
-    setToast(msg);
-  }, []);
-
-  useEffect(() => {
-    if (!toast) return;
-    const t = setTimeout(() => setToast(null), 3200);
-    return () => clearTimeout(t);
-  }, [toast]);
 
   const applyDatasetBounds = useCallback((loaded: GraphData) => {
     const bounds = datasetYearBounds(loaded);
@@ -185,7 +176,7 @@ export default function App() {
     document.title = data.meta?.subtitle ? `${title} — ${data.meta.subtitle}` : title;
   }, [title, data.meta?.subtitle]);
 
-  // Visible nodes (respecting scene & backbone filters) & visible links (respecting type, strength, verified, and year range)
+  // Visible nodes (respecting scene filters) & visible links (respecting type, strength, verified, and year range)
   const sceneFilteredNodes = useMemo(
     () => data.nodes.filter((n) => !n.scene || !disabledScenes.has(n.scene)),
     [data.nodes, disabledScenes]
@@ -223,22 +214,8 @@ export default function App() {
     ]
   );
 
-  const visibleNodes = useMemo(() => {
-    if (!backboneOnly) return sceneFilteredNodes;
-    const deg = new Map<string, number>();
-    for (const l of baseVisibleLinks) {
-      deg.set(l.source, (deg.get(l.source) ?? 0) + 1);
-      deg.set(l.target, (deg.get(l.target) ?? 0) + 1);
-    }
-    return sceneFilteredNodes.filter((n) => (deg.get(n.id) ?? 0) >= 2);
-  }, [backboneOnly, sceneFilteredNodes, baseVisibleLinks]);
-
-  const visibleNodeIdSet = useMemo(() => new Set(visibleNodes.map((n) => n.id)), [visibleNodes]);
-
-  const visibleLinks = useMemo(() => {
-    if (!backboneOnly) return baseVisibleLinks;
-    return baseVisibleLinks.filter((l) => visibleNodeIdSet.has(l.source) && visibleNodeIdSet.has(l.target));
-  }, [backboneOnly, baseVisibleLinks, visibleNodeIdSet]);
+  const visibleNodes = sceneFilteredNodes;
+  const visibleLinks = baseVisibleLinks;
 
   const filteredData = useMemo(() => ({ ...data, nodes: visibleNodes, links: visibleLinks }), [data, visibleNodes, visibleLinks]);
   const adj = useMemo(() => buildAdj(filteredData), [filteredData]);
@@ -255,15 +232,65 @@ export default function App() {
 
   const suggestedPaths = useMemo(() => getSuggestedPaths(data, fullAdj, 8), [data, fullAdj]);
 
+  // Roster folding: single-connection nodes (mostly band members) are drawn
+  // folded into their hub until it's expanded. This only affects the canvas;
+  // paths, distances and panels use the full filtered graph.
+  const rosterGroups = useMemo(() => findFoldableLeaves(visibleNodes, visibleLinks), [visibleNodes, visibleLinks]);
+  const leafHub = useMemo(() => {
+    const m = new Map<string, string>();
+    for (const [hub, leaves] of rosterGroups) for (const id of leaves) m.set(id, hub);
+    return m;
+  }, [rosterGroups]);
+  // Folded nodes that must stay visible: path ends and the selection.
+  const pinnedLeafKey = [from, to, selectedNode]
+    .filter((id): id is string => Boolean(id) && leafHub.has(id!))
+    .sort()
+    .join(",");
+  const { canvasData, foldBadges } = useMemo(() => {
+    const badges = new Map<string, { hidden: number; total: number }>();
+    if (!foldRosters) return { canvasData: filteredData, foldBadges: badges };
+    const pinned = new Set(pinnedLeafKey ? pinnedLeafKey.split(",") : []);
+    const hidden = new Set<string>();
+    for (const [hub, leaves] of rosterGroups) {
+      let count = 0;
+      if (!expandedHubs.has(hub)) {
+        for (const id of leaves) {
+          if (!pinned.has(id)) {
+            hidden.add(id);
+            count++;
+          }
+        }
+      }
+      badges.set(hub, { hidden: count, total: leaves.length });
+    }
+    if (hidden.size === 0) return { canvasData: filteredData, foldBadges: badges };
+    return {
+      canvasData: {
+        ...filteredData,
+        nodes: filteredData.nodes.filter((n) => !hidden.has(n.id)),
+        links: filteredData.links.filter((l) => !hidden.has(l.source) && !hidden.has(l.target)),
+      },
+      foldBadges: badges,
+    };
+  }, [filteredData, rosterGroups, foldRosters, expandedHubs, pinnedLeafKey]);
+
+  const toggleHub = useCallback((hub: string) => {
+    setExpandedHubs((prev) => {
+      const next = new Set(prev);
+      if (next.has(hub)) next.delete(hub);
+      else next.add(hub);
+      return next;
+    });
+  }, []);
+
   const selectNode = (id: string | null, focus = false) => {
     setSelectedNode(id);
     setSelectedLink(null);
     if (!id && colorMode === "distance") setColorMode("kind");
     if (id) {
-      if (backboneOnly && !visibleNodeIdSet.has(id) && sceneNodeIdSet.has(id)) {
-        setBackboneOnly(false);
-        showToast("Disabled backbone filter to reveal single-connection node");
-      }
+      // Selecting a folded member opens up its band so it's shown in context.
+      const hub = leafHub.get(id);
+      if (foldRosters && hub && !expandedHubs.has(hub)) toggleHub(hub);
       setSidebarOpen(true);
       if (focus) setFocusRequest({ id, n: Date.now() });
     }
@@ -329,7 +356,6 @@ export default function App() {
   const activeFilterCount =
     (minStrength > 1 ? 1 : 0) +
     (verifiedOnly ? 1 : 0) +
-    (backboneOnly ? 1 : 0) +
     (isYearFiltered ? 1 : 0) +
     reasonKeys.filter((k) => disabledTypes.has(k)).length +
     sceneKeys.filter((k) => disabledScenes.has(k)).length;
@@ -337,7 +363,6 @@ export default function App() {
   const resetAllFilters = () => {
     setMinStrength(1);
     setVerifiedOnly(false);
-    setBackboneOnly(false);
     setDisabledTypes(new Set());
     setDisabledScenes(new Set());
     setYearFilter(yearBounds);
@@ -557,12 +582,15 @@ export default function App() {
         {/* Graph Canvas */}
         <main className="relative min-h-[300px] min-w-0 flex-1">
           <GraphCanvas
-            data={filteredData}
+            data={canvasData}
             datasetKey={datasetKey}
             kindMap={kindMap}
             sceneMap={sceneMap}
             reasonMap={reasonMap}
-            visibleLinks={visibleLinks}
+            visibleLinks={canvasData.links}
+            statsLinks={visibleLinks}
+            foldBadges={foldBadges}
+            onToggleFold={toggleHub}
             selectedNode={selectedNode}
             selectedLink={selectedLink}
             pathNodes={activePath?.nodes ?? []}
@@ -617,12 +645,6 @@ export default function App() {
             </div>
           )}
 
-          {toast && (
-            <div className="pointer-events-none absolute bottom-5 left-1/2 z-20 -translate-x-1/2 rounded-full border border-white/10 bg-zinc-900/95 px-4 py-1.5 text-xs font-medium text-zinc-100 shadow-2xl backdrop-blur">
-              {toast}
-            </div>
-          )}
-
           {/* Filters popover */}
           {showFilters && (
             <div className="absolute right-4 top-4 z-20 max-h-[82vh] w-80 overflow-y-auto rounded-xl border border-white/10 bg-zinc-900/95 p-4 shadow-2xl backdrop-blur">
@@ -662,17 +684,20 @@ export default function App() {
                 </label>
               </div>
 
-              {/* Backbone / hide single-link leaves */}
+              {/* Roster folding */}
               <div className="mt-2.5 border-t border-white/5 pt-2.5">
                 <label
                   className="flex cursor-pointer items-center justify-between text-xs text-zinc-300"
-                  title="Hide nodes with only one connection to see the core network"
+                  title="Fold members with no other connections into their band; click a +N badge to unfold one"
                 >
-                  <span>Backbone only (hide leaves)</span>
+                  <span>Fold band rosters</span>
                   <input
                     type="checkbox"
-                    checked={backboneOnly}
-                    onChange={(e) => setBackboneOnly(e.target.checked)}
+                    checked={foldRosters}
+                    onChange={(e) => {
+                      setFoldRosters(e.target.checked);
+                      setExpandedHubs(new Set());
+                    }}
                     className="accent-amber-400"
                   />
                 </label>

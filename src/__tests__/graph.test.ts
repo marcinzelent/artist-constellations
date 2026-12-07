@@ -7,6 +7,7 @@ import {
   buildAdj,
   computeNodeYears,
   datasetYearBounds,
+  findFoldableLeaves,
   findPath,
   linkScore,
   parseYearRange,
@@ -135,6 +136,20 @@ describe("schema validation, aliases, duplicate detection, and CSV round-trip", 
     });
     const dups = findDuplicateNodes(sampleGraph.nodes, "Alpha");
     expect(dups.map((d) => d.id)).toEqual(["a"]);
+  });
+
+  it("folds groups of single-connection nodes into their hub", () => {
+    const nodes = ["band", "m1", "m2", "m3", "other", "o1", "o2", "x", "y"].map((id) => ({ id }));
+    const links = [
+      ...["m1", "m2", "m3"].map((m) => ({ source: m, target: "band" })),
+      { source: "band", target: "other" },
+      ...["o1", "o2"].map((m) => ({ source: "other", target: m })),
+      { source: "x", target: "y" },
+    ];
+    const groups = findFoldableLeaves(nodes, links);
+    expect([...groups.keys()]).toEqual(["band"]);
+    expect(groups.get("band")).toEqual(["m1", "m2", "m3"]);
+    expect(findFoldableLeaves(nodes, links, 2).get("other")).toEqual(["o1", "o2"]);
   });
 
   it("validates public/data/graph.json and leaves no node disconnected", () => {

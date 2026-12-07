@@ -58,6 +58,11 @@ interface Props {
   sceneMap: Record<string, SceneMeta>;
   reasonMap: Record<string, ReasonMeta>;
   visibleLinks: Link[];
+  /** Links used for node size and connection counts (includes folded nodes' links). */
+  statsLinks?: Link[];
+  /** Hubs with foldable members: how many are folded out of how many. */
+  foldBadges?: Map<string, { hidden: number; total: number }>;
+  onToggleFold?: (hubId: string) => void;
   selectedNode: string | null;
   selectedLink: string | null;
   pathNodes: string[];
@@ -123,6 +128,9 @@ export default function GraphCanvas({
   sceneMap,
   reasonMap,
   visibleLinks,
+  statsLinks,
+  foldBadges,
+  onToggleFold,
   selectedNode,
   selectedLink,
   pathNodes,
@@ -165,7 +173,10 @@ export default function GraphCanvas({
   }, [selectedNode, hasPath]);
 
   // Weighted strength per node, degree count & adjacency
-  const nodeStats = useMemo(() => computeNodeStats(visibleLinks, reasonMap), [visibleLinks, reasonMap]);
+  const nodeStats = useMemo(
+    () => computeNodeStats(statsLinks ?? visibleLinks, reasonMap),
+    [statsLinks, visibleLinks, reasonMap]
+  );
 
   const radius = useCallback(
     (id: string) => nodeRadius(nodeStats.strength.get(id) ?? 0),
@@ -819,6 +830,8 @@ export default function GraphCanvas({
     return ticks;
   }, [minYear, maxYear]);
 
+  // Keep fold badges readable when zoomed out (they live in world coordinates).
+  const badgeScale = Math.min(2.2, Math.max(1, 0.9 / transform.k));
   const hoveredNodeObj = hover ? data.nodes.find((n) => n.id === hover) : null;
   const hasActiveFocus = Boolean(focus || hasPath);
 
@@ -1274,6 +1287,67 @@ export default function GraphCanvas({
               );
             })}
           </g>
+
+          {/* Fold badges: "+N" unfolds a hub's members, "−" folds them back */}
+          {foldBadges && onToggleFold && (
+            <g>
+              {renderNodes.map((n) => {
+                const fb = foldBadges.get(n.id);
+                const p = activePositions.get(n.id);
+                if (!fb || !p) return null;
+                const folded = fb.hidden > 0;
+                const text = folded ? `+${fb.hidden}` : "−";
+                const rad = radius(n.id);
+                const w = folded ? 10 + text.length * 6 : 16;
+                const action = folded ? `Show ${fb.hidden} folded members of ${n.name}` : `Fold members of ${n.name}`;
+                return (
+                  <g
+                    key={`fold-${n.id}`}
+                    transform={`translate(${(p.x ?? 0) + rad * 0.75},${(p.y ?? 0) - rad * 0.75 - 4}) scale(${badgeScale})`}
+                    opacity={dimmedNodes.has(n.id) ? 0.15 : 1}
+                    className="cursor-pointer outline-none"
+                    role="button"
+                    tabIndex={0}
+                    aria-label={action}
+                    onPointerDown={(e) => e.stopPropagation()}
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      onToggleFold(n.id);
+                    }}
+                    onKeyDown={(e) => {
+                      if (e.key === "Enter" || e.key === " ") {
+                        e.preventDefault();
+                        onToggleFold(n.id);
+                      }
+                    }}
+                  >
+                    <title>{action}</title>
+                    <rect
+                      x={0}
+                      y={-8}
+                      width={w}
+                      height={16}
+                      rx={8}
+                      fill={folded ? "#fbbf24" : "#27272a"}
+                      stroke="#0b0b12"
+                      strokeWidth={1.5}
+                    />
+                    <text
+                      x={w / 2}
+                      dy="3.6"
+                      textAnchor="middle"
+                      fontSize="10"
+                      fontWeight="800"
+                      fill={folded ? "#0b0b12" : "#e4e4e7"}
+                      pointerEvents="none"
+                    >
+                      {text}
+                    </text>
+                  </g>
+                );
+              })}
+            </g>
+          )}
         </g>
       </svg>
 
@@ -1406,6 +1480,11 @@ export default function GraphCanvas({
             {layoutMode === "timeline" && nodeYears.get(hoveredNodeObj.id) ? ` · ~${nodeYears.get(hoveredNodeObj.id)}` : ""}
           </div>
           {hoveredNodeObj.note && <div className="mt-1 line-clamp-2 text-[11px] text-zinc-300">{hoveredNodeObj.note}</div>}
+          {(foldBadges?.get(hoveredNodeObj.id)?.hidden ?? 0) > 0 && (
+            <div className="mt-1 text-[11px] text-amber-300">
+              {foldBadges!.get(hoveredNodeObj.id)!.hidden} members with no other connections are folded in
+            </div>
+          )}
         </div>
       )}
 

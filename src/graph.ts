@@ -350,3 +350,34 @@ export function computeNodeYears(data: GraphData): Map<string, number> {
   }
   return result;
 }
+
+/**
+ * Groups single-connection nodes ("leaves", e.g. band members with no other
+ * links) by the hub they hang off. Only hubs with at least `minGroup` leaves
+ * are returned, so small groups stay visible. Paths and distances are
+ * unaffected by folding these: a leaf can only ever be a path's endpoint.
+ */
+export function findFoldableLeaves(
+  nodes: { id: string }[],
+  links: { source: string; target: string }[],
+  minGroup = 3
+): Map<string, string[]> {
+  const ids = new Set(nodes.map((n) => n.id));
+  const neighbors = new Map<string, string[]>();
+  for (const l of links) {
+    if (!ids.has(l.source) || !ids.has(l.target)) continue;
+    (neighbors.get(l.source) ?? neighbors.set(l.source, []).get(l.source)!).push(l.target);
+    (neighbors.get(l.target) ?? neighbors.set(l.target, []).get(l.target)!).push(l.source);
+  }
+  const groups = new Map<string, string[]>();
+  for (const n of nodes) {
+    const nb = neighbors.get(n.id);
+    if (!nb || nb.length !== 1) continue;
+    const hub = nb[0];
+    // Two nodes linked only to each other: neither is a hub.
+    if ((neighbors.get(hub)?.length ?? 0) <= 1) continue;
+    (groups.get(hub) ?? groups.set(hub, []).get(hub)!).push(n.id);
+  }
+  for (const [hub, leaves] of groups) if (leaves.length < minGroup) groups.delete(hub);
+  return groups;
+}
