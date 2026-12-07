@@ -1,19 +1,12 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { DataPanel } from "./components/DataPanel";
 import GraphCanvas, { type ColorMode, type LayoutMode } from "./components/GraphCanvas";
-import { EditPanel, LinkPanel, NodePanel, PathPanel } from "./components/Panels";
+import { LinkPanel, NodePanel, PathPanel } from "./components/Panels";
 import { Btn, KindIcon, SceneChip, Section } from "./components/ui";
 import {
-  checkUpstreamChange,
-  clearStoredState,
   DEFAULT_DATA_URL,
   fetchGraphFromUrl,
   getQueryDataUrl,
   getQueryPathParams,
-  labelForUrl,
-  loadStoredState,
-  readGraphFromFile,
-  saveStoredState,
   syncPathParamsToUrl,
 } from "./dataSource";
 import {
@@ -29,37 +22,25 @@ import {
 } from "./graph";
 import {
   emptyGraphData,
-  fingerprintGraph,
   matchesNodeQuery,
-  normalizeGraphData,
   resolveKindMap,
   resolveReasonMap,
   resolveSceneMap,
   strokeDashForPattern,
-  uid,
-  type DataSourceInfo,
   type GraphData,
   type KindMeta,
   type SceneMeta,
 } from "./types";
 
-type Tab = "explore" | "path" | "edit" | "data";
+type Tab = "explore" | "path";
 
 export default function App() {
   const [data, setData] = useState<GraphData>(() => emptyGraphData());
-  const [past, setPast] = useState<GraphData[]>([]);
-  const [future, setFuture] = useState<GraphData[]>([]);
-  const [source, setSource] = useState<DataSourceInfo>({
-    kind: "url",
-    label: labelForUrl(DEFAULT_DATA_URL),
-    url: DEFAULT_DATA_URL,
-    modified: false,
-  });
-  const [upstreamConflict, setUpstreamConflict] = useState<GraphData | null>(null);
+  const [dataUrl] = useState(() => getQueryDataUrl() ?? DEFAULT_DATA_URL);
   const [datasetKey, setDatasetKey] = useState(0);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState<string | null>(null);
-  const [readyToPersist, setReadyToPersist] = useState(false);
+  const [ready, setReady] = useState(false);
 
   const initialPathParams = useMemo(() => getQueryPathParams(), []);
   const [tab, setTab] = useState<Tab>(() => (initialPathParams.from && initialPathParams.to ? "path" : "explore"));
@@ -85,16 +66,13 @@ export default function App() {
   const [colorMode, setColorMode] = useState<ColorMode>("kind");
   const [search, setSearch] = useState("");
   const [focusRequest, setFocusRequest] = useState<{ id: string; n: number } | null>(null);
-  const [exportTrigger, setExportTrigger] = useState<{ format: "svg" | "png"; n: number } | null>(null);
   const [zoomCommand, setZoomCommand] = useState<{ action: "in" | "out" | "fit"; n: number } | null>(null);
   const [showFilters, setShowFilters] = useState(false);
   const [showHelp, setShowHelp] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState(true);
-  const [draggingFile, setDraggingFile] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
 
   const searchInputRef = useRef<HTMLInputElement>(null);
-  const dragDepth = useRef(0);
   const abortRef = useRef<AbortController | null>(null);
 
   const showToast = useCallback((msg: string) => {
@@ -113,251 +91,45 @@ export default function App() {
     setYearFilter(bounds);
   }, []);
 
-  const resetSelection = useCallback((keepUrlPath = false) => {
-    setSelectedNode(null);
-    setSelectedLink(null);
-    if (!keepUrlPath) {
-      setFrom("");
-      setTo("");
-      setAvoidNodes([]);
-    }
-    setPathIndex(0);
-    setDisabledTypes(new Set());
-    setDisabledScenes(new Set());
-    setVerifiedOnly(false);
-    setBackboneOnly(false);
-    setMinStrength(1);
-    setPast([]);
-    setFuture([]);
-  }, []);
-
   const loadFromUrl = useCallback(
-    async (url: string, opts?: { updateQuery?: boolean; keepUrlPath?: boolean }) => {
+    async (url: string) => {
       abortRef.current?.abort();
       const ctrl = new AbortController();
       abortRef.current = ctrl;
       setLoading(true);
       setLoadError(null);
-      setUpstreamConflict(null);
       try {
         const loaded = await fetchGraphFromUrl(url, ctrl.signal);
-        const hash = fingerprintGraph(loaded);
         setData(loaded);
         applyDatasetBounds(loaded);
-        setSource({
-          kind: "url",
-          label: labelForUrl(url),
-          url,
-          modified: false,
-          upstreamHash: hash,
-        });
         setDatasetKey((k) => k + 1);
-        resetSelection(opts?.keepUrlPath);
-        clearStoredState();
-        if (opts?.updateQuery) {
-          try {
-            const u = new URL(window.location.href);
-            if (url === DEFAULT_DATA_URL) u.searchParams.delete("data");
-            else u.searchParams.set("data", url);
-            window.history.replaceState(null, "", u.toString());
-          } catch {
-            /* ignore history errors */
-          }
-        }
       } catch (err) {
         if (err instanceof DOMException && err.name === "AbortError") return;
         setLoadError(err instanceof Error ? err.message : "Failed to load dataset.");
       } finally {
         setLoading(false);
-        setReadyToPersist(true);
+        setReady(true);
       }
     },
-    [applyDatasetBounds, resetSelection]
+    [applyDatasetBounds]
   );
 
-  // Initial load: ?data=<url> -> localStorage (if modified or local file/blank) -> fetch ./data/graph.json
+  // Initial load: ?data=<url> or ./data/graph.json
   useEffect(() => {
-    const hasUrlPath = Boolean(initialPathParams.from || initialPathParams.to);
-    const queryUrl = getQueryDataUrl();
-    if (queryUrl) {
-      void loadFromUrl(queryUrl, { keepUrlPath: hasUrlPath });
-      return;
-    }
-    const stored = loadStoredState();
-    if (stored && (stored.source.modified || stored.source.kind !== "url")) {
-      setData(stored.data);
-      applyDatasetBounds(stored.data);
-      setSource(stored.source);
-      setDatasetKey((k) => k + 1);
-      setLoading(false);
-      setReadyToPersist(true);
-      // Check if upstream graph.json has changed since local edits started
-      void checkUpstreamChange(stored.source).then((res) => {
-        if (res.changed && res.upstreamData) {
-          setUpstreamConflict(res.upstreamData);
-        }
-      });
-      return;
-    }
-    const initialUrl = stored?.source.url ?? DEFAULT_DATA_URL;
-    void loadFromUrl(initialUrl, { keepUrlPath: hasUrlPath });
+    void loadFromUrl(dataUrl);
     return () => abortRef.current?.abort();
-  }, [loadFromUrl, applyDatasetBounds, initialPathParams.from, initialPathParams.to]);
-
-  // Persist local edits & imported files
-  useEffect(() => {
-    if (!readyToPersist) return;
-    if (source.kind === "url" && !source.modified) {
-      if (source.url && source.url !== DEFAULT_DATA_URL) {
-        saveStoredState({ data, source });
-      } else {
-        clearStoredState();
-      }
-      return;
-    }
-    saveStoredState({ data, source });
-  }, [data, source, readyToPersist]);
+  }, [loadFromUrl, dataUrl]);
 
   // Sync path parameters to URL so traced paths can be shared
   useEffect(() => {
-    if (!readyToPersist) return;
+    if (!ready) return;
     syncPathParamsToUrl({
       from: from || undefined,
       to: to || undefined,
       mode,
       avoid: avoidNodes.length ? avoidNodes : undefined,
     });
-  }, [from, to, mode, avoidNodes, readyToPersist]);
-
-  // Helper for user mutations with Undo/Redo history
-  const mutateData = useCallback((updater: (prev: GraphData) => GraphData) => {
-    setData((prev) => {
-      const next = updater(prev);
-      setPast((h) => [...h.slice(-29), prev]);
-      setFuture([]);
-      return next;
-    });
-    setSource((prev) => (prev.modified ? prev : { ...prev, modified: true }));
-  }, []);
-
-  const undo = useCallback(() => {
-    setPast((prevPast) => {
-      if (prevPast.length === 0) return prevPast;
-      const previous = prevPast[prevPast.length - 1];
-      setData((cur) => {
-        setFuture((f) => [cur, ...f.slice(0, 29)]);
-        return previous;
-      });
-      showToast("Undid last change");
-      return prevPast.slice(0, -1);
-    });
-  }, [showToast]);
-
-  const redo = useCallback(() => {
-    setFuture((prevFuture) => {
-      if (prevFuture.length === 0) return prevFuture;
-      const next = prevFuture[0];
-      setData((cur) => {
-        setPast((p) => [...p.slice(-29), cur]);
-        return next;
-      });
-      showToast("Redid change");
-      return prevFuture.slice(1);
-    });
-  }, [showToast]);
-
-  const resolveUpstreamConflict = useCallback(
-    (action: "reload" | "merge" | "keep") => {
-      if (!upstreamConflict) return;
-      if (action === "reload") {
-        setData(upstreamConflict);
-        applyDatasetBounds(upstreamConflict);
-        setSource((prev) => ({
-          ...prev,
-          modified: false,
-          upstreamHash: fingerprintGraph(upstreamConflict),
-        }));
-        setDatasetKey((k) => k + 1);
-        setUpstreamConflict(null);
-        showToast("Loaded updated upstream dataset");
-      } else if (action === "merge") {
-        const merged = normalizeGraphData({
-          ...upstreamConflict,
-          nodes: [...upstreamConflict.nodes, ...data.nodes],
-          links: [...upstreamConflict.links, ...data.links],
-        });
-        mutateData(() => merged);
-        setSource((prev) => ({
-          ...prev,
-          modified: true,
-          upstreamHash: fingerprintGraph(upstreamConflict),
-        }));
-        setUpstreamConflict(null);
-        showToast("Merged upstream dataset with your local edits");
-      } else {
-        setSource((prev) => ({
-          ...prev,
-          upstreamHash: fingerprintGraph(upstreamConflict),
-        }));
-        setUpstreamConflict(null);
-      }
-    },
-    [upstreamConflict, data, applyDatasetBounds, mutateData, showToast]
-  );
-
-  const importFileData = useCallback(
-    (loaded: GraphData, filename: string) => {
-      setData(loaded);
-      applyDatasetBounds(loaded);
-      setSource({ kind: "file", label: filename, modified: false });
-      setDatasetKey((k) => k + 1);
-      setLoadError(null);
-      resetSelection();
-      showToast(`Loaded ${filename} (${loaded.nodes.length} nodes)`);
-    },
-    [applyDatasetBounds, resetSelection, showToast]
-  );
-
-  // Window-wide drag and drop for .json files
-  useEffect(() => {
-    const onDragEnter = (e: DragEvent) => {
-      if (e.dataTransfer?.types.includes("Files")) {
-        dragDepth.current++;
-        setDraggingFile(true);
-      }
-    };
-    const onDragOver = (e: DragEvent) => {
-      if (e.dataTransfer?.types.includes("Files")) e.preventDefault();
-    };
-    const onDragLeave = () => {
-      dragDepth.current = Math.max(0, dragDepth.current - 1);
-      if (dragDepth.current === 0) setDraggingFile(false);
-    };
-    const onDrop = async (e: DragEvent) => {
-      e.preventDefault();
-      dragDepth.current = 0;
-      setDraggingFile(false);
-      const file = e.dataTransfer?.files?.[0];
-      if (!file) return;
-      try {
-        const parsed = await readGraphFromFile(file);
-        importFileData(parsed, file.name);
-      } catch (err) {
-        setLoadError(err instanceof Error ? err.message : "Could not read dropped file.");
-        setTab("data");
-      }
-    };
-    window.addEventListener("dragenter", onDragEnter);
-    window.addEventListener("dragover", onDragOver);
-    window.addEventListener("dragleave", onDragLeave);
-    window.addEventListener("drop", onDrop);
-    return () => {
-      window.removeEventListener("dragenter", onDragEnter);
-      window.removeEventListener("dragover", onDragOver);
-      window.removeEventListener("dragleave", onDragLeave);
-      window.removeEventListener("drop", onDrop);
-    };
-  }, [importFileData]);
+  }, [from, to, mode, avoidNodes, ready]);
 
   // Global keyboard shortcuts
   useEffect(() => {
@@ -365,20 +137,6 @@ export default function App() {
       const target = e.target as HTMLElement | null;
       const isInput =
         target && (target.tagName === "INPUT" || target.tagName === "TEXTAREA" || target.tagName === "SELECT");
-
-      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "z") {
-        if (isInput) return;
-        e.preventDefault();
-        if (e.shiftKey) redo();
-        else undo();
-        return;
-      }
-      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "y") {
-        if (isInput) return;
-        e.preventDefault();
-        redo();
-        return;
-      }
 
       if (isInput) {
         if (e.key === "Escape") target.blur();
@@ -410,7 +168,7 @@ export default function App() {
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [undo, redo, showHelp, showFilters]);
+  }, [showHelp, showFilters]);
 
   // Dynamic schema resolved from active dataset
   const kindMap = useMemo(() => resolveKindMap(data), [data]);
@@ -505,7 +263,6 @@ export default function App() {
         setBackboneOnly(false);
         showToast("Disabled backbone filter to reveal single-connection node");
       }
-      if (tab === "edit" || tab === "data") setTab("explore");
       setSidebarOpen(true);
       if (focus) setFocusRequest({ id, n: Date.now() });
     }
@@ -610,54 +367,6 @@ export default function App() {
           </div>
         </div>
 
-        <button
-          type="button"
-          onClick={() => {
-            setTab("data");
-            setSidebarOpen(true);
-          }}
-          title="Manage external data source"
-          className="ml-1 hidden items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.03] px-2.5 py-1 font-mono text-[11px] text-zinc-400 transition hover:border-white/20 hover:text-zinc-200 lg:inline-flex"
-        >
-          <span
-            className={`h-1.5 w-1.5 rounded-full ${
-              loading
-                ? "animate-pulse bg-sky-400"
-                : loadError
-                  ? "bg-rose-400"
-                  : upstreamConflict
-                    ? "bg-amber-400"
-                    : source.modified
-                      ? "bg-amber-400"
-                      : "bg-emerald-400"
-            }`}
-          />
-          <span className="max-w-[160px] truncate">{loading ? "loading…" : source.label}</span>
-          {source.modified && <span className="text-[10px] text-amber-300">*</span>}
-        </button>
-
-        {/* Undo / Redo buttons */}
-        <div className="hidden items-center gap-1 sm:flex">
-          <button
-            type="button"
-            disabled={past.length === 0}
-            onClick={undo}
-            title="Undo (Ctrl/Cmd+Z)"
-            className="rounded-lg border border-white/10 bg-zinc-900 px-2 py-1.5 text-xs text-zinc-300 hover:bg-zinc-800 disabled:opacity-35"
-          >
-            ↶
-          </button>
-          <button
-            type="button"
-            disabled={future.length === 0}
-            onClick={redo}
-            title="Redo (Ctrl/Cmd+Shift+Z)"
-            className="rounded-lg border border-white/10 bg-zinc-900 px-2 py-1.5 text-xs text-zinc-300 hover:bg-zinc-800 disabled:opacity-35"
-          >
-            ↷
-          </button>
-        </div>
-
         {/* Search box */}
         <div className="relative ml-auto w-44 sm:w-64 md:w-72">
           <input
@@ -726,13 +435,11 @@ export default function App() {
         {/* Collapsible Sidebar (desktop left pane / mobile bottom drawer) */}
         {sidebarOpen && (
           <aside className="z-20 flex max-h-[48vh] w-full shrink-0 flex-col border-b border-white/5 bg-[#0e0e17] md:max-h-none md:w-[385px] md:border-b-0 md:border-r">
-            <nav className="grid grid-cols-4 gap-1 border-b border-white/5 p-2">
+            <nav className="grid grid-cols-2 gap-1 border-b border-white/5 p-2">
               {(
                 [
                   ["explore", "Explore"],
                   ["path", "Trace"],
-                  ["edit", "Edit"],
-                  ["data", "Data"],
                 ] as [Tab, string][]
               ).map(([t, label]) => (
                 <button
@@ -744,13 +451,6 @@ export default function App() {
                   }`}
                 >
                   {label}
-                  {t === "data" && (source.modified || loadError || upstreamConflict) && (
-                    <span
-                      className={`ml-1 inline-block h-1.5 w-1.5 rounded-full align-middle ${
-                        loadError ? "bg-rose-400" : "bg-amber-400"
-                      }`}
-                    />
-                  )}
                 </button>
               ))}
             </nav>
@@ -764,17 +464,6 @@ export default function App() {
                     reasonMap={reasonMap}
                     link={selLinkObj}
                     onSelectNode={(id) => selectNode(id, true)}
-                    onUpdateLink={(nl) => {
-                      mutateData((d) => ({
-                        ...d,
-                        links: d.links.map((l) => (l.id === nl.id ? nl : l)).filter((l) => l.reasons.length > 0),
-                      }));
-                      if (nl.reasons.length === 0) setSelectedLink(null);
-                    }}
-                    onDeleteLink={(id) => {
-                      mutateData((d) => ({ ...d, links: d.links.filter((l) => l.id !== id) }));
-                      setSelectedLink(null);
-                    }}
                   />
                 ) : selectedNode && data.nodes.some((n) => n.id === selectedNode) ? (
                   <NodePanel
@@ -807,17 +496,6 @@ export default function App() {
                       if (from === selectedNode) setFrom("");
                       setTab("path");
                     }}
-                    onUpdateNode={(nn) =>
-                      mutateData((d) => ({ ...d, nodes: d.nodes.map((n) => (n.id === nn.id ? nn : n)) }))
-                    }
-                    onDeleteNode={(id) => {
-                      mutateData((d) => ({
-                        ...d,
-                        nodes: d.nodes.filter((n) => n.id !== id),
-                        links: d.links.filter((l) => l.source !== id && l.target !== id),
-                      }));
-                      setSelectedNode(null);
-                    }}
                   />
                 ) : (
                   <Overview
@@ -845,8 +523,6 @@ export default function App() {
                       setTo(b);
                       setTab("path");
                     }}
-                    onOpenData={() => setTab("data")}
-                    onOpenEdit={() => setTab("edit")}
                   />
                 ))}
 
@@ -873,62 +549,6 @@ export default function App() {
                 />
               )}
 
-              {tab === "edit" && (
-                <EditPanel
-                  data={data}
-                  kindMap={kindMap}
-                  sceneMap={sceneMap}
-                  reasonMap={reasonMap}
-                  onAddNode={(n) => {
-                    mutateData((d) => ({ ...d, nodes: [...d.nodes, n] }));
-                    setTimeout(() => setFocusRequest({ id: n.id, n: Date.now() }), 350);
-                  }}
-                  onAddReason={(a, b, r) =>
-                    mutateData((d) => {
-                      const ex = d.links.find(
-                        (l) => (l.source === a && l.target === b) || (l.source === b && l.target === a)
-                      );
-                      if (ex) {
-                        return {
-                          ...d,
-                          links: d.links.map((l) => (l === ex ? { ...l, reasons: [...l.reasons, r] } : l)),
-                        };
-                      }
-                      return { ...d, links: [...d.links, { id: uid("l"), source: a, target: b, reasons: [r] }] };
-                    })
-                  }
-                  onSelectNode={(id) => selectNode(id, true)}
-                  onOpenData={() => setTab("data")}
-                />
-              )}
-
-              {tab === "data" && (
-                <DataPanel
-                  data={data}
-                  source={source}
-                  loading={loading}
-                  error={loadError}
-                  upstreamConflict={upstreamConflict}
-                  onResolveConflict={resolveUpstreamConflict}
-                  onLoadUrl={(u) => loadFromUrl(u, { updateQuery: true })}
-                  onImportFile={importFileData}
-                  onApplyRawJson={(next) => {
-                    mutateData(() => next);
-                    applyDatasetBounds(next);
-                    setDatasetKey((k) => k + 1);
-                    setLoadError(null);
-                    showToast(`Applied JSON (${next.nodes.length} nodes)`);
-                  }}
-                  onExportImage={(format) => setExportTrigger({ format, n: Date.now() })}
-                  onStartBlank={() => {
-                    setData(emptyGraphData());
-                    setSource({ kind: "blank", label: "Blank graph", modified: false });
-                    setDatasetKey((k) => k + 1);
-                    setLoadError(null);
-                    resetSelection();
-                  }}
-                />
-              )}
             </div>
           </aside>
         )}
@@ -954,7 +574,6 @@ export default function App() {
             onSelectNode={handleCanvasNode}
             onSelectLink={selectLink}
             focusRequest={focusRequest}
-            exportTrigger={exportTrigger}
             zoomCommand={zoomCommand}
           />
 
@@ -976,40 +595,16 @@ export default function App() {
                   ⌁
                 </div>
                 <h2 className="text-lg font-bold text-white">
-                  {loadError ? "Could not load external dataset" : "No nodes in this graph yet"}
+                  {loadError ? "Could not load the dataset" : "This dataset has no nodes"}
                 </h2>
-                <p className="mt-1.5 text-xs leading-relaxed text-zinc-400">
-                  {loadError ? loadError : "Drop a .json dataset here, load one from a URL, or add nodes manually."}
-                </p>
-                <div className="mt-4 flex flex-wrap justify-center gap-2">
-                  {loadError && (
-                    <Btn variant="primary" onClick={() => void loadFromUrl(source.url ?? DEFAULT_DATA_URL)}>
-                      Retry fetch
+                {loadError && <p className="mt-1.5 text-xs leading-relaxed text-zinc-400">{loadError}</p>}
+                {loadError && (
+                  <div className="mt-4 flex justify-center">
+                    <Btn variant="primary" onClick={() => void loadFromUrl(dataUrl)}>
+                      Retry
                     </Btn>
-                  )}
-                  <label className="cursor-pointer rounded-lg bg-white/10 px-3 py-1.5 text-xs font-semibold text-zinc-100 hover:bg-white/15">
-                    Upload .json
-                    <input
-                      type="file"
-                      accept=".json,application/json"
-                      className="hidden"
-                      onChange={async (e) => {
-                        const f = e.target.files?.[0];
-                        e.target.value = "";
-                        if (!f) return;
-                        try {
-                          importFileData(await readGraphFromFile(f), f.name);
-                        } catch (err) {
-                          setLoadError(err instanceof Error ? err.message : "Invalid JSON file.");
-                        }
-                      }}
-                    />
-                  </label>
-                  <Btn variant={loadError ? "ghost" : "primary"} onClick={() => setTab("data")}>
-                    Load JSON URL
-                  </Btn>
-                  <Btn onClick={() => setTab("edit")}>+ Add node</Btn>
-                </div>
+                  </div>
+                )}
               </div>
             </div>
           )}
@@ -1269,8 +864,6 @@ export default function App() {
                 ["t", "Toggle Force / Timeline layout"],
                 ["+ / -", "Zoom in / out"],
                 ["0 or f", "Fit entire graph in viewport"],
-                ["Ctrl/Cmd + Z", "Undo last edit"],
-                ["Ctrl/Cmd + Shift + Z", "Redo edit"],
                 ["Tab / Arrow keys", "Focus nodes & hop to connected neighbors"],
                 ["Enter / Space", "Select focused node"],
                 ["Escape", "Clear selection or close dialogs"],
@@ -1285,15 +878,6 @@ export default function App() {
         </div>
       )}
 
-      {/* Drag & drop overlay */}
-      {draggingFile && (
-        <div className="pointer-events-none fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-sm">
-          <div className="rounded-2xl border-2 border-dashed border-amber-400 bg-[#0e0e17] px-10 py-8 text-center shadow-2xl">
-            <div className="text-lg font-bold text-amber-300">Drop JSON file to load graph</div>
-            <div className="mt-1 text-xs text-zinc-400">Replaces the active dataset (export first to keep edits)</div>
-          </div>
-        </div>
-      )}
     </div>
   );
 }
@@ -1311,8 +895,6 @@ function Overview({
   onToggleScene,
   onSelect,
   onSuggest,
-  onOpenData,
-  onOpenEdit,
 }: {
   data: GraphData;
   visibleNodeCount: number;
@@ -1326,8 +908,6 @@ function Overview({
   onToggleScene: (sc: string) => void;
   onSelect: (id: string) => void;
   onSuggest: (a: string, b: string) => void;
-  onOpenData: () => void;
-  onOpenEdit: () => void;
 }) {
   const [showAllNodes, setShowAllNodes] = useState(false);
   const name = (id: string) => data.nodes.find((n) => n.id === id)?.name;
@@ -1358,17 +938,7 @@ function Overview({
         </div>
       </div>
 
-      {data.nodes.length === 0 && !loading ? (
-        <Section title="Get started">
-          <p className="mb-3 text-sm text-zinc-400">Load an external JSON dataset or create nodes manually.</p>
-          <div className="flex flex-wrap gap-2">
-            <Btn variant="primary" onClick={onOpenData}>
-              Open Data tab
-            </Btn>
-            <Btn onClick={onOpenEdit}>+ Add node</Btn>
-          </div>
-        </Section>
-      ) : (
+      {data.nodes.length > 0 && (
         <>
           {sceneKeys.length > 0 && (
             <Section title="Scenes & clusters">

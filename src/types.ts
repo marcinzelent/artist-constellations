@@ -69,14 +69,6 @@ export interface GraphData {
   links: Link[];
 }
 
-export interface DataSourceInfo {
-  kind: "url" | "file" | "blank" | "inline";
-  label: string;
-  url?: string;
-  modified: boolean;
-  upstreamHash?: string;
-}
-
 export const DEFAULT_REASON_META: Record<string, ReasonMeta> = {
   member: { label: "Band membership", weight: 5, color: "#f43f5e", pattern: "solid" },
   collaboration: { label: "Collaboration", weight: 4, color: "#f59e0b", pattern: "solid" },
@@ -175,9 +167,6 @@ export function strokeDashForPattern(pattern?: string, level?: number): string |
   return undefined;
 }
 
-export const uid = (prefix: string) =>
-  `${prefix}${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
-
 export function emptyGraphData(): GraphData {
   return {
     version: 1,
@@ -190,20 +179,6 @@ export function emptyGraphData(): GraphData {
     nodes: [],
     links: [],
   };
-}
-
-/** Fast deterministic fingerprint of a GraphData payload for conflict detection */
-export function fingerprintGraph(data: GraphData): string {
-  const canonical = JSON.stringify({
-    nodes: data.nodes.map((n) => [n.id, n.name, n.kind, n.scene ?? ""]),
-    links: data.links.map((l) => [l.source, l.target, l.reasons.map((r) => [r.type, r.text, r.year ?? ""])]),
-  });
-  let h = 2166136261;
-  for (let i = 0; i < canonical.length; i++) {
-    h ^= canonical.charCodeAt(i);
-    h = Math.imul(h, 16777619);
-  }
-  return (h >>> 0).toString(16);
 }
 
 /** Normalize a name for duplicate and alias matching */
@@ -490,211 +465,4 @@ export function normalizeGraphData(raw: unknown): GraphData {
     nodes,
     links: [...linkMap.values()],
   };
-}
-
-function escapeCsvCell(value: string): string {
-  if (/[",\n\r]/.test(value)) {
-    return `"${value.replace(/"/g, '""')}"`;
-  }
-  return value;
-}
-
-export function parseCsvRows(text: string): string[][] {
-  const rows: string[][] = [];
-  let row: string[] = [];
-  let cell = "";
-  let inQuotes = false;
-
-  for (let i = 0; i < text.length; i++) {
-    const ch = text[i];
-    if (inQuotes) {
-      if (ch === '"') {
-        if (text[i + 1] === '"') {
-          cell += '"';
-          i++;
-        } else {
-          inQuotes = false;
-        }
-      } else {
-        cell += ch;
-      }
-    } else if (ch === '"') {
-      inQuotes = true;
-    } else if (ch === ",") {
-      row.push(cell.trim());
-      cell = "";
-    } else if (ch === "\n" || ch === "\r") {
-      if (ch === "\r" && text[i + 1] === "\n") i++;
-      row.push(cell.trim());
-      if (row.some((c) => c.length > 0)) rows.push(row);
-      row = [];
-      cell = "";
-    } else {
-      cell += ch;
-    }
-  }
-  row.push(cell.trim());
-  if (row.some((c) => c.length > 0)) rows.push(row);
-  return rows;
-}
-
-/** Exports all connections & reasons as a flat CSV table for spreadsheet editing */
-export function exportGraphToCsv(data: GraphData): string {
-  const nodeById = new Map(data.nodes.map((n) => [n.id, n]));
-  const header = [
-    "source_id",
-    "source_name",
-    "source_kind",
-    "source_scene",
-    "target_id",
-    "target_name",
-    "target_kind",
-    "target_scene",
-    "reason_type",
-    "reason_text",
-    "year",
-    "verified",
-    "source_url",
-  ];
-  const lines = [header.join(",")];
-  for (const l of data.links) {
-    const s = nodeById.get(l.source);
-    const t = nodeById.get(l.target);
-    if (!s || !t) continue;
-    for (const r of l.reasons) {
-      const cells = [
-        s.id,
-        s.name,
-        s.kind,
-        s.scene ?? "",
-        t.id,
-        t.name,
-        t.kind,
-        t.scene ?? "",
-        r.type,
-        r.text,
-        r.year ?? "",
-        r.verified === false ? "false" : "true",
-        r.sources?.[0]?.url ?? r.sources?.[0]?.label ?? "",
-      ];
-      lines.push(cells.map(escapeCsvCell).join(","));
-    }
-  }
-  return lines.join("\n") + "\n";
-}
-
-function slugId(name: string): string {
-  const base = normalizeSearchKey(name).replace(/\s+/g, "-");
-  return base || uid("node_");
-}
-
-/** Imports CSV rows into an existing or blank GraphData */
-export function importGraphFromCsv(csvText: string, baseData?: GraphData): GraphData {
-  const rows = parseCsvRows(csvText);
-  if (rows.length < 2) {
-    throw new Error("CSV must have a header row and at least one data row.");
-  }
-  const headers = rows[0].map((h) => h.toLowerCase().replace(/[^a-z0-9_]/g, "_"));
-  const col = (names: string[]) => headers.findIndex((h) => names.includes(h));
-
-  const iSourceId = col(["source_id", "from_id"]);
-  const iSourceName = col(["source_name", "source", "from", "artist_a"]);
-  const iSourceKind = col(["source_kind", "from_kind"]);
-  const iSourceScene = col(["source_scene", "from_scene", "scene"]);
-  const iTargetId = col(["target_id", "to_id"]);
-  const iTargetName = col(["target_name", "target", "to", "artist_b"]);
-  const iTargetKind = col(["target_kind", "to_kind"]);
-  const iTargetScene = col(["target_scene", "to_scene"]);
-  const iType = col(["reason_type", "type", "relation"]);
-  const iText = col(["reason_text", "text", "reason", "description"]);
-  const iYear = col(["year", "date"]);
-  const iVerified = col(["verified"]);
-  const iSourceUrl = col(["source_url", "citation", "source_ref"]);
-
-  if (iSourceName === -1 && iSourceId === -1) {
-    throw new Error("CSV must include a `source` / `source_name` column.");
-  }
-  if (iTargetName === -1 && iTargetId === -1) {
-    throw new Error("CSV must include a `target` / `target_name` column.");
-  }
-  if (iText === -1) {
-    throw new Error("CSV must include a `reason_text` / `text` / `reason` column.");
-  }
-
-  const nodes = [...(baseData?.nodes ?? [])];
-  const rawLinks = [...(baseData?.links ?? [])];
-
-  const ensureNode = (idVal: string, nameVal: string, kindVal: string, sceneVal: string): string => {
-    const cleanName = nameVal || idVal;
-    const cleanId = idVal || slugId(cleanName);
-    const existing =
-      nodes.find((n) => n.id === cleanId) ||
-      nodes.find((n) => normalizeSearchKey(n.name) === normalizeSearchKey(cleanName));
-    if (existing) {
-      if (sceneVal && !existing.scene) existing.scene = sceneVal;
-      return existing.id;
-    }
-    nodes.push({
-      id: cleanId,
-      name: cleanName,
-      kind: kindVal || "person",
-      scene: sceneVal || undefined,
-    });
-    return cleanId;
-  };
-
-  for (let rIdx = 1; rIdx < rows.length; rIdx++) {
-    const r = rows[rIdx];
-    const sName = iSourceName >= 0 ? r[iSourceName] ?? "" : "";
-    const sId = iSourceId >= 0 ? r[iSourceId] ?? "" : "";
-    const tName = iTargetName >= 0 ? r[iTargetName] ?? "" : "";
-    const tId = iTargetId >= 0 ? r[iTargetId] ?? "" : "";
-    const reasonText = r[iText] ?? "";
-    if ((!sName && !sId) || (!tName && !tId) || !reasonText) continue;
-
-    const src = ensureNode(
-      sId,
-      sName,
-      iSourceKind >= 0 ? r[iSourceKind] ?? "" : "",
-      iSourceScene >= 0 ? r[iSourceScene] ?? "" : ""
-    );
-    const tgt = ensureNode(
-      tId,
-      tName,
-      iTargetKind >= 0 ? r[iTargetKind] ?? "" : "",
-      iTargetScene >= 0 ? r[iTargetScene] ?? "" : ""
-    );
-    if (src === tgt) continue;
-
-    const rType = (iType >= 0 && r[iType] ? r[iType] : "collaboration").toLowerCase();
-    const year = iYear >= 0 && r[iYear] ? r[iYear] : undefined;
-    const verRaw = iVerified >= 0 ? (r[iVerified] ?? "").toLowerCase() : "";
-    const verified = verRaw === "false" || verRaw === "0" || verRaw === "no" ? false : true;
-    const citation = iSourceUrl >= 0 && r[iSourceUrl] ? r[iSourceUrl] : "";
-
-    rawLinks.push({
-      id: uid("l_csv_"),
-      source: src,
-      target: tgt,
-      reasons: [
-        {
-          id: uid("r_csv_"),
-          type: rType,
-          text: reasonText,
-          year,
-          verified,
-          directed: rType === "influence",
-          sources: citation
-            ? [/^https?:\/\//i.test(citation) ? { url: citation, label: citation } : { label: citation }]
-            : undefined,
-        },
-      ],
-    });
-  }
-
-  return normalizeGraphData({
-    ...(baseData ?? emptyGraphData()),
-    nodes,
-    links: rawLinks,
-  });
 }

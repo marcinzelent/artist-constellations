@@ -1,13 +1,6 @@
-import { fingerprintGraph, normalizeGraphData, type DataSourceInfo, type GraphData } from "./types";
+import { normalizeGraphData, type GraphData } from "./types";
 
 export const DEFAULT_DATA_URL = "./data/graph.json";
-const STORAGE_KEY = "constellations-state-v1";
-
-export interface StoredState {
-  data: GraphData;
-  source: DataSourceInfo;
-}
-
 export interface UrlPathParams {
   from?: string;
   to?: string;
@@ -74,56 +67,6 @@ export function buildPathShareUrl(params: UrlPathParams): string {
   return u.toString();
 }
 
-export function loadStoredState(): StoredState | null {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return null;
-    const parsed = JSON.parse(raw) as Partial<StoredState>;
-    if (!parsed || !parsed.data || !parsed.source) return null;
-    const data = normalizeGraphData(parsed.data);
-    return {
-      data,
-      source: {
-        kind: parsed.source.kind ?? "file",
-        label: typeof parsed.source.label === "string" ? parsed.source.label : "Saved dataset",
-        url: typeof parsed.source.url === "string" ? parsed.source.url : undefined,
-        modified: Boolean(parsed.source.modified),
-        upstreamHash: typeof parsed.source.upstreamHash === "string" ? parsed.source.upstreamHash : undefined,
-      },
-    };
-  } catch {
-    return null;
-  }
-}
-
-export function saveStoredState(state: StoredState): void {
-  try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-  } catch {
-    /* ignore storage quota errors */
-  }
-}
-
-export function clearStoredState(): void {
-  try {
-    localStorage.removeItem(STORAGE_KEY);
-  } catch {
-    /* ignore */
-  }
-}
-
-export function labelForUrl(url: string): string {
-  if (url === DEFAULT_DATA_URL || url === "/data/graph.json") return "data/graph.json";
-  try {
-    const u = new URL(url, window.location.href);
-    const tail = u.pathname.split("/").filter(Boolean).slice(-2).join("/");
-    if (u.origin === window.location.origin) return tail || u.pathname;
-    return `${u.hostname}/${tail}`;
-  } catch {
-    return url;
-  }
-}
-
 export async function fetchGraphFromUrl(url: string, signal?: AbortSignal): Promise<GraphData> {
   const candidates = url === DEFAULT_DATA_URL ? [DEFAULT_DATA_URL, "/data/graph.json"] : [url];
   const unique = [...new Set(candidates)];
@@ -155,47 +98,9 @@ export async function fetchGraphFromUrl(url: string, signal?: AbortSignal): Prom
 
   const hint =
     window.location.protocol === "file:"
-      ? " Browsers block fetching local files over file:// — serve over HTTP or upload the JSON file directly."
+      ? " Browsers block fetching local files over file:// — serve the app over HTTP."
       : url !== DEFAULT_DATA_URL
         ? " Check the URL and confirm the server allows cross-origin (CORS) requests."
         : "";
   throw new Error(`Could not load ${url}: ${lastError?.message ?? "unknown error"}.${hint}`);
-}
-
-/**
- * Checks whether the upstream JSON file has changed since the user's local edits started.
- */
-export async function checkUpstreamChange(
-  source: DataSourceInfo
-): Promise<{ changed: boolean; upstreamData?: GraphData; newHash?: string }> {
-  if (!source.modified || !source.url || !source.upstreamHash) {
-    return { changed: false };
-  }
-  try {
-    const upstream = await fetchGraphFromUrl(source.url);
-    const hash = fingerprintGraph(upstream);
-    if (hash !== source.upstreamHash) {
-      return { changed: true, upstreamData: upstream, newHash: hash };
-    }
-    return { changed: false };
-  } catch {
-    return { changed: false };
-  }
-}
-
-export async function readGraphFromFile(file: File): Promise<GraphData> {
-  const text = await file.text();
-  let parsed: unknown;
-  try {
-    parsed = JSON.parse(text);
-  } catch {
-    throw new Error(`"${file.name}" is not valid JSON.`);
-  }
-  return normalizeGraphData(parsed);
-}
-
-export function buildShareUrl(dataUrl: string): string {
-  const u = new URL(window.location.href);
-  u.searchParams.set("data", dataUrl);
-  return u.toString();
 }

@@ -21,12 +21,7 @@ rock, prog and art rock, literature and cinema.
 - **Views:** force or timeline layout. Colour nodes by kind, scene or
   distance. Filter by reason type, scene, year range, minimum link strength
   or verified reasons only.
-- **Edit:** add and edit nodes, links and reasons in the browser, with
-  undo/redo. Edits are saved in local storage. You're told when the upstream
-  dataset has changed since you started editing.
-- **Data:** load a dataset from a URL or a file. Import or export JSON or CSV
-  (the CSV can be merged into the graph or replace it), or edit the raw JSON.
-  Export the graph as a PNG or an SVG.
+- **Export:** save the current view as a PNG or an SVG.
 
 ### Keyboard shortcuts
 
@@ -38,13 +33,12 @@ rock, prog and art rock, literature and cinema.
 | `T` | Toggle force / timeline layout |
 | `+` / `-` | Zoom in / out |
 | `0` or `F` | Fit to screen |
-| `Ctrl+Z` / `Ctrl+Shift+Z` or `Ctrl+Y` | Undo / redo |
 
 ## Datasets
 
-The default dataset is [`public/data/graph.json`](public/data/graph.json). To
-load another one, pass its URL with `?data=<url>`, or load it from the Data
-panel.
+The default dataset is [`public/data/graph.json`](public/data/graph.json). The
+app is read-only: change the data by editing that file. To view another
+dataset, pass its URL with `?data=<url>`.
 
 The format is described by [`public/data/schema.json`](public/data/schema.json).
 Only `nodes` and `links` are required:

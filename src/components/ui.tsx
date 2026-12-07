@@ -129,33 +129,14 @@ export function SceneChip({
   );
 }
 
-export function VerifiedBadge({
-  verified,
-  onToggle,
-}: {
-  verified?: boolean;
-  onToggle?: () => void;
-}) {
+export function VerifiedBadge({ verified }: { verified?: boolean }) {
   const isVerified = verified !== false;
   const cls = isVerified
     ? "bg-emerald-500/15 text-emerald-300 ring-emerald-500/30"
     : "bg-amber-500/15 text-amber-300 ring-amber-500/30";
-  const label = isVerified ? "✓ verified" : "? unverified";
-  if (onToggle) {
-    return (
-      <button
-        type="button"
-        onClick={onToggle}
-        title="Click to toggle verification status"
-        className={`inline-flex shrink-0 items-center rounded px-1.5 py-0.5 text-[10px] font-medium ring-1 ring-inset transition hover:brightness-125 ${cls}`}
-      >
-        {label}
-      </button>
-    );
-  }
   return (
     <span className={`inline-flex shrink-0 items-center rounded px-1.5 py-0.5 text-[10px] font-medium ring-1 ring-inset ${cls}`}>
-      {label}
+      {isVerified ? "✓ verified" : "? unverified"}
     </span>
   );
 }
@@ -239,7 +220,7 @@ export function Btn({
   );
 }
 
-export const inputCls =
+const inputCls =
   "w-full rounded-lg border border-white/10 bg-zinc-900 px-3 py-2 text-sm text-zinc-100 placeholder-zinc-500 outline-none focus:border-amber-400/60";
 
 export function NodeSelect({

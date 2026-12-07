@@ -14,9 +14,7 @@ import {
   strengthLevel,
 } from "../graph";
 import {
-  exportGraphToCsv,
   findDuplicateNodes,
-  importGraphFromCsv,
   matchesNodeQuery,
   normalizeGraphData,
   validateGraphSchema,
@@ -136,13 +134,6 @@ describe("schema validation, aliases, duplicate detection, and CSV round-trip", 
     });
     const dups = findDuplicateNodes(sampleGraph.nodes, "Alpha");
     expect(dups.map((d) => d.id)).toEqual(["a"]);
-  });
-
-  it("exports to CSV and imports back cleanly", () => {
-    const csv = exportGraphToCsv(sampleGraph);
-    const reimported = importGraphFromCsv(csv);
-    expect(reimported.nodes.length).toBe(sampleGraph.nodes.length);
-    expect(reimported.links.length).toBe(sampleGraph.links.length);
   });
 
   it("validates public/data/graph.json and leaves no node disconnected", () => {

@@ -70,7 +70,6 @@ interface Props {
   onSelectNode: (id: string | null) => void;
   onSelectLink: (id: string | null) => void;
   focusRequest: { id: string; n: number } | null;
-  exportTrigger?: { format: "svg" | "png"; n: number } | null;
   zoomCommand?: { action: "in" | "out" | "fit"; n: number } | null;
 }
 
@@ -136,7 +135,6 @@ export default function GraphCanvas({
   onSelectNode,
   onSelectLink,
   focusRequest,
-  exportTrigger,
   zoomCommand,
 }: Props) {
   const svgRef = useRef<SVGSVGElement>(null);
@@ -557,11 +555,6 @@ export default function GraphCanvas({
     },
     [size.w, size.h]
   );
-
-  useEffect(() => {
-    if (!exportTrigger) return;
-    void exportImage(exportTrigger.format);
-  }, [exportTrigger, exportImage]);
 
   const toWorld = (cx: number, cy: number) => {
     const rect = svgRef.current!.getBoundingClientRect();
@@ -1424,13 +1417,14 @@ export default function GraphCanvas({
           { l: "⤢", f: () => fitAll(true), t: "Fit all (0)" },
           { l: "↻", f: () => simRef.current?.alpha(0.8).restart(), t: "Re-shake layout" },
           { l: "🖼", f: () => void exportImage("png"), t: "Export PNG image" },
+          { l: "SVG", f: () => void exportImage("svg"), t: "Export SVG image" },
         ].map((b) => (
           <button
             key={b.t}
             type="button"
             title={b.t}
             onClick={b.f}
-            className="h-9 w-9 rounded-lg border border-white/10 bg-zinc-900/90 text-sm text-zinc-200 shadow-lg hover:bg-zinc-800"
+            className={`h-9 w-9 rounded-lg border border-white/10 bg-zinc-900/90 text-zinc-200 ${b.l === "SVG" ? "text-[10px] font-bold" : "text-sm"} shadow-lg hover:bg-zinc-800`}
           >
             {b.l}
           </button>
