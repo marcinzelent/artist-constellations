@@ -479,7 +479,8 @@ export function computeLinkLabelPlacements({
   const boxes = [...occupied];
 
   const focusCount = focusLinks.size;
-  const pillScale = Math.min(1.15, Math.max(0.65, 1 / Math.pow(Math.max(0.25, zoomScale), 0.55)));
+  // Keep pills about the same size on screen: their text is ~10px at any zoom.
+  const pillScale = Math.min(4, Math.max(0.65, 1.15 / Math.max(0.08, zoomScale)));
 
   // Priority: selected/hovered -> path -> focused -> rest
   const ordered = [...links].sort((a, b) => {
