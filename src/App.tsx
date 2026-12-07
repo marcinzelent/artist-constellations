@@ -384,7 +384,9 @@ export default function App() {
           className="grid h-9 w-9 shrink-0 place-items-center rounded-lg border border-white/10 bg-zinc-900 text-sm text-zinc-300 hover:bg-zinc-800"
           aria-label="Toggle sidebar"
         >
-          ☰
+          <svg viewBox="0 0 16 16" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" aria-hidden="true">
+            <path d="M2.5 4h11M2.5 8h11M2.5 12h11" />
+          </svg>
         </button>
 
         <div className="flex min-w-0 items-center gap-2.5">
@@ -412,7 +414,18 @@ export default function App() {
             placeholder="Search names, aliases, scenes… (/)"
             className="w-full rounded-lg border border-white/10 bg-zinc-900 px-3 py-1.5 pl-8 text-xs outline-none focus:border-amber-400/60 sm:py-2 sm:text-sm"
           />
-          <span className="pointer-events-none absolute left-2.5 top-1.5 text-zinc-500 sm:top-2">⌕</span>
+          <svg
+            viewBox="0 0 16 16"
+            className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-zinc-500"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.6"
+            strokeLinecap="round"
+            aria-hidden="true"
+          >
+            <circle cx="7" cy="7" r="4.5" />
+            <path d="M10.5 10.5 14 14" />
+          </svg>
           {searchResults.length > 0 && (
             <ul className="absolute left-0 right-0 top-full z-30 mt-1 overflow-hidden rounded-lg border border-white/10 bg-zinc-900 shadow-2xl">
               {searchResults.map(({ node: n, matchedAlias }) => (
