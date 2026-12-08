@@ -5593,6 +5593,74 @@
       "kind": "label",
       "scene": "glam-art-rock",
       "note": "Brian Eno\u2019s experimental music label."
+    },
+    {
+      "id": "pixies",
+      "name": "Pixies",
+      "kind": "band",
+      "scene": "us-alt",
+      "note": "Boston alternative-rock band whose sharp quiet-loud dynamics helped shape 1990s guitar music.",
+      "tags": [
+        "alternative-rock",
+        "indie-rock",
+        "noise-pop",
+        "boston"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "unwound",
+      "name": "Unwound",
+      "kind": "band",
+      "scene": "us-alt",
+      "note": "Washington noise-rock trio known for its uncompromising post-hardcore and experimental records.",
+      "tags": [
+        "noise-rock",
+        "post-hardcore",
+        "indie-rock",
+        "washington"
+      ]
+    },
+    {
+      "id": "blackflag",
+      "name": "Black Flag",
+      "kind": "band",
+      "scene": "us-alt",
+      "note": "California hardcore-punk band that helped define the American underground punk sound.",
+      "tags": [
+        "hardcore-punk",
+        "punk-rock",
+        "california"
+      ]
+    },
+    {
+      "id": "bigblack",
+      "name": "Big Black",
+      "kind": "band",
+      "scene": "us-alt",
+      "note": "Chicago post-hardcore and noise-rock band led by guitarist and vocalist Steve Albini.",
+      "tags": [
+        "noise-rock",
+        "post-hardcore",
+        "industrial-rock",
+        "chicago"
+      ]
+    },
+    {
+      "id": "albini",
+      "name": "Steve Albini",
+      "kind": "person",
+      "scene": "us-alt",
+      "note": "American recording engineer, producer and musician who led Big Black and Shellac.",
+      "tags": [
+        "recording-engineer",
+        "producer",
+        "noise-rock",
+        "chicago"
+      ],
+      "aliases": [
+        "Steven Frank Albini"
+      ]
     }
   ],
   "links": [
@@ -24276,6 +24344,188 @@
             {
               "label": "Please Kill Me interview - Young God Records",
               "url": "https://younggodrecords.com/blogs/press/please-kill-me-interview"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l854",
+      "source": "nirvana",
+      "target": "pixies",
+      "reasons": [
+        {
+          "id": "r888",
+          "type": "influence",
+          "text": "Kurt Cobain said Nirvana consciously borrowed the Pixies’ quiet-loud dynamics when writing “Smells Like Teen Spirit”.",
+          "directed": true,
+          "year": "1994",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pixies (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Pixies"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l855",
+      "source": "albini",
+      "target": "pixies",
+      "reasons": [
+        {
+          "id": "r889",
+          "type": "production",
+          "text": "Recorded and produced the Pixies’ album Surfer Rosa.",
+          "year": "1988",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Surfer Rosa - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Surfer_Rosa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l856",
+      "source": "pixies",
+      "target": "blackflag",
+      "reasons": [
+        {
+          "id": "r890",
+          "type": "influence",
+          "text": "Joey Santiago said he listened to Black Flag among the 1970s and 1980s punk bands that shaped his musical background.",
+          "directed": true,
+          "year": "1970s-1980s",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pixies (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Pixies"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l857",
+      "source": "unwound",
+      "target": "sonicyouth",
+      "reasons": [
+        {
+          "id": "r891",
+          "type": "touring",
+          "text": "Unwound supported Sonic Youth on tour in 1995.",
+          "year": "1995",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Unwound — Growing Up Wound - Numero Group",
+              "url": "https://numerogroup.com/blogs/stories/unwound-growing-up-wound"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l858",
+      "source": "unwound",
+      "target": "blackflag",
+      "reasons": [
+        {
+          "id": "r892",
+          "type": "influence",
+          "text": "Unwound guitarist Justin Trosper drew on Black Flag guitarist Greg Ginn’s playing.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Unwound - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Unwound"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l859",
+      "source": "blackflag",
+      "target": "sst",
+      "reasons": [
+        {
+          "id": "r893",
+          "type": "label",
+          "text": "Black Flag released records through its independent label SST Records.",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Black Flag - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Black_Flag_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l860",
+      "source": "albini",
+      "target": "bigblack",
+      "reasons": [
+        {
+          "id": "r894",
+          "type": "member",
+          "text": "Founded Big Black and performed as its guitarist and vocalist.",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Big Black - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Big_Black"
+            }
+          ],
+          "year": "1981-1987"
+        }
+      ]
+    },
+    {
+      "id": "l861",
+      "source": "pixies",
+      "target": "bigblack",
+      "reasons": [
+        {
+          "id": "r895",
+          "type": "influence",
+          "text": "Black Francis named Big Black as an influence in a 1989 interview.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "30 Years Later, Boston-Spawned Pixies Still Won’t Take Credit For Changing Guitar Rock - WBUR",
+              "url": "https://www.wbur.org/news/2018/09/28/pixies-boston-rock-surfer-rosa-come-on-pilgrim"
+            }
+          ],
+          "year": "1989"
+        }
+      ]
+    },
+    {
+      "id": "l862",
+      "source": "albini",
+      "target": "nirvana",
+      "reasons": [
+        {
+          "id": "r896",
+          "type": "production",
+          "text": "Produced Nirvana’s album In Utero.",
+          "year": "1993",
+          "verified": true,
+          "sources": [
+            {
+              "label": "In Utero - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/In_Utero"
             }
           ]
         }
