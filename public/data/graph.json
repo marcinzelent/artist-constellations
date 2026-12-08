@@ -5706,6 +5706,57 @@
         "electronic",
         "oxford"
       ]
+    },
+    {
+      "id": "aphextwin",
+      "name": "Aphex Twin",
+      "kind": "person",
+      "scene": "uk-idm",
+      "note": "Cornish electronic musician Richard D. James, known for exploratory ambient and dance music.",
+      "tags": [
+        "idm",
+        "electronica",
+        "ambient",
+        "cornwall"
+      ],
+      "aliases": [
+        "Richard D. James",
+        "Richard James",
+        "AFX",
+        "Polygon Window"
+      ]
+    },
+    {
+      "id": "autechre",
+      "name": "Autechre",
+      "kind": "band",
+      "scene": "uk-idm",
+      "note": "English electronic duo of Rob Brown and Sean Booth, known for intricate, experimental rhythms.",
+      "tags": [
+        "idm",
+        "electronica",
+        "experimental",
+        "rochdale"
+      ],
+      "aliases": [
+        "AE"
+      ]
+    },
+    {
+      "id": "warprecords",
+      "name": "Warp Records",
+      "kind": "label",
+      "scene": "uk-idm",
+      "note": "British independent label founded in Sheffield and central to the development of experimental electronic music.",
+      "tags": [
+        "electronic",
+        "idm",
+        "sheffield",
+        "uk"
+      ],
+      "aliases": [
+        "Warp"
+      ]
     }
   ],
   "links": [
@@ -24694,6 +24745,88 @@
           ]
         }
       ]
+    },
+    {
+      "id": "l869",
+      "source": "radiohead",
+      "target": "aphextwin",
+      "reasons": [
+        {
+          "id": "r903",
+          "type": "influence",
+          "text": "Thom Yorke listened to Aphex Twin while developing the electronic direction of Kid A.",
+          "directed": true,
+          "year": "2000",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Kid A - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kid_A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l870",
+      "source": "radiohead",
+      "target": "autechre",
+      "reasons": [
+        {
+          "id": "r904",
+          "type": "influence",
+          "text": "Thom Yorke listened to Autechre while developing the electronic direction of Kid A.",
+          "directed": true,
+          "year": "2000",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Kid A - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kid_A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l871",
+      "source": "aphextwin",
+      "target": "warprecords",
+      "reasons": [
+        {
+          "id": "r905",
+          "type": "label",
+          "text": "Richard D. James released his first Warp records as Polygon Window.",
+          "year": "1993",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Aphex Twin - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Aphex_Twin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l872",
+      "source": "autechre",
+      "target": "warprecords",
+      "reasons": [
+        {
+          "id": "r906",
+          "type": "label",
+          "text": "Released its debut album Incunabula on Warp Records.",
+          "year": "1993",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Autechre - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Autechre"
+            }
+          ]
+        }
+      ]
     }
   ],
   "scenes": {
@@ -24748,6 +24881,10 @@
     "desert-rock": {
       "label": "Desert Rock & Stoner",
       "color": "#fb923c"
+    },
+    "uk-idm": {
+      "label": "UK Electronic & IDM",
+      "color": "#c084fc"
     }
   }
 }
