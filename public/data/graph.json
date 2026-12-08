@@ -5661,6 +5661,51 @@
       "aliases": [
         "Steven Frank Albini"
       ]
+    },
+    {
+      "id": "clanofxymox",
+      "name": "Clan of Xymox",
+      "kind": "band",
+      "scene": "post-punk-wave",
+      "note": "Dutch darkwave band led by Ronny Moorings and known for its synth-driven gothic sound.",
+      "tags": [
+        "darkwave",
+        "gothic-rock",
+        "post-punk",
+        "netherlands"
+      ],
+      "aliases": [
+        "Xymox"
+      ]
+    },
+    {
+      "id": "fieldsofthenephilim",
+      "name": "Fields of the Nephilim",
+      "kind": "band",
+      "scene": "post-punk-wave",
+      "note": "English gothic-rock band known for occult imagery and an atmospheric, heavy sound.",
+      "tags": [
+        "gothic-rock",
+        "post-punk",
+        "occult-rock",
+        "england"
+      ],
+      "aliases": [
+        "The Nephilim"
+      ]
+    },
+    {
+      "id": "radiohead",
+      "name": "Radiohead",
+      "kind": "band",
+      "scene": "uk-experimental",
+      "note": "English rock band whose guitar-based songwriting expanded into electronic and experimental music.",
+      "tags": [
+        "alternative-rock",
+        "art-rock",
+        "electronic",
+        "oxford"
+      ]
     }
   ],
   "links": [
@@ -24526,6 +24571,125 @@
             {
               "label": "In Utero - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/In_Utero"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l863",
+      "source": "clanofxymox",
+      "target": "4ad",
+      "reasons": [
+        {
+          "id": "r897",
+          "type": "label",
+          "text": "Released the albums Clan of Xymox (1985) and Medusa (1986) on 4AD.",
+          "year": "1985-1986",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Clan of Xymox - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Clan_of_Xymox"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l864",
+      "source": "clanofxymox",
+      "target": "dcd",
+      "reasons": [
+        {
+          "id": "r898",
+          "type": "touring",
+          "text": "Clan of Xymox was invited by Dead Can Dance’s Brendan Perry to support the group on a UK tour.",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Clan of Xymox - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Clan_of_Xymox"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l865",
+      "source": "fieldsofthenephilim",
+      "target": "beggarsbanquet",
+      "reasons": [
+        {
+          "id": "r899",
+          "type": "label",
+          "text": "Released singles and albums through Situation Two, a Beggars Banquet imprint, and later Beggars Banquet itself.",
+          "year": "1986-1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Fields of the Nephilim - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fields_of_the_Nephilim"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l866",
+      "source": "fieldsofthenephilim",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r900",
+          "type": "influence",
+          "text": "Bassist Tony Pettitt cited David Bowie among the band’s musical influences.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Fields of the Nephilim - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fields_of_the_Nephilim"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l867",
+      "source": "fieldsofthenephilim",
+      "target": "jd",
+      "reasons": [
+        {
+          "id": "r901",
+          "type": "influence",
+          "text": "Bassist Tony Pettitt cited Joy Division among the band’s musical influences.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Fields of the Nephilim - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fields_of_the_Nephilim"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l868",
+      "source": "radiohead",
+      "target": "pixies",
+      "reasons": [
+        {
+          "id": "r902",
+          "type": "influence",
+          "text": "Thom Yorke identified the Pixies as an influence on his early songwriting.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Thom Yorke - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Thom_Yorke"
             }
           ]
         }
