@@ -50,6 +50,26 @@
       [
         "peter",
         "sting"
+      ],
+      [
+        "godspeed",
+        "shellac"
+      ],
+      [
+        "mbv",
+        "brianeno"
+      ],
+      [
+        "ratm",
+        "soundgarden"
+      ],
+      [
+        "aliensexfiend",
+        "killingjoke"
+      ],
+      [
+        "slowdive",
+        "4ad"
       ]
     ]
   },
@@ -5756,6 +5776,479 @@
       ],
       "aliases": [
         "Warp"
+      ]
+    },
+    {
+      "id": "godspeed",
+      "name": "Godspeed You! Black Emperor",
+      "kind": "band",
+      "scene": "us-alt",
+      "note": "Canadian post-rock collective known for orchestral crescendos, field recordings and politically charged instrumental music.",
+      "tags": [
+        "post-rock",
+        "experimental",
+        "montreal"
+      ],
+      "aliases": [
+        "Godspeed You Black Emperor!",
+        "GY!BE",
+        "Godspeed"
+      ]
+    },
+    {
+      "id": "constellation",
+      "name": "Constellation Records",
+      "kind": "label",
+      "scene": "us-alt",
+      "note": "Montreal independent label founded in 1997 and closely associated with experimental rock and post-rock.",
+      "tags": [
+        "independent",
+        "post-rock",
+        "montreal"
+      ],
+      "aliases": [
+        "Constellation Records (Canada)"
+      ]
+    },
+    {
+      "id": "efrimmenuck",
+      "name": "Efrim Menuck",
+      "kind": "person",
+      "scene": "us-alt",
+      "note": "Guitarist and co-founder of Godspeed You! Black Emperor and Thee Silver Mt. Zion Memorial Orchestra.",
+      "tags": [
+        "post-rock",
+        "guitar",
+        "montreal"
+      ],
+      "aliases": [
+        "Efrim Manuel Menuck"
+      ]
+    },
+    {
+      "id": "thierryamar",
+      "name": "Thierry Amar",
+      "kind": "person",
+      "scene": "us-alt",
+      "note": "Bassist and recording engineer in Godspeed You! Black Emperor and Thee Silver Mt. Zion Memorial Orchestra.",
+      "tags": [
+        "post-rock",
+        "bass",
+        "montreal"
+      ]
+    },
+    {
+      "id": "vicchesnutt",
+      "name": "Vic Chesnutt",
+      "kind": "person",
+      "scene": "us-alt",
+      "note": "Athens, Georgia singer-songwriter whose spare, darkly humorous songs ranged from folk-rock to experimental collaboration.",
+      "tags": [
+        "singer-songwriter",
+        "alternative-rock",
+        "georgia"
+      ]
+    },
+    {
+      "id": "guypicciotto",
+      "name": "Guy Picciotto",
+      "kind": "person",
+      "scene": "us-alt",
+      "note": "Guitarist and vocalist in Fugazi and Rites of Spring who also collaborated extensively as a producer and guest musician.",
+      "tags": [
+        "post-hardcore",
+        "punk",
+        "washington-dc"
+      ]
+    },
+    {
+      "id": "fugazi",
+      "name": "Fugazi",
+      "kind": "band",
+      "scene": "us-alt",
+      "note": "Washington, D.C. post-hardcore band whose angular songs and fiercely independent business practices became a touchstone for alternative music.",
+      "tags": [
+        "post-hardcore",
+        "punk",
+        "washington-dc"
+      ]
+    },
+    {
+      "id": "ianmackaye",
+      "name": "Ian MacKaye",
+      "kind": "person",
+      "scene": "us-alt",
+      "note": "Fugazi co-founder and former Minor Threat singer who also co-founded Dischord Records.",
+      "tags": [
+        "hardcore",
+        "post-hardcore",
+        "washington-dc"
+      ]
+    },
+    {
+      "id": "joelally",
+      "name": "Joe Lally",
+      "kind": "person",
+      "scene": "us-alt",
+      "note": "Bassist and vocalist best known as a founding member of Fugazi.",
+      "tags": [
+        "post-hardcore",
+        "bass",
+        "washington-dc"
+      ]
+    },
+    {
+      "id": "brendancanty",
+      "name": "Brendan Canty",
+      "kind": "person",
+      "scene": "us-alt",
+      "note": "Drummer in Fugazi and the Messthetics whose career also encompasses filmmaking and soundtrack work.",
+      "tags": [
+        "post-hardcore",
+        "drums",
+        "washington-dc"
+      ]
+    },
+    {
+      "id": "dischord",
+      "name": "Dischord Records",
+      "kind": "label",
+      "scene": "us-alt",
+      "note": "Washington, D.C. independent label co-founded by Ian MacKaye in 1980 and the longtime home of Fugazi.",
+      "tags": [
+        "independent",
+        "punk",
+        "washington-dc"
+      ]
+    },
+    {
+      "id": "shellac",
+      "name": "Shellac",
+      "kind": "band",
+      "scene": "us-alt",
+      "note": "Chicago minimalist rock trio led by Steve Albini with Bob Weston and Todd Trainer, renowned for skeletal rhythms and exacting analog recording.",
+      "tags": [
+        "noise-rock",
+        "post-hardcore",
+        "math-rock",
+        "chicago"
+      ]
+    },
+    {
+      "id": "toddtrainer",
+      "name": "Todd Trainer",
+      "kind": "person",
+      "scene": "us-alt",
+      "note": "Drummer and vocalist in Shellac, previously of Breaking Circus and Brick Layer Cake.",
+      "tags": [
+        "noise-rock",
+        "drums",
+        "chicago"
+      ]
+    },
+    {
+      "id": "touchandgo",
+      "name": "Touch and Go Records",
+      "kind": "label",
+      "scene": "us-alt",
+      "note": "Chicago independent label central to American noise rock, post-hardcore and the pre-Nirvana indie network.",
+      "tags": [
+        "independent",
+        "noise-rock",
+        "chicago"
+      ],
+      "aliases": [
+        "Touch & Go Records"
+      ]
+    },
+    {
+      "id": "rammstein",
+      "name": "Rammstein",
+      "kind": "band",
+      "scene": "us-alt",
+      "note": "German band whose industrial metal combines pounding riffs, operatic baritone vocals and elaborate pyrotechnic live shows.",
+      "tags": [
+        "industrial-metal",
+        "neue-deutsche-haerte",
+        "berlin"
+      ],
+      "aliases": [
+        "Rammstein (band)"
+      ]
+    },
+    {
+      "id": "ratm",
+      "name": "Rage Against the Machine",
+      "kind": "band",
+      "scene": "us-alt",
+      "note": "Los Angeles rap-metal band whose politically militant lyrics, funk-metal riffs and explosive live shows made it a defining force in 1990s alternative rock.",
+      "tags": [
+        "rap-metal",
+        "funk-metal",
+        "alternative-metal",
+        "los-angeles"
+      ],
+      "aliases": [
+        "RATM"
+      ]
+    },
+    {
+      "id": "audioslave",
+      "name": "Audioslave",
+      "kind": "band",
+      "scene": "seattle-grunge",
+      "note": "Hard rock supergroup pairing Soundgarden singer Chris Cornell with three members of Rage Against the Machine.",
+      "tags": [
+        "hard-rock",
+        "alternative-metal",
+        "supergroup"
+      ]
+    },
+    {
+      "id": "tommorello",
+      "name": "Tom Morello",
+      "kind": "person",
+      "scene": "us-alt",
+      "note": "Guitarist known for Rage Against the Machine and Audioslave, and for turning rhythm, effects and feedback into politically charged solos.",
+      "tags": [
+        "guitar",
+        "funk-metal",
+        "rap-metal"
+      ],
+      "aliases": [
+        "Thomas Morello"
+      ]
+    },
+    {
+      "id": "zackdelarocha",
+      "name": "Zack de la Rocha",
+      "kind": "person",
+      "scene": "us-alt",
+      "note": "Rage Against the Machine vocalist and lyricist whose confrontational politics drove the band’s identity.",
+      "tags": [
+        "vocals",
+        "rap-metal",
+        "political"
+      ],
+      "aliases": [
+        "Zack de la Rocha"
+      ]
+    },
+    {
+      "id": "timcommerford",
+      "name": "Tim Commerford",
+      "kind": "person",
+      "scene": "us-alt",
+      "note": "Bassist in Rage Against the Machine and Audioslave, later of Prophets of Rage.",
+      "tags": [
+        "bass",
+        "funk-metal",
+        "alternative-metal"
+      ],
+      "aliases": [
+        "Timmy C",
+        "Timothy Commerford"
+      ]
+    },
+    {
+      "id": "bradwilk",
+      "name": "Brad Wilk",
+      "kind": "person",
+      "scene": "us-alt",
+      "note": "Drummer in Rage Against the Machine and Audioslave and a frequent collaborator across alternative rock.",
+      "tags": [
+        "drums",
+        "rap-metal",
+        "hard-rock"
+      ]
+    },
+    {
+      "id": "oneday",
+      "name": "One Day as a Lion",
+      "kind": "band",
+      "scene": "us-alt",
+      "note": "Alternative rock project led by Zack de la Rocha with Mars Volta drummer Jon Theodore.",
+      "tags": [
+        "alternative-rock",
+        "rap-rock",
+        "political"
+      ]
+    },
+    {
+      "id": "creation",
+      "name": "Creation Records",
+      "kind": "label",
+      "scene": "shoegaze",
+      "note": "British independent label founded in 1983 whose roster defined shoegaze and helped launch Britpop.",
+      "tags": [
+        "independent",
+        "shoegaze",
+        "britpop"
+      ],
+      "aliases": [
+        "Creation"
+      ]
+    },
+    {
+      "id": "mbv",
+      "name": "My Bloody Valentine",
+      "kind": "band",
+      "scene": "shoegaze",
+      "note": "Irish band led by Kevin Shields and Bilinda Butcher whose noise-scoured guitar textures made it a pioneer of shoegaze.",
+      "tags": [
+        "shoegaze",
+        "noise-pop",
+        "experimental-rock",
+        "dublin"
+      ],
+      "aliases": [
+        "MBV"
+      ]
+    },
+    {
+      "id": "rideband",
+      "name": "Ride",
+      "kind": "band",
+      "scene": "shoegaze",
+      "note": "Oxford quartet led by Andy Bell and Mark Gardener, central to first-wave shoegaze before evolving into a wider alternative rock sound.",
+      "tags": [
+        "shoegaze",
+        "alternative-rock",
+        "noise-pop",
+        "oxford"
+      ]
+    },
+    {
+      "id": "slowdive",
+      "name": "Slowdive",
+      "kind": "band",
+      "scene": "shoegaze",
+      "note": "English band whose layered guitars and luminous textures made it a defining first-wave shoegaze group.",
+      "tags": [
+        "shoegaze",
+        "dream-pop",
+        "experimental-rock",
+        "reading"
+      ]
+    },
+    {
+      "id": "kevinshields",
+      "name": "Kevin Shields",
+      "kind": "person",
+      "scene": "shoegaze",
+      "note": "Guitarist, vocalist and principal songwriter of My Bloody Valentine, known for its dense and unusual recording techniques.",
+      "tags": [
+        "shoegaze",
+        "guitar",
+        "dublin"
+      ]
+    },
+    {
+      "id": "andybell",
+      "name": "Andy Bell",
+      "kind": "person",
+      "scene": "shoegaze",
+      "note": "Ride guitarist and vocalist who later joined Oasis and wrote and recorded under the name Belloid.",
+      "tags": [
+        "shoegaze",
+        "guitar",
+        "oxford"
+      ],
+      "aliases": [
+        "Andy Bell (musician)"
+      ]
+    },
+    {
+      "id": "markgardener",
+      "name": "Mark Gardener",
+      "kind": "person",
+      "scene": "shoegaze",
+      "note": "Ride guitarist and vocalist known for his melodic songwriting and later solo work.",
+      "tags": [
+        "shoegaze",
+        "guitar",
+        "oxford"
+      ]
+    },
+    {
+      "id": "rachelgoswell",
+      "name": "Rachel Goswell",
+      "kind": "person",
+      "scene": "shoegaze",
+      "note": "Slowdive guitarist and vocalist and one half of the songwriting core with Neil Halstead.",
+      "tags": [
+        "shoegaze",
+        "guitar",
+        "vocals",
+        "reading"
+      ]
+    },
+    {
+      "id": "neilhalstead",
+      "name": "Neil Halstead",
+      "kind": "person",
+      "scene": "shoegaze",
+      "note": "Slowdive’s principal songwriter, later fronting Mojave 3 and recording as a solo artist.",
+      "tags": [
+        "shoegaze",
+        "guitar",
+        "songwriter",
+        "reading"
+      ]
+    },
+    {
+      "id": "mojave3",
+      "name": "Mojave 3",
+      "kind": "band",
+      "scene": "shoegaze",
+      "note": "Band formed by former Slowdive members Neil Halstead and Rachel Goswell, moving toward country rock and soul on 4AD.",
+      "tags": [
+        "alternative-rock",
+        "country-rock",
+        "london"
+      ]
+    },
+    {
+      "id": "aliensexfiend",
+      "name": "Alien Sex Fiend",
+      "kind": "band",
+      "scene": "post-punk-wave",
+      "note": "London gothic-rock and industrial band founded at the Batcave in 1982, known for manic vocals, samples and dub-inflected electronics.",
+      "tags": [
+        "gothic-rock",
+        "deathrock",
+        "industrial",
+        "london"
+      ],
+      "aliases": [
+        "ASF"
+      ]
+    },
+    {
+      "id": "anagram",
+      "name": "Anagram Records",
+      "kind": "label",
+      "scene": "post-punk-wave",
+      "note": "Cherry Red subsidiary label that issued much of Alien Sex Fiend’s early catalogue.",
+      "tags": [
+        "independent",
+        "gothic-rock",
+        "industrial"
+      ]
+    },
+    {
+      "id": "alicecooper",
+      "name": "Alice Cooper",
+      "kind": "person",
+      "scene": "glam-art-rock",
+      "note": "Shock-rock singer and songwriter whose theatrical horror imagery and macabre stage shows made him a foundational figure in rock.",
+      "tags": [
+        "shock-rock",
+        "hard-rock",
+        "glam-rock"
+      ],
+      "aliases": [
+        "Vincent Furnier"
       ]
     }
   ],
@@ -24827,6 +25320,1157 @@
           ]
         }
       ]
+    },
+    {
+      "id": "l873",
+      "source": "godspeed",
+      "target": "albini",
+      "reasons": [
+        {
+          "id": "r907",
+          "type": "production",
+          "text": "Steve Albini recorded Godspeed You! Black Emperor’s Yanqui U.X.O. at Electrical Audio in Chicago.",
+          "year": "2001",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Constellation: Godspeed You! Black Emperor - Yanqui U.X.O.",
+              "url": "https://cstrecords.com/products/godspeed-you-black-emperor-yanqui-u-x-o"
+            },
+            {
+              "label": "Yanqui U.X.O. - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Yanqui_U.X.O."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l874",
+      "source": "godspeed",
+      "target": "constellation",
+      "reasons": [
+        {
+          "id": "r908",
+          "type": "label",
+          "text": "Godspeed You! Black Emperor released Yanqui U.X.O. on Constellation Records.",
+          "year": "2002",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Constellation: Godspeed You! Black Emperor - Yanqui U.X.O.",
+              "url": "https://cstrecords.com/products/godspeed-you-black-emperor-yanqui-u-x-o"
+            },
+            {
+              "label": "Godspeed You! Black Emperor - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Godspeed_You!_Black_Emperor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l875",
+      "source": "efrimmenuck",
+      "target": "godspeed",
+      "reasons": [
+        {
+          "id": "r909",
+          "type": "member",
+          "text": "Co-founded Godspeed You! Black Emperor in 1994 and remains one of its guitarists and principal creative voices.",
+          "year": "1994-2003, 2010-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Godspeed You! Black Emperor - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Godspeed_You!_Black_Emperor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l876",
+      "source": "thierryamar",
+      "target": "godspeed",
+      "reasons": [
+        {
+          "id": "r910",
+          "type": "member",
+          "text": "Joined Godspeed You! Black Emperor on bass in the late 1990s and returned for its reunion.",
+          "year": "1997-2003, 2010-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Godspeed You! Black Emperor - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Godspeed_You!_Black_Emperor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l877",
+      "source": "godspeed",
+      "target": "nin",
+      "reasons": [
+        {
+          "id": "r911",
+          "type": "touring",
+          "text": "Supported Nine Inch Nails on the North American Tension 2013 tour.",
+          "year": "2013",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Sony Music: Nine Inch Nails announce North American arena tour",
+              "url": "https://www.sony.com/content/sony/en/en_us/SCA/company-news/press-releases/sony-music-entertainment/2013/nine-inch-nails-announce-new-album-new-single-and-north-american-arena-tour.html"
+            },
+            {
+              "label": "Twenty Thirteen Tour - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Twenty_Thirteen_Tour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l878",
+      "source": "godspeed",
+      "target": "vicchesnutt",
+      "reasons": [
+        {
+          "id": "r912",
+          "type": "collaboration",
+          "text": "Godspeed drummer Bruce Cawdron played on Vic Chesnutt’s North Star Deserter.",
+          "year": "2007",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Constellation: Vic Chesnutt - North Star Deserter",
+              "url": "https://cstrecords.com/products/vic-chesnutt-north-star-deserter"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l879",
+      "source": "vicchesnutt",
+      "target": "guypicciotto",
+      "reasons": [
+        {
+          "id": "r913",
+          "type": "collaboration",
+          "text": "Guy Picciotto played on and co-produced North Star Deserter with Vic Chesnutt.",
+          "year": "2007",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Constellation: Vic Chesnutt - North Star Deserter",
+              "url": "https://cstrecords.com/products/vic-chesnutt-north-star-deserter"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l880",
+      "source": "guypicciotto",
+      "target": "fugazi",
+      "reasons": [
+        {
+          "id": "r914",
+          "type": "member",
+          "text": "Joined Fugazi as a second guitarist and vocalist in 1988.",
+          "year": "1988-2003",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Fugazi - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fugazi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l881",
+      "source": "ianmackaye",
+      "target": "fugazi",
+      "reasons": [
+        {
+          "id": "r915",
+          "type": "member",
+          "text": "Co-founded Fugazi and served as its guitarist, vocalist and principal lyricist.",
+          "year": "1986-2003",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Fugazi at Dischord Records",
+              "url": "https://dischord.com/band/fugazi"
+            },
+            {
+              "label": "Fugazi - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fugazi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l882",
+      "source": "joelally",
+      "target": "fugazi",
+      "reasons": [
+        {
+          "id": "r916",
+          "type": "member",
+          "text": "Was Fugazi’s bassist and a founding member of the band.",
+          "year": "1986-2003",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Fugazi at Dischord Records",
+              "url": "https://dischord.com/band/fugazi"
+            },
+            {
+              "label": "Fugazi - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fugazi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l883",
+      "source": "brendancanty",
+      "target": "fugazi",
+      "reasons": [
+        {
+          "id": "r917",
+          "type": "member",
+          "text": "Replaced Colin Sears on drums in 1987 and remained Fugazi’s drummer throughout its original run.",
+          "year": "1987-2003",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Fugazi at Dischord Records",
+              "url": "https://dischord.com/band/fugazi"
+            },
+            {
+              "label": "Fugazi - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fugazi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l884",
+      "source": "fugazi",
+      "target": "dischord",
+      "reasons": [
+        {
+          "id": "r918",
+          "type": "label",
+          "text": "Released its records through Dischord Records, the label co-owned and operated by Ian MacKaye.",
+          "year": "1988-2003",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Fugazi at Dischord Records",
+              "url": "https://dischord.com/band/fugazi"
+            },
+            {
+              "label": "Fugazi discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fugazi_discography"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l885",
+      "source": "albini",
+      "target": "fugazi",
+      "reasons": [
+        {
+          "id": "r919",
+          "type": "production",
+          "text": "Recorded and mixed the twelve-song Albini Sessions at Electrical Audio in November 1992.",
+          "year": "1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Fugazi: Albini Sessions (Benefit for Letters Charity)",
+              "url": "https://fugazi.bandcamp.com/album/albini-sessions-benefit-for-letters-charity"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l886",
+      "source": "shellac",
+      "target": "albini",
+      "reasons": [
+        {
+          "id": "r920",
+          "type": "member",
+          "text": "Co-founded Shellac in 1992 and performed guitar and vocals until his death in 2024.",
+          "year": "1992-2024",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Shellac (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Shellac_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l887",
+      "source": "shellac",
+      "target": "bobweston",
+      "reasons": [
+        {
+          "id": "r921",
+          "type": "member",
+          "text": "Joined Shellac as its permanent bassist and vocalist after early rehearsals with Camilo Gonzalez.",
+          "year": "1992-2024",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Shellac (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Shellac_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l888",
+      "source": "shellac",
+      "target": "toddtrainer",
+      "reasons": [
+        {
+          "id": "r922",
+          "type": "member",
+          "text": "Co-founded Shellac with Steve Albini and played drums and vocals for the trio.",
+          "year": "1992-2024",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Shellac (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Shellac_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l889",
+      "source": "shellac",
+      "target": "touchandgo",
+      "reasons": [
+        {
+          "id": "r923",
+          "type": "label",
+          "text": "Released the bulk of its catalogue through Touch and Go Records, beginning with singles in 1993.",
+          "year": "1993-2024",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Shellac - Touch and Go Records",
+              "url": "https://touchandgorecords.com/bands/band.php?id=22"
+            },
+            {
+              "label": "Shellac (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Shellac_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l890",
+      "source": "fugazi",
+      "target": "shellac",
+      "reasons": [
+        {
+          "id": "r924",
+          "type": "touring",
+          "text": "Fugazi guitarist Guy Picciotto recalls, “we toured with Shellac a ton”.",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Fugazi Now: Guy Picciotto #2 - Greed Magazine",
+              "url": "https://greedmagazine.substack.com/p/fugazi-now-guy-picciotto-2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l891",
+      "source": "bigblack",
+      "target": "touchandgo",
+      "reasons": [
+        {
+          "id": "r925",
+          "type": "label",
+          "text": "Big Black released the Headache EP and Songs About Fucking through Touch and Go Records.",
+          "year": "1987",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Big Black - Touch and Go Records",
+              "url": "https://touchandgorecords.com/collections/big-black"
+            },
+            {
+              "label": "Big Black - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Big_Black"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l892",
+      "source": "rammstein",
+      "target": "moby",
+      "reasons": [
+        {
+          "id": "r926",
+          "type": "touring",
+          "text": "Moby appeared as a guest at Rammstein’s “100 Years of Rammstein” anniversary concert in Berlin.",
+          "year": "1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Rammstein official history: 100 Years anniversary concert",
+              "url": "https://www.rammstein.de/en/history/100jahrerammsteinjubilaeumskonzert/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l893",
+      "source": "rammstein",
+      "target": "lynch",
+      "reasons": [
+        {
+          "id": "r927",
+          "type": "collaboration",
+          "text": "David Lynch selected “Rammstein” and “Heirate Mich” for the Lost Highway soundtrack.",
+          "year": "1997",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Lost Highway (soundtrack) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Lost_Highway_(soundtrack)"
+            },
+            {
+              "label": "Lost Highway (film) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Lost_Highway_(film)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l894",
+      "source": "rammstein",
+      "target": "reznor",
+      "reasons": [
+        {
+          "id": "r928",
+          "type": "collaboration",
+          "text": "Trent Reznor produced the Lost Highway soundtrack, which included Rammstein’s “Rammstein” and “Heirate Mich”.",
+          "year": "1997",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Lost Highway (soundtrack) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Lost_Highway_(soundtrack)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l895",
+      "source": "tommorello",
+      "target": "ratm",
+      "reasons": [
+        {
+          "id": "r929",
+          "type": "member",
+          "text": "Co-founded Rage Against the Machine and was its guitarist throughout its original run and reunions.",
+          "year": "1991-2000, 2007-2011, 2019-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Rage Against the Machine - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Rage_Against_the_Machine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l896",
+      "source": "zackdelarocha",
+      "target": "ratm",
+      "reasons": [
+        {
+          "id": "r930",
+          "type": "member",
+          "text": "Co-founded Rage Against the Machine as its lead vocalist and lyricist.",
+          "year": "1991-2000, 2007-2011, 2019-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Rage Against the Machine - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Rage_Against_the_Machine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l897",
+      "source": "timcommerford",
+      "target": "ratm",
+      "reasons": [
+        {
+          "id": "r931",
+          "type": "member",
+          "text": "Played bass for Rage Against the Machine from its formation through the band’s reunions.",
+          "year": "1991-2000, 2007-2011, 2019-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Rage Against the Machine - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Rage_Against_the_Machine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l898",
+      "source": "bradwilk",
+      "target": "ratm",
+      "reasons": [
+        {
+          "id": "r932",
+          "type": "member",
+          "text": "Was Rage Against the Machine’s drummer during its original run and later reunions.",
+          "year": "1991-2000, 2007-2011, 2019-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Rage Against the Machine - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Rage_Against_the_Machine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l899",
+      "source": "ratm",
+      "target": "epicrecords",
+      "reasons": [
+        {
+          "id": "r933",
+          "type": "label",
+          "text": "Released Renegades, its final studio album before disbanding, through Epic Records.",
+          "year": "2000",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Rage Against the Machine - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Rage_Against_the_Machine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l900",
+      "source": "ratm",
+      "target": "brendano",
+      "reasons": [
+        {
+          "id": "r934",
+          "type": "production",
+          "text": "Brendan O’Brien produced and mixed Rage Against the Machine’s The Battle of Los Angeles.",
+          "year": "1999",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Battle of Los Angeles (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Battle_of_Los_Angeles_(album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l901",
+      "source": "audioslave",
+      "target": "chriscornell",
+      "reasons": [
+        {
+          "id": "r935",
+          "type": "member",
+          "text": "Fronted Audioslave after leaving Soundgarden, singing and writing with the three surviving Rage Against the Machine instrumentalists.",
+          "year": "2001-2007",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Audioslave - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Audioslave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l902",
+      "source": "audioslave",
+      "target": "tommorello",
+      "reasons": [
+        {
+          "id": "r936",
+          "type": "member",
+          "text": "Formed Audioslave with Chris Cornell, Tim Commerford and Brad Wilk during Rage Against the Machine’s breakup.",
+          "year": "2001-2007",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Audioslave - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Audioslave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l903",
+      "source": "audioslave",
+      "target": "timcommerford",
+      "reasons": [
+        {
+          "id": "r937",
+          "type": "member",
+          "text": "Was Audioslave’s bassist from the supergroup’s formation through its dissolution.",
+          "year": "2001-2007",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Audioslave - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Audioslave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l904",
+      "source": "audioslave",
+      "target": "bradwilk",
+      "reasons": [
+        {
+          "id": "r938",
+          "type": "member",
+          "text": "Played drums for Audioslave alongside Chris Cornell and his Rage Against the Machine bandmates.",
+          "year": "2001-2007",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Audioslave - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Audioslave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l905",
+      "source": "audioslave",
+      "target": "brendano",
+      "reasons": [
+        {
+          "id": "r939",
+          "type": "production",
+          "text": "Brendan O’Brien produced and mixed Audioslave’s Revelations.",
+          "year": "2006",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Revelations (Audioslave album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Revelations_(Audioslave_album)"
+            },
+            {
+              "label": "Audioslave - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Audioslave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l906",
+      "source": "audioslave",
+      "target": "epicrecords",
+      "reasons": [
+        {
+          "id": "r940",
+          "type": "label",
+          "text": "Released its self-titled debut album on Epic Records in 2002.",
+          "year": "2002",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Audioslave - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Audioslave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l907",
+      "source": "audioslave",
+      "target": "interscope",
+      "reasons": [
+        {
+          "id": "r941",
+          "type": "label",
+          "text": "Released Out of Exile and Revelations in partnership with Interscope Records.",
+          "year": "2005",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Audioslave - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Audioslave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l908",
+      "source": "zackdelarocha",
+      "target": "oneday",
+      "reasons": [
+        {
+          "id": "r942",
+          "type": "member",
+          "text": "Co-founded One Day as a Lion with drummer Jon Theodore in 2007.",
+          "year": "2007",
+          "verified": true,
+          "sources": [
+            {
+              "label": "One Day as a Lion - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/One_Day_as_a_Lion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l909",
+      "source": "oneday",
+      "target": "jontheodore",
+      "reasons": [
+        {
+          "id": "r943",
+          "type": "member",
+          "text": "Was One Day as a Lion’s drummer and co-founder, later performing live with the project.",
+          "year": "2007-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "One Day as a Lion - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/One_Day_as_a_Lion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l910",
+      "source": "creation",
+      "target": "mbv",
+      "reasons": [
+        {
+          "id": "r944",
+          "type": "label",
+          "text": "Signed My Bloody Valentine in 1988 and released Isn’t Anything and Loveless on Creation Records.",
+          "year": "1988",
+          "verified": true,
+          "sources": [
+            {
+              "label": "My Bloody Valentine (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/My_Bloody_Valentine_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l911",
+      "source": "creation",
+      "target": "rideband",
+      "reasons": [
+        {
+          "id": "r945",
+          "type": "label",
+          "text": "Signed Ride after the band supported the Soup Dragons in 1989 and released its early EPs and first two albums on Creation.",
+          "year": "1989",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Ride (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Ride_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l912",
+      "source": "creation",
+      "target": "slowdive",
+      "reasons": [
+        {
+          "id": "r946",
+          "type": "label",
+          "text": "Released Slowdive’s early EPs and its first two studio albums through Creation Records.",
+          "year": "1991-1993",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Creation Records: Christian Saville of Slowdive interview",
+              "url": "https://creation-records.com/interviews/slowdive/christian-saville-of-slowdive/"
+            },
+            {
+              "label": "Creation Records: 1991 - The Year Creation Broke",
+              "url": "https://creation-records.com/2016/04/24/1991-the-year-creation-broke/"
+            },
+            {
+              "label": "Slowdive - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Slowdive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l913",
+      "source": "mbv",
+      "target": "kevinshields",
+      "reasons": [
+        {
+          "id": "r947",
+          "type": "member",
+          "text": "Co-founded My Bloody Valentine and remained its guitarist, vocalist and main songwriter.",
+          "year": "1983-1997, 2007-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "My Bloody Valentine (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/My_Bloody_Valentine_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l914",
+      "source": "rideband",
+      "target": "andybell",
+      "reasons": [
+        {
+          "id": "r948",
+          "type": "member",
+          "text": "Co-founded Ride as guitarist and vocalist before joining Oasis in 1999.",
+          "year": "1988-1996, 2014-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Ride (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Ride_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l915",
+      "source": "rideband",
+      "target": "markgardener",
+      "reasons": [
+        {
+          "id": "r949",
+          "type": "member",
+          "text": "Co-founded Ride and served as guitarist, vocalist and a principal songwriter.",
+          "year": "1988-1996, 2014-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Ride (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Ride_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l916",
+      "source": "slowdive",
+      "target": "rachelgoswell",
+      "reasons": [
+        {
+          "id": "r950",
+          "type": "member",
+          "text": "Co-founded Slowdive and performed guitar and vocals throughout the band’s career.",
+          "year": "1989-1995, 2014-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Slowdive - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Slowdive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l917",
+      "source": "slowdive",
+      "target": "neilhalstead",
+      "reasons": [
+        {
+          "id": "r951",
+          "type": "member",
+          "text": "Co-founded Slowdive and was its principal songwriter, guitarist and vocalist.",
+          "year": "1989-1995, 2014-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Slowdive - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Slowdive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l918",
+      "source": "slowdive",
+      "target": "rideband",
+      "reasons": [
+        {
+          "id": "r952",
+          "type": "touring",
+          "text": "Supported Ride on its autumn 1990 tour and continued as their regular support act in the UK and US.",
+          "year": "1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Creation Records: Christian Saville of Slowdive interview",
+              "url": "https://creation-records.com/interviews/slowdive/christian-saville-of-slowdive/"
+            },
+            {
+              "label": "Slowdive - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Slowdive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l919",
+      "source": "slowdive",
+      "target": "brianeno",
+      "reasons": [
+        {
+          "id": "r953",
+          "type": "collaboration",
+          "text": "Brian Eno recorded with Slowdive for the Souvlaki sessions, producing the tracks “Sing” and “Here She Comes”.",
+          "year": "1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Souvlaki (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Souvlaki_(album)"
+            },
+            {
+              "label": "Slowdive - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Slowdive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l920",
+      "source": "slowdive",
+      "target": "mojave3",
+      "reasons": [
+        {
+          "id": "r954",
+          "type": "collaboration",
+          "text": "After Slowdive disbanded, Neil Halstead and Rachel Goswell formed Mojave 3 with Ian McCutcheon.",
+          "year": "1995",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Slowdive - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Slowdive"
+            },
+            {
+              "label": "Mojave 3 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mojave_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l921",
+      "source": "mojave3",
+      "target": "4ad",
+      "reasons": [
+        {
+          "id": "r955",
+          "type": "label",
+          "text": "Signed to 4AD after the move from Slowdive and released its entire catalogue on the label.",
+          "year": "1995",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mojave 3 - 4AD",
+              "url": "https://shopusa.4ad.com/pages/artists/mojave-3"
+            },
+            {
+              "label": "Mojave 3 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mojave_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l922",
+      "source": "aliensexfiend",
+      "target": "youth",
+      "reasons": [
+        {
+          "id": "r956",
+          "type": "production",
+          "text": "Youth produced Alien Sex Fiend’s debut single “Ignore the Machine”, recorded and mixed in June 1983.",
+          "year": "1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Alien Sex Fiend – Ignore the Machine (Discogs release credits)",
+              "url": "https://www.discogs.com/release/398627-Alien-Sex-Fiend-Ignore-The-Machine"
+            },
+            {
+              "label": "Alien Sex Fiend - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Alien_Sex_Fiend"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l923",
+      "source": "aliensexfiend",
+      "target": "alicecooper",
+      "reasons": [
+        {
+          "id": "r957",
+          "type": "touring",
+          "text": "Supported Alice Cooper on his “The Nightmare Returns” tour.",
+          "year": "1986",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Alien Sex Fiend - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Alien_Sex_Fiend"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l924",
+      "source": "aliensexfiend",
+      "target": "anagram",
+      "reasons": [
+        {
+          "id": "r958",
+          "type": "label",
+          "text": "Signed to Anagram Records and released “Ignore the Machine” and its debut album Who’s Been Sleeping in My Brain on the label.",
+          "year": "1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Alien Sex Fiend - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Alien_Sex_Fiend"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l925",
+      "source": "rideband",
+      "target": "cure",
+      "reasons": [
+        {
+          "id": "r959",
+          "type": "touring",
+          "text": "Supported The Cure at Wembley Arena in January 1991.",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Creation Records: 1991 - The Year Creation Broke",
+              "url": "https://creation-records.com/2016/04/24/1991-the-year-creation-broke/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l926",
+      "source": "mbv",
+      "target": "sire",
+      "reasons": [
+        {
+          "id": "r960",
+          "type": "label",
+          "text": "Released Glider in the United States on Sire Records, beginning the band’s run of US releases on the label.",
+          "year": "1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Glider (EP) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Glider_(EP)"
+            }
+          ]
+        }
+      ]
     }
   ],
   "scenes": {
@@ -24873,6 +26517,10 @@
     "dream-pop": {
       "label": "Dream Pop & 4AD",
       "color": "#5eead4"
+    },
+    "shoegaze": {
+      "label": "Shoegaze",
+      "color": "#c4b5fd"
     },
     "seattle-grunge": {
       "label": "Seattle Grunge & Alt-Metal",
