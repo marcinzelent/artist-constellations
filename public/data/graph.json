@@ -6571,6 +6571,18 @@
         "alt-metal",
         "activism"
       ]
+    },
+    {
+      "id": "pigface",
+      "name": "Pigface",
+      "kind": "band",
+      "note": "Revolving-door industrial supergroup founded by Martin Atkins and Bill Rieflin out of Ministry's 1990 touring band.",
+      "scene": "uk-industrial",
+      "tags": [
+        "industrial",
+        "supergroup",
+        "chicago"
+      ]
     }
   ],
   "links": [
@@ -28114,6 +28126,218 @@
             {
               "label": "Axis of Justice - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Axis_of_Justice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l984",
+      "source": "pigface",
+      "target": "martinatkins",
+      "reasons": [
+        {
+          "id": "r1019",
+          "type": "member",
+          "text": "Co-founded Pigface with Bill Rieflin in 1990 and has led the revolving collective ever since",
+          "year": "1990-2009, 2016, 2026",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pigface - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pigface"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l985",
+      "source": "pigface",
+      "target": "billrieflin",
+      "reasons": [
+        {
+          "id": "r1020",
+          "type": "member",
+          "text": "Co-founded Pigface with Martin Atkins in 1990 and played drums on the first album and tour before leaving",
+          "year": "1990-1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pigface - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pigface"
+            },
+            {
+              "label": "Gub - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Gub"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l986",
+      "source": "pigface",
+      "target": "reznor",
+      "reasons": [
+        {
+          "id": "r1021",
+          "type": "collaboration",
+          "text": "Co-wrote and sang 'Suck' on Pigface's Gub, later re-recording the song for Nine Inch Nails' Broken EP",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Gub - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Gub"
+            },
+            {
+              "label": "Pigface - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pigface"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l987",
+      "source": "pigface",
+      "target": "albini",
+      "reasons": [
+        {
+          "id": "r1022",
+          "type": "production",
+          "text": "Produced and engineered Pigface's debut album Gub",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Gub - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Gub"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l988",
+      "source": "pigface",
+      "target": "chrisconnelly",
+      "reasons": [
+        {
+          "id": "r1023",
+          "type": "member",
+          "text": "Sang on much of Gub and was part of the Pigface line-up photographed as members in 1991",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Gub - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Gub"
+            },
+            {
+              "label": "Pigface - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pigface"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l989",
+      "source": "pigface",
+      "target": "nivekogre",
+      "reasons": [
+        {
+          "id": "r1024",
+          "type": "member",
+          "text": "Skinny Puppy's vocalist sang on Gub's opening track as part of the Pigface line-up of 1991",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Gub - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Gub"
+            },
+            {
+              "label": "Pigface - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pigface"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l990",
+      "source": "pigface",
+      "target": "paulferguson",
+      "reasons": [
+        {
+          "id": "r1025",
+          "type": "collaboration",
+          "text": "Killing Joke's drummer Paul Ferguson is listed among the musicians who contributed to Pigface",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pigface - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pigface"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l991",
+      "source": "pigface",
+      "target": "gira",
+      "reasons": [
+        {
+          "id": "r1026",
+          "type": "collaboration",
+          "text": "Michael Gira of Swans is listed among the musicians who contributed to Pigface",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pigface - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pigface"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l992",
+      "source": "pigface",
+      "target": "lydia",
+      "reasons": [
+        {
+          "id": "r1027",
+          "type": "collaboration",
+          "text": "Lydia Lunch is listed among the musicians who contributed to Pigface",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pigface - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pigface"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l993",
+      "source": "pigface",
+      "target": "genesis",
+      "reasons": [
+        {
+          "id": "r1028",
+          "type": "collaboration",
+          "text": "Genesis P-Orridge of Throbbing Gristle and Psychic TV is listed among the musicians who contributed to Pigface",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pigface - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pigface"
             }
           ]
         }
