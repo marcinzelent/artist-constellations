@@ -32077,6 +32077,7 @@
       ]
     },
     {
+      "id": "l1136",
       "source": "bjork",
       "target": "sugarcubes",
       "reasons": [
@@ -32096,6 +32097,7 @@
       ]
     },
     {
+      "id": "l1137",
       "source": "bjork",
       "target": "808state",
       "reasons": [
@@ -32115,6 +32117,7 @@
       ]
     },
     {
+      "id": "l1138",
       "source": "bjork",
       "target": "madonna",
       "reasons": [
@@ -32134,13 +32137,14 @@
       ]
     },
     {
+      "id": "l1139",
       "source": "bjork",
       "target": "hooper",
       "reasons": [
         {
           "id": "r1177",
           "type": "collaboration",
-          "text": "Co-wrote Madonna's 1994 single \"Bedtime Story\" with Björk and Marius De Vries",
+          "text": "Co-wrote Madonna's 1994 single \"Bedtime Story\" with Nellee Hooper and Marius De Vries",
           "year": "1994",
           "verified": true,
           "sources": [
@@ -32153,6 +32157,7 @@
       ]
     },
     {
+      "id": "l1140",
       "source": "sugarcubes",
       "target": "neworder",
       "reasons": [
@@ -32176,6 +32181,7 @@
       ]
     },
     {
+      "id": "l1141",
       "source": "sugarcubes",
       "target": "pil",
       "reasons": [
@@ -32199,6 +32205,7 @@
       ]
     },
     {
+      "id": "l1142",
       "source": "sugarcubes",
       "target": "elektra",
       "reasons": [
@@ -32218,6 +32225,7 @@
       ]
     },
     {
+      "id": "l1143",
       "source": "808state",
       "target": "sumner",
       "reasons": [
@@ -32237,6 +32245,7 @@
       ]
     },
     {
+      "id": "l1144",
       "source": "katebush",
       "target": "peter",
       "reasons": [
@@ -32256,6 +32265,7 @@
       ]
     },
     {
+      "id": "l1145",
       "source": "katebush",
       "target": "davidgilmour",
       "reasons": [
@@ -32279,6 +32289,7 @@
       ]
     },
     {
+      "id": "l1146",
       "source": "katebush",
       "target": "prince",
       "reasons": [
@@ -32311,6 +32322,7 @@
       ]
     },
     {
+      "id": "l1147",
       "source": "prince",
       "target": "madonna",
       "reasons": [
@@ -32330,6 +32342,7 @@
       ]
     },
     {
+      "id": "l1148",
       "source": "devo",
       "target": "brianeno",
       "reasons": [
@@ -32349,13 +32362,14 @@
       ]
     },
     {
+      "id": "l1149",
       "source": "devo",
       "target": "bowie",
       "reasons": [
         {
           "id": "r1188",
           "type": "production",
-          "text": "Remixed most of Devo's debut after the friction of the band's sessions with Brian Eno",
+          "text": "Assisted Brian Eno on weekends during the sessions for Devo's debut and was brought in to remix it after conflicts between the band and Eno",
           "year": "1978",
           "verified": true,
           "sources": [
@@ -32368,6 +32382,7 @@
       ]
     },
     {
+      "id": "l1150",
       "source": "devo",
       "target": "warnerbros",
       "reasons": [
@@ -32387,6 +32402,7 @@
       ]
     },
     {
+      "id": "l1151",
       "source": "devo",
       "target": "virgin",
       "reasons": [
@@ -32406,6 +32422,7 @@
       ]
     },
     {
+      "id": "l1152",
       "source": "drycleaning",
       "target": "4ad",
       "reasons": [
@@ -32425,6 +32442,7 @@
       ]
     },
     {
+      "id": "l1153",
       "source": "drycleaning",
       "target": "bjork",
       "reasons": [
@@ -32444,6 +32462,7 @@
       ]
     },
     {
+      "id": "l1154",
       "source": "blackmidi",
       "target": "kinggizzard",
       "reasons": [
@@ -32464,6 +32483,7 @@
       ]
     },
     {
+      "id": "l1155",
       "source": "kinggizzard",
       "target": "metallica",
       "reasons": [
@@ -32484,6 +32504,7 @@
       ]
     },
     {
+      "id": "l1156",
       "source": "blackmidi",
       "target": "roughtrade",
       "reasons": [
@@ -32507,6 +32528,7 @@
       ]
     },
     {
+      "id": "l1157",
       "source": "blackcountrynewroad",
       "target": "jockstrap",
       "reasons": [
@@ -32530,6 +32552,7 @@
       ]
     },
     {
+      "id": "l1158",
       "source": "blackcountrynewroad",
       "target": "ninjatune",
       "reasons": [
@@ -32549,6 +32572,7 @@
       ]
     },
     {
+      "id": "l1159",
       "source": "jockstrap",
       "target": "warprecords",
       "reasons": [
@@ -32568,6 +32592,7 @@
       ]
     },
     {
+      "id": "l1160",
       "source": "jockstrap",
       "target": "roughtrade",
       "reasons": [
@@ -32587,6 +32612,7 @@
       ]
     },
     {
+      "id": "l1161",
       "source": "duster",
       "target": "uprecords",
       "reasons": [
@@ -32610,6 +32636,7 @@
       ]
     },
     {
+      "id": "l1162",
       "source": "duster",
       "target": "helvetia",
       "reasons": [
@@ -32629,6 +32656,7 @@
       ]
     },
     {
+      "id": "l1163",
       "source": "uprecords",
       "target": "modestmouse",
       "reasons": [
@@ -32648,6 +32676,7 @@
       ]
     },
     {
+      "id": "l1164",
       "source": "modestmouse",
       "target": "johnnymarr",
       "reasons": [
