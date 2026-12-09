@@ -6599,6 +6599,21 @@
         "RevCo",
         "The Cocks"
       ]
+    },
+    {
+      "id": "spk",
+      "name": "SPK",
+      "kind": "band",
+      "note": "Australian industrial and noise group formed in 1978, led by Graeme Revell from raw noise to synth-driven dance.",
+      "scene": "uk-industrial",
+      "tags": [
+        "industrial",
+        "noise",
+        "australia"
+      ],
+      "aliases": [
+        "Surgical Penis Klinik"
+      ]
     }
   ],
   "links": [
@@ -28502,6 +28517,130 @@
             {
               "label": "Revolting Cocks - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Revolting_Cocks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1001",
+      "source": "spk",
+      "target": "industrialrecords",
+      "reasons": [
+        {
+          "id": "r1036",
+          "type": "label",
+          "text": "SPK issued the Meat Processing Section single on Throbbing Gristle's Industrial Records label in June 1980",
+          "year": "1980",
+          "verified": true,
+          "sources": [
+            {
+              "label": "SPK (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/SPK_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1002",
+      "source": "spk",
+      "target": "elektra",
+      "reasons": [
+        {
+          "id": "r1037",
+          "type": "label",
+          "text": "Machine Age Voodoo was issued by WEA Records in 1984 and released in the United States by Elektra Records in 1985",
+          "year": "1985",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Machine Age Voodoo - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Machine_Age_Voodoo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1003",
+      "source": "spk",
+      "target": "nettwerk",
+      "reasons": [
+        {
+          "id": "r1038",
+          "type": "label",
+          "text": "Digitalis Ambigua: Gold & Poison was released on Nettwerk in 1987",
+          "year": "1987",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Digitalis Ambigua: Gold & Poison - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Digitalis_Ambigua:_Gold_&_Poison"
+            },
+            {
+              "label": "SPK - Digitalis Ambigua, Gold And Poison - Discogs",
+              "url": "https://www.discogs.com/release/60226-SPK-Digitalis-Ambigua-Gold-And-Poison"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1004",
+      "source": "spk",
+      "target": "kraftwerk",
+      "reasons": [
+        {
+          "id": "r1039",
+          "type": "influence",
+          "text": "SPK's founders Graeme Revell and Neil Hill were influenced by Kraftwerk when they started playing their own variety of industrial music",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "SPK (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/SPK_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1005",
+      "source": "spk",
+      "target": "can",
+      "reasons": [
+        {
+          "id": "r1040",
+          "type": "influence",
+          "text": "SPK's founders Graeme Revell and Neil Hill were influenced by Can when they started playing their own variety of industrial music",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "SPK (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/SPK_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1006",
+      "source": "spk",
+      "target": "neu",
+      "reasons": [
+        {
+          "id": "r1041",
+          "type": "influence",
+          "text": "SPK's founders Graeme Revell and Neil Hill were influenced by Neu! when they started playing their own variety of industrial music",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "SPK (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/SPK_(band)"
             }
           ]
         }
