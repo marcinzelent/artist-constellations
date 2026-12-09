@@ -6379,6 +6379,108 @@
         "thrash-metal",
         "drummer"
       ]
+    },
+    {
+      "id": "sepultura",
+      "name": "Sepultura",
+      "kind": "band",
+      "scene": "metal",
+      "note": "Brazilian metal band formed in Belo Horizonte in 1984 by brothers Max and Igor Cavalera.",
+      "tags": [
+        "thrash-metal",
+        "groove-metal",
+        "brazil"
+      ]
+    },
+    {
+      "id": "maxcavalera",
+      "name": "Max Cavalera",
+      "kind": "person",
+      "scene": "metal",
+      "note": "Co-founder and original singer of Sepultura who later formed Soulfly and Cavalera Conspiracy.",
+      "tags": [
+        "thrash-metal",
+        "groove-metal",
+        "brazil"
+      ],
+      "aliases": [
+        "Massimiliano Cavalera"
+      ]
+    },
+    {
+      "id": "korn",
+      "name": "Korn",
+      "kind": "band",
+      "scene": "seattle-grunge",
+      "note": "Bakersfield, California band formed in 1993 whose debut album is often called the first nu metal record.",
+      "tags": [
+        "nu-metal",
+        "alternative-metal",
+        "bakersfield"
+      ],
+      "aliases": [
+        "KoЯn"
+      ]
+    },
+    {
+      "id": "jonathandavis",
+      "name": "Jonathan Davis",
+      "kind": "person",
+      "scene": "seattle-grunge",
+      "note": "Singer of Korn, known for his scat-like vocals and bagpipes.",
+      "tags": [
+        "nu-metal",
+        "vocalist",
+        "bakersfield"
+      ],
+      "aliases": [
+        "Jonathan Howsmon Davis"
+      ]
+    },
+    {
+      "id": "faithnomore",
+      "name": "Faith No More",
+      "kind": "band",
+      "scene": "seattle-grunge",
+      "note": "San Francisco band formed in 1979 that mixed funk, metal and experimental rock, fronted by Mike Patton from 1988.",
+      "tags": [
+        "alternative-metal",
+        "funk-metal",
+        "san-francisco"
+      ],
+      "aliases": [
+        "FNM"
+      ]
+    },
+    {
+      "id": "mikepatton",
+      "name": "Mike Patton",
+      "kind": "person",
+      "scene": "seattle-grunge",
+      "note": "Singer of Faith No More, Mr. Bungle and Fantômas and founder of the Ipecac label.",
+      "tags": [
+        "alternative-metal",
+        "experimental",
+        "vocalist"
+      ],
+      "aliases": [
+        "Michael Allan Patton"
+      ]
+    },
+    {
+      "id": "mikebordin",
+      "name": "Mike Bordin",
+      "kind": "person",
+      "scene": "seattle-grunge",
+      "note": "Founding drummer of Faith No More who also spent years in Ozzy Osbourne's band.",
+      "tags": [
+        "alternative-metal",
+        "drummer",
+        "san-francisco"
+      ],
+      "aliases": [
+        "Michael Andrew Bordin"
+      ]
     }
   ],
   "links": [
@@ -27203,6 +27305,409 @@
             {
               "label": "Screaming for Vengeance - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Screaming_for_Vengeance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l953",
+      "source": "sepultura",
+      "target": "maxcavalera",
+      "reasons": [
+        {
+          "id": "r987",
+          "type": "member",
+          "text": "Co-founded Sepultura with his brother Igor in 1984 and was its singer and rhythm guitarist until December 1996.",
+          "year": "1984-1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "List of Sepultura members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Sepultura_members"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l954",
+      "source": "sepultura",
+      "target": "jonathandavis",
+      "reasons": [
+        {
+          "id": "r988",
+          "type": "collaboration",
+          "text": "Jonathan Davis wrote the lyrics for and sang on \"Lookaway\" on Roots.",
+          "year": "1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Roots (Sepultura album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Roots_(Sepultura_album)"
+            },
+            {
+              "label": "Sepultura - Roots - Interview - Lollipop Magazine",
+              "url": "https://lollipopmagazine.com/1996/03/sepultura-roots-interview/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l955",
+      "source": "sepultura",
+      "target": "mikepatton",
+      "reasons": [
+        {
+          "id": "r989",
+          "type": "collaboration",
+          "text": "Mike Patton contributed vocals to \"Lookaway\" on Roots.",
+          "year": "1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Roots (Sepultura album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Roots_(Sepultura_album)"
+            },
+            {
+              "label": "Sepultura - Roots - Interview - Lollipop Magazine",
+              "url": "https://lollipopmagazine.com/1996/03/sepultura-roots-interview/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l956",
+      "source": "sepultura",
+      "target": "korn",
+      "reasons": [
+        {
+          "id": "r990",
+          "type": "influence",
+          "text": "Roots drew on Korn's down-tuned nu metal sound and was produced by Ross Robinson, who had produced Korn's first two albums.",
+          "directed": true,
+          "year": "1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Roots (Sepultura album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Roots_(Sepultura_album)"
+            }
+          ]
+        },
+        {
+          "id": "r991",
+          "type": "collaboration",
+          "text": "Korn drummer David Silveria played on \"Ratamahatta\" and singer Jonathan Davis on \"Lookaway\" on Roots.",
+          "year": "1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Roots (Sepultura album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Roots_(Sepultura_album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l957",
+      "source": "maxcavalera",
+      "target": "grohl",
+      "reasons": [
+        {
+          "id": "r992",
+          "type": "collaboration",
+          "text": "Sang and wrote lyrics on \"Red War\" on Dave Grohl's Probot album, with Grohl playing all the instruments.",
+          "year": "2004",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Probot - Probot - Discogs",
+              "url": "https://www.discogs.com/release/4481005-Probot-Probot"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l958",
+      "source": "jonathandavis",
+      "target": "korn",
+      "reasons": [
+        {
+          "id": "r993",
+          "type": "member",
+          "text": "Singer of Korn since joining the band in 1993.",
+          "year": "1993-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Korn - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Korn"
+            },
+            {
+              "label": "Jonathan Davis - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Jonathan_Davis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l959",
+      "source": "korn",
+      "target": "epicrecords",
+      "reasons": [
+        {
+          "id": "r994",
+          "type": "label",
+          "text": "Signed to Immortal Records, an Epic imprint, and released the debut album Korn through Immortal/Epic.",
+          "year": "1994",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Korn - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Korn"
+            },
+            {
+              "label": "Korn (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Korn_(album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l960",
+      "source": "korn",
+      "target": "skinnypuppy",
+      "reasons": [
+        {
+          "id": "r995",
+          "type": "influence",
+          "text": "Jonathan Davis has named Skinny Puppy among the industrial bands he listened to before and during Korn's formation.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Korn's Jonathan Davis Says Pantera's 'Vulgar Display of Power' Made Him Want to Create Heavy Music - Blabbermouth",
+              "url": "https://blabbermouth.net/news/korns-jonathan-davis-says-panteras-vulgar-display-of-power-made-him-want-to-create-heavy-music"
+            },
+            {
+              "label": "Jonathan Davis - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Jonathan_Davis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l961",
+      "source": "korn",
+      "target": "faithnomore",
+      "reasons": [
+        {
+          "id": "r996",
+          "type": "influence",
+          "text": "Korn's members have cited Faith No More's The Real Thing as formative, and Jonathan Davis said it showed that heavy music didn't have to be \"metal\".",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Korn - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Korn"
+            },
+            {
+              "label": "Why I love Faith No More's The Real Thing, by Korn's Brian 'Head' Welch - Louder",
+              "url": "https://www.loudersound.com/features/korn-brian-head-welch-faith-no-more-real-thing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l962",
+      "source": "jonathandavis",
+      "target": "mikepatton",
+      "reasons": [
+        {
+          "id": "r997",
+          "type": "influence",
+          "text": "Cited Mike Patton's Faith No More and Mr. Bungle as major influences on his vocal style.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Jonathan Davis - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Jonathan_Davis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l963",
+      "source": "faithnomore",
+      "target": "mikepatton",
+      "reasons": [
+        {
+          "id": "r998",
+          "type": "member",
+          "text": "Joined as singer in 1988, replacing Chuck Mosley, and fronted the band until its 1998 split and again after its 2009 reunion.",
+          "year": "1988-1998, 2009-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Faith No More - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Faith_No_More"
+            },
+            {
+              "label": "The Real Thing (Faith No More album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Real_Thing_(Faith_No_More_album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l964",
+      "source": "faithnomore",
+      "target": "mikebordin",
+      "reasons": [
+        {
+          "id": "r999",
+          "type": "member",
+          "text": "Founding drummer and the band's only drummer through its 1998 breakup and the 2009 reunion.",
+          "year": "1983-1998, 2009-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mike Bordin - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mike_Bordin"
+            },
+            {
+              "label": "Faith No More - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Faith_No_More"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l965",
+      "source": "faithnomore",
+      "target": "blacksabbath",
+      "reasons": [
+        {
+          "id": "r1000",
+          "type": "influence",
+          "text": "Recorded a cover of Black Sabbath's \"War Pigs\" as a bonus track on The Real Thing and kept it in their live set.",
+          "directed": true,
+          "year": "1989",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Real Thing (Faith No More album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Real_Thing_(Faith_No_More_album)"
+            },
+            {
+              "label": "See Faith No More Play Raucous \"War Pigs\" With Ozzy and James Hetfield in 1990 - Revolver",
+              "url": "https://www.revolvermag.com/music/see-faith-no-more-play-raucous-war-pigs-ozzy-and-james-hetfield-1990/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l966",
+      "source": "faithnomore",
+      "target": "ozzyosbourne",
+      "reasons": [
+        {
+          "id": "r1001",
+          "type": "collaboration",
+          "text": "Ozzy Osbourne joined the band on stage to sing \"War Pigs\" at RIP magazine's anniversary party at the Hollywood Palladium.",
+          "year": "1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "See Faith No More Play Raucous \"War Pigs\" With Ozzy and James Hetfield in 1990 - Revolver",
+              "url": "https://www.revolvermag.com/music/see-faith-no-more-play-raucous-war-pigs-ozzy-and-james-hetfield-1990/"
+            },
+            {
+              "label": "Faith No More's Mike Bordin Recalls Encouraging First Meeting With Ozzy Osbourne - Loudwire",
+              "url": "https://loudwire.com/faith-no-more-mike-bordin-first-meeting-ozzy-osbourne/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l967",
+      "source": "faithnomore",
+      "target": "metallica",
+      "reasons": [
+        {
+          "id": "r1002",
+          "type": "collaboration",
+          "text": "James Hetfield joined Faith No More and Ozzy Osbourne on guitar for \"War Pigs\" at RIP magazine's anniversary party at the Hollywood Palladium.",
+          "year": "1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "See Faith No More Play Raucous \"War Pigs\" With Ozzy and James Hetfield in 1990 - Revolver",
+              "url": "https://www.revolvermag.com/music/see-faith-no-more-play-raucous-war-pigs-ozzy-and-james-hetfield-1990/"
+            },
+            {
+              "label": "Faith No More's Mike Bordin Recalls Encouraging First Meeting With Ozzy Osbourne - Loudwire",
+              "url": "https://loudwire.com/faith-no-more-mike-bordin-first-meeting-ozzy-osbourne/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l968",
+      "source": "mikebordin",
+      "target": "ozzyosbourne",
+      "reasons": [
+        {
+          "id": "r1003",
+          "type": "member",
+          "text": "Drummer in Ozzy Osbourne's band, playing on Down to Earth (2001) and Black Rain (2007).",
+          "year": "1996-2010",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Faith No More's Mike Bordin Recalls Encouraging First Meeting With Ozzy Osbourne - Loudwire",
+              "url": "https://loudwire.com/faith-no-more-mike-bordin-first-meeting-ozzy-osbourne/"
+            },
+            {
+              "label": "Mike Bordin explains how Black Sabbath saved his life - Rock and Roll Garage",
+              "url": "https://rockandrollgarage.com/mike-bordin-explains-how-black-sabbath-saved-his-life/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l969",
+      "source": "davelombardo",
+      "target": "mikepatton",
+      "reasons": [
+        {
+          "id": "r1004",
+          "type": "member",
+          "text": "Joined Patton's experimental metal group Fantômas as drummer at the recommendation of Sepultura's Igor Cavalera.",
+          "year": "1998-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Fantômas (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fant%C3%B4mas_(band)"
             }
           ]
         }
