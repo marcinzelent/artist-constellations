@@ -7254,6 +7254,59 @@
         "london"
       ],
       "aliases": []
+    },
+    {
+      "id": "duster",
+      "name": "Duster",
+      "kind": "band",
+      "scene": "us-alt",
+      "note": "San Jose slowcore and space-rock trio behind the cult 1998 album Stratosphere.",
+      "tags": [
+        "slowcore",
+        "space-rock",
+        "lo-fi",
+        "indie-rock"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "helvetia",
+      "name": "Helvetia",
+      "kind": "band",
+      "scene": "us-alt",
+      "note": "Seattle indie rock band led by Duster's Jason Albertini, formed in 2005.",
+      "tags": [
+        "indie-rock",
+        "lo-fi",
+        "seattle"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "uprecords",
+      "name": "Up Records",
+      "kind": "label",
+      "scene": "us-alt",
+      "note": "Seattle-based independent label whose early roster included Modest Mouse, Built to Spill and Duster.",
+      "tags": [
+        "indie-rock",
+        "independent",
+        "pacific-northwest"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "modestmouse",
+      "name": "Modest Mouse",
+      "kind": "band",
+      "scene": "us-alt",
+      "note": "American indie rock band led by Isaac Brock, whose 1990s albums on Up Records became cornerstones of US alternative rock.",
+      "tags": [
+        "indie-rock",
+        "alternative-rock",
+        "washington"
+      ],
+      "aliases": []
     }
   ],
   "links": [
@@ -32528,6 +32581,86 @@
             {
               "label": "Jockstrap (band) - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Jockstrap_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "duster",
+      "target": "uprecords",
+      "reasons": [
+        {
+          "id": "r1200",
+          "type": "label",
+          "text": "Released Transmission, Flux (1997), Stratosphere (1998), 1975 (1999) and Contemporary Movement (2000) on Up Records",
+          "year": "1997-2000",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Duster (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Duster_(band)"
+            },
+            {
+              "label": "Up Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Up_Records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "duster",
+      "target": "helvetia",
+      "reasons": [
+        {
+          "id": "r1201",
+          "type": "member",
+          "text": "Duster's Jason Albertini formed Helvetia in Seattle in 2005 after Duster's first split and leads the band",
+          "year": "2005-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Helvetia (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Helvetia_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "uprecords",
+      "target": "modestmouse",
+      "reasons": [
+        {
+          "id": "r1202",
+          "type": "label",
+          "text": "Released Modest Mouse's early albums This Is a Long Drive for Someone with Nothing to Think About (1996) and The Lonesome Crowded West (1997)",
+          "year": "1996-1997",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Up Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Up_Records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "modestmouse",
+      "target": "johnnymarr",
+      "reasons": [
+        {
+          "id": "r1203",
+          "type": "member",
+          "text": "Johnny Marr joined Modest Mouse in 2006, played on We Were Dead Before the Ship Even Sank and toured with the band through 2006-07",
+          "year": "2006-2007",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Johnny Marr - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Johnny_Marr"
             }
           ]
         }
