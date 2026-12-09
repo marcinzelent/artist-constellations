@@ -86,6 +86,38 @@
       [
         "devo",
         "peter"
+      ],
+      [
+        "motherlovebone",
+        "templeofthedog"
+      ],
+      [
+        "theclash",
+        "pil"
+      ],
+      [
+        "screamingtrees",
+        "kyuss"
+      ],
+      [
+        "dalecrover",
+        "grohl"
+      ],
+      [
+        "marcbolan",
+        "michaeljackson"
+      ],
+      [
+        "bryanferry",
+        "nico"
+      ],
+      [
+        "lush",
+        "garynuman"
+      ],
+      [
+        "warrenellis",
+        "burroughs"
       ]
     ]
   },
@@ -3954,6 +3986,7 @@
       "id": "theslits",
       "name": "The Slits",
       "kind": "band",
+      "note": "London punk band formed in 1976 whose 1979 debut Cut and 1981 follow-up Return of the Giant Slits mixed punk with dub and reggae.",
       "scene": "post-punk-wave"
     },
     {
@@ -4793,7 +4826,7 @@
       "id": "juleecruise",
       "name": "Julee Cruise",
       "kind": "person",
-      "scene": "post-punk-wave"
+      "scene": "lit-film"
     },
     {
       "id": "paulgordon",
@@ -7377,6 +7410,271 @@
       "aliases": [
         "James Graham Ballard",
         "JG Ballard"
+      ]
+    },
+    {
+      "id": "badseeds",
+      "name": "Nick Cave and the Bad Seeds",
+      "kind": "band",
+      "note": "Band formed in Melbourne in 1983 by Nick Cave with Mick Harvey and Blixa Bargeld after The Birthday Party.",
+      "scene": "post-punk",
+      "tags": [
+        "post-punk",
+        "art-rock",
+        "australia"
+      ],
+      "aliases": [
+        "The Bad Seeds",
+        "Bad Seeds"
+      ]
+    },
+    {
+      "id": "mickharvey",
+      "name": "Mick Harvey",
+      "kind": "person",
+      "note": "Australian multi-instrumentalist, co-founder of The Birthday Party and Nick Cave and the Bad Seeds.",
+      "scene": "post-punk",
+      "tags": [
+        "post-punk",
+        "guitar",
+        "australia"
+      ]
+    },
+    {
+      "id": "warrenellis",
+      "name": "Warren Ellis",
+      "kind": "person",
+      "note": "Australian violinist of Dirty Three and a Bad Seed since 1994, later Nick Cave's film-scoring partner.",
+      "scene": "post-punk",
+      "tags": [
+        "violin",
+        "film-score",
+        "australia"
+      ]
+    },
+    {
+      "id": "derekjarman",
+      "name": "Derek Jarman",
+      "kind": "person",
+      "note": "English filmmaker, artist and activist whose features include Jubilee and The Angelic Conversation.",
+      "scene": "lit-film",
+      "tags": [
+        "film",
+        "uk"
+      ]
+    },
+    {
+      "id": "davidcronenberg",
+      "name": "David Cronenberg",
+      "kind": "person",
+      "note": "Canadian filmmaker of Videodrome, The Fly and Naked Lunch.",
+      "scene": "lit-film",
+      "tags": [
+        "film",
+        "canada"
+      ]
+    },
+    {
+      "id": "trex",
+      "name": "T. Rex",
+      "kind": "band",
+      "note": "Marc Bolan's band, whose 1971 album Electric Warrior and singles Get It On and Jeepster made him the first glam rock star.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "glam-rock",
+        "uk"
+      ],
+      "aliases": [
+        "Tyrannosaurus Rex",
+        "T Rex"
+      ]
+    },
+    {
+      "id": "marcbolan",
+      "name": "Marc Bolan",
+      "kind": "person",
+      "note": "Singer, guitarist and songwriter of T. Rex, the act that set off British glam rock in 1970-71.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "glam-rock",
+        "guitar",
+        "uk"
+      ],
+      "aliases": [
+        "Mark Feld"
+      ]
+    },
+    {
+      "id": "tonyvisconti",
+      "name": "Tony Visconti",
+      "kind": "person",
+      "note": "New York-born producer behind classic albums by David Bowie, T. Rex and later Morrissey.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "production",
+        "glam-rock"
+      ]
+    },
+    {
+      "id": "roxymusic",
+      "name": "Roxy Music",
+      "kind": "band",
+      "note": "Art-rock band formed in London in 1971 around Bryan Ferry, Brian Eno and Phil Manzanera, later a model for glam and new wave.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "art-rock",
+        "glam-rock",
+        "uk"
+      ]
+    },
+    {
+      "id": "bryanferry",
+      "name": "Bryan Ferry",
+      "kind": "person",
+      "note": "Singer, songwriter and frontman of Roxy Music, later a solo artist.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "art-rock",
+        "vocals",
+        "uk"
+      ]
+    },
+    {
+      "id": "newyorkdolls",
+      "name": "New York Dolls",
+      "kind": "band",
+      "note": "New York band formed in 1971 whose 1973 debut album and androgynous look prefigured punk.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "proto-punk",
+        "glam-rock",
+        "new-york"
+      ]
+    },
+    {
+      "id": "lush",
+      "name": "Lush",
+      "kind": "band",
+      "note": "London band formed in 1987, signed to 4AD, whose Spooky and Split records made them central to shoegaze.",
+      "scene": "shoegaze",
+      "tags": [
+        "shoegaze",
+        "dream-pop",
+        "4ad"
+      ]
+    },
+    {
+      "id": "jesusandmarychain",
+      "name": "The Jesus and Mary Chain",
+      "kind": "band",
+      "note": "East Kilbride band of brothers Jim and William Reid, whose 1985 debut Psychocandy set noise against pop melody.",
+      "scene": "shoegaze",
+      "tags": [
+        "noise-pop",
+        "shoegaze",
+        "scotland"
+      ]
+    },
+    {
+      "id": "theclash",
+      "name": "The Clash",
+      "kind": "band",
+      "note": "London punk band formed in 1976 whose London Calling and Sandinista! widened punk with reggae, dub and politics.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "punk",
+        "post-punk",
+        "uk"
+      ],
+      "aliases": [
+        "Clash"
+      ]
+    },
+    {
+      "id": "sexpistols",
+      "name": "Sex Pistols",
+      "kind": "band",
+      "note": "London punk band whose 1976 singles and lone album Never Mind the Bollocks set off the British punk explosion.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "punk",
+        "uk"
+      ],
+      "aliases": [
+        "The Sex Pistols"
+      ]
+    },
+    {
+      "id": "motherlovebone",
+      "name": "Mother Love Bone",
+      "kind": "band",
+      "note": "Seattle band formed in 1988 by ex-Green River members Jeff Ament and Stone Gossard with singer Andrew Wood, whose death ended it days before its debut album.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge",
+        "seattle"
+      ]
+    },
+    {
+      "id": "melvins",
+      "name": "Melvins",
+      "kind": "band",
+      "note": "Washington sludge-metal band formed in 1983 whose slow, heavy riffs made them an early model for grunge.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "sludge-metal",
+        "grunge",
+        "washington"
+      ],
+      "aliases": [
+        "The Melvins"
+      ]
+    },
+    {
+      "id": "screamingtrees",
+      "name": "Screaming Trees",
+      "kind": "band",
+      "note": "Ellensburg, Washington band formed in 1984 around singer Mark Lanegan and the Conner brothers, later an SST and Sub Pop act.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge",
+        "washington"
+      ]
+    },
+    {
+      "id": "mudhoney",
+      "name": "Mudhoney",
+      "kind": "band",
+      "note": "Seattle band formed in 1988 by Mark Arm and Steve Turner after Green River split, whose Sub Pop single Touch Me I'm Sick defined the early grunge sound.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "grunge",
+        "seattle",
+        "sub-pop"
+      ]
+    },
+    {
+      "id": "dalecrover",
+      "name": "Dale Crover",
+      "kind": "person",
+      "note": "Melvins drummer since 1984 and a brief early drummer for Nirvana.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "drums",
+        "grunge",
+        "washington"
+      ]
+    },
+    {
+      "id": "boards",
+      "name": "Boards of Canada",
+      "kind": "band",
+      "note": "Scottish duo of brothers Mike Sandison and Marcus Eoin, whose tape-worn electronica appeared on Skam and Warp.",
+      "scene": "uk-idm",
+      "tags": [
+        "idm",
+        "electronic",
+        "scotland"
       ]
     }
   ],
@@ -33226,6 +33524,24 @@
               "url": "https://en.wikipedia.org/wiki/The_Atrocity_Exhibition"
             }
           ]
+        },
+        {
+          "id": "r1281",
+          "type": "influence",
+          "text": "Numan has said 'Down in the Park' and the Replicas album drew heavily on Ballard, alongside Philip K. Dick",
+          "year": "1979",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Down in the Park - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Down_in_the_Park"
+            },
+            {
+              "label": "What pop music tells us about JG Ballard - BBC News",
+              "url": "http://news.bbc.co.uk/2/hi/uk_news/magazine/8008277.stm"
+            }
+          ]
         }
       ]
     },
@@ -33245,6 +33561,1315 @@
             {
               "label": "Iggy Pop - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Iggy_Pop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1187",
+      "source": "theclash",
+      "target": "theslits",
+      "reasons": [
+        {
+          "id": "r1227",
+          "type": "touring",
+          "text": "The Slits supported the Clash on their 1977 White Riot tour and again on the Sort It Out tour in late 1978",
+          "year": "1977, 1978",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Slits - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Slits"
+            },
+            {
+              "label": "The Clash - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Clash"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1188",
+      "source": "theclash",
+      "target": "sexpistols",
+      "reasons": [
+        {
+          "id": "r1228",
+          "type": "influence",
+          "text": "Mick Jones and Joe Strummer formed the Clash after seeing the Sex Pistols, Strummer saying their first show made his own band 'yesterday's papers'",
+          "year": "1976",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "The Clash - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Clash"
+            },
+            {
+              "label": "The birth of The Clash - The Independent",
+              "url": "https://www.the-independent.com/arts-entertainment/music/features/the-birth-of-the-clash-956305.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1189",
+      "source": "keithlevene",
+      "target": "theclash",
+      "reasons": [
+        {
+          "id": "r1229",
+          "type": "member",
+          "text": "Guitarist in the Clash's first lineup, playing their debut gig supporting the Sex Pistols on 4 July 1976 before leaving that September",
+          "year": "1976",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Clash - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Clash"
+            },
+            {
+              "label": "Keith Levene, the Clash and Public Image Ltd guitarist, dies at 65 - Pitchfork",
+              "url": "https://pitchfork.com/news/keith-levene-the-clash-and-public-image-ltd-guitarist-dies-at-65/"
+            }
+          ]
+        },
+        {
+          "id": "r1230",
+          "type": "collaboration",
+          "text": "Co-wrote 'What's My Name' with Joe Strummer and Mick Jones, released on the Clash's 1977 debut album",
+          "year": "1977",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Clash (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Clash_(album)"
+            },
+            {
+              "label": "Keith Levene, the Clash and Public Image Ltd guitarist, dies at 65 - Pitchfork",
+              "url": "https://pitchfork.com/news/keith-levene-the-clash-and-public-image-ltd-guitarist-dies-at-65/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1190",
+      "source": "sidvicious",
+      "target": "sexpistols",
+      "reasons": [
+        {
+          "id": "r1231",
+          "type": "member",
+          "text": "Bassist of the Sex Pistols from early 1977 until the band broke up in 1978",
+          "year": "1977-1978",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Sid Vicious - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sid_Vicious"
+            },
+            {
+              "label": "Sex Pistols - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sex_Pistols"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1191",
+      "source": "johnlydon",
+      "target": "sexpistols",
+      "reasons": [
+        {
+          "id": "r1232",
+          "type": "member",
+          "text": "Lead singer of the Sex Pistols as Johnny Rotten from 1975 until the band's break-up in 1978",
+          "year": "1975-1978",
+          "verified": true,
+          "sources": [
+            {
+              "label": "John Lydon - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/John_Lydon"
+            },
+            {
+              "label": "Sex Pistols - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sex_Pistols"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1192",
+      "source": "motherlovebone",
+      "target": "greenriver",
+      "reasons": [
+        {
+          "id": "r1233",
+          "type": "collaboration",
+          "text": "Formed in 1988 by former Green River members Jeff Ament, Stone Gossard and Bruce Fairweather with singer Andrew Wood",
+          "year": "1988",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mother Love Bone - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mother_Love_Bone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1193",
+      "source": "motherlovebone",
+      "target": "jeffament",
+      "reasons": [
+        {
+          "id": "r1234",
+          "type": "member",
+          "text": "Bassist and co-founder of Mother Love Bone in 1988, who formed Pearl Jam after Andrew Wood's death",
+          "year": "1988-1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mother Love Bone - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mother_Love_Bone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1194",
+      "source": "motherlovebone",
+      "target": "stonegossard",
+      "reasons": [
+        {
+          "id": "r1235",
+          "type": "member",
+          "text": "Guitarist and co-founder of Mother Love Bone in 1988, who formed Pearl Jam after Andrew Wood's death",
+          "year": "1988-1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mother Love Bone - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mother_Love_Bone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1195",
+      "source": "motherlovebone",
+      "target": "andrewwood",
+      "reasons": [
+        {
+          "id": "r1236",
+          "type": "member",
+          "text": "Singer of Mother Love Bone, whose death in March 1990 just before the release of Apple ended the band",
+          "year": "1988-1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mother Love Bone - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mother_Love_Bone"
+            }
+          ]
+        },
+        {
+          "id": "r1237",
+          "type": "collaboration",
+          "text": "Sang with Gossard and Ament in their previous cover band Lords of the Wasteland, from which Mother Love Bone grew in 1987",
+          "year": "1987",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mother Love Bone - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mother_Love_Bone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1196",
+      "source": "motherlovebone",
+      "target": "brucefairweather",
+      "reasons": [
+        {
+          "id": "r1238",
+          "type": "member",
+          "text": "Guitarist who joined Mother Love Bone in early 1988, also arriving from Green River",
+          "year": "1988-1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mother Love Bone - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mother_Love_Bone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1197",
+      "source": "mudhoney",
+      "target": "greenriver",
+      "reasons": [
+        {
+          "id": "r1239",
+          "type": "collaboration",
+          "text": "Formed in January 1988 by Green River's Mark Arm and Steve Turner, weeks after that band's break-up",
+          "year": "1988",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mudhoney - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mudhoney"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1198",
+      "source": "mudhoney",
+      "target": "markarm",
+      "reasons": [
+        {
+          "id": "r1240",
+          "type": "member",
+          "text": "Singer and rhythm guitarist who co-founded Mudhoney in 1988 after Green River",
+          "year": "1988",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mudhoney - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mudhoney"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1199",
+      "source": "mudhoney",
+      "target": "steveturner",
+      "reasons": [
+        {
+          "id": "r1241",
+          "type": "member",
+          "text": "Lead guitarist who co-founded Mudhoney with Mark Arm in 1988",
+          "year": "1988",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mudhoney - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mudhoney"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1200",
+      "source": "mudhoney",
+      "target": "subpop",
+      "reasons": [
+        {
+          "id": "r1242",
+          "type": "label",
+          "text": "Released Mudhoney's debut single 'Touch Me I'm Sick' and the Superfuzz Bigmuff EP, both on Sub Pop in 1988",
+          "year": "1988",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mudhoney - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mudhoney"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1201",
+      "source": "screamingtrees",
+      "target": "marklanegan",
+      "reasons": [
+        {
+          "id": "r1243",
+          "type": "member",
+          "text": "Singer and co-founder of Screaming Trees in 1984, with the band until it broke up in 2000",
+          "year": "1984-2000",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Screaming Trees - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Screaming_Trees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1202",
+      "source": "screamingtrees",
+      "target": "barrettmartin",
+      "reasons": [
+        {
+          "id": "r1244",
+          "type": "member",
+          "text": "Drummer of Screaming Trees from 1991, playing on Sweet Oblivion and Dust",
+          "year": "1991-2000",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Screaming Trees - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Screaming_Trees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1203",
+      "source": "screamingtrees",
+      "target": "sst",
+      "reasons": [
+        {
+          "id": "r1245",
+          "type": "label",
+          "text": "Signed to SST Records after Greg Ginn heard the band's demo, releasing Even If and Especially When in 1987",
+          "year": "1987-1989",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Screaming Trees - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Screaming_Trees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1204",
+      "source": "screamingtrees",
+      "target": "subpop",
+      "reasons": [
+        {
+          "id": "r1246",
+          "type": "label",
+          "text": "Released the Change Has Come EP in December 1989 while the band was briefly on the Sub Pop roster",
+          "year": "1989",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Screaming Trees - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Screaming_Trees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1205",
+      "source": "screamingtrees",
+      "target": "chriscornell",
+      "reasons": [
+        {
+          "id": "r1247",
+          "type": "production",
+          "text": "Co-produced Screaming Trees' 1991 major-label debut Uncle Anesthesia with Terry Date",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Screaming Trees - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Screaming_Trees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1206",
+      "source": "screamingtrees",
+      "target": "qotsa",
+      "reasons": [
+        {
+          "id": "r1248",
+          "type": "touring",
+          "text": "Queens of the Stone Age's Josh Homme played rhythm guitar with Screaming Trees on tour from 1996 to 1998",
+          "year": "1996-1998",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Screaming Trees - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Screaming_Trees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1207",
+      "source": "melvins",
+      "target": "dalecrover",
+      "reasons": [
+        {
+          "id": "r1249",
+          "type": "member",
+          "text": "Drummer since 1984 and, with Buzz Osborne, one of the band's only constant members",
+          "year": "1984",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Melvins - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Melvins"
+            },
+            {
+              "label": "Dale Crover - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dale_Crover"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1208",
+      "source": "cobain",
+      "target": "melvins",
+      "reasons": [
+        {
+          "id": "r1250",
+          "type": "influence",
+          "text": "Cobain watched hundreds of Melvins rehearsals and roadied for them, saying he and Krist Novoselic 'learned almost everything from them'",
+          "year": "1980s",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Kurt Cobain - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kurt_Cobain"
+            },
+            {
+              "label": "Cult heroes: Melvins, the dadaist rock outsiders who changed everything - The Guardian",
+              "url": "https://www.theguardian.com/music/musicblog/2015/nov/17/cult-heroes-melvins-buzz-osborne-kurt-cobain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1209",
+      "source": "nirvana",
+      "target": "melvins",
+      "reasons": [
+        {
+          "id": "r1251",
+          "type": "production",
+          "text": "Kurt Cobain co-produced the Melvins' 1993 album Houdini, though he was removed from the sessions before it was finished",
+          "year": "1993",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Cult heroes: Melvins, the dadaist rock outsiders who changed everything - The Guardian",
+              "url": "https://www.theguardian.com/music/musicblog/2015/nov/17/cult-heroes-melvins-buzz-osborne-kurt-cobain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1210",
+      "source": "dalecrover",
+      "target": "nirvana",
+      "reasons": [
+        {
+          "id": "r1252",
+          "type": "member",
+          "text": "Drummed on Nirvana's ten-song demo of 23 January 1988 at Reciprocal Recording, three of whose takes were used on Bleach",
+          "year": "1988",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Dale Crover - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dale_Crover"
+            },
+            {
+              "label": "Bleach (Nirvana album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bleach_(Nirvana_album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1211",
+      "source": "melvins",
+      "target": "mudhoney",
+      "reasons": [
+        {
+          "id": "r1253",
+          "type": "collaboration",
+          "text": "Matt Lukin left the Melvins in 1988 and became Mudhoney's original bassist",
+          "year": "1988",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Melvins - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Melvins"
+            },
+            {
+              "label": "Mudhoney - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mudhoney"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1212",
+      "source": "trex",
+      "target": "marcbolan",
+      "reasons": [
+        {
+          "id": "r1254",
+          "type": "member",
+          "text": "Singer, guitarist and songwriter of T. Rex from its Tyrannosaurus Rex folk days to its glam hits",
+          "year": "1967-1977",
+          "verified": true,
+          "sources": [
+            {
+              "label": "T. Rex (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/T._Rex_(band)"
+            },
+            {
+              "label": "Marc Bolan - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marc_Bolan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1213",
+      "source": "trex",
+      "target": "tonyvisconti",
+      "reasons": [
+        {
+          "id": "r1255",
+          "type": "production",
+          "text": "Produced the band's breakthrough albums Electric Warrior (1971) and The Slider (1972)",
+          "year": "1971-1972",
+          "verified": true,
+          "sources": [
+            {
+              "label": "10 famous albums produced by Tony Visconti - Radio X",
+              "url": "https://www.radiox.co.uk/features/x-lists/10-notable-albums-produced-by-tony-visconti/"
+            },
+            {
+              "label": "T. Rex (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/T._Rex_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1214",
+      "source": "marcbolan",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r1256",
+          "type": "collaboration",
+          "text": "Played the guitar solo on Bowie's 1970 single 'The Prettiest Star', the pair's only properly released studio collaboration",
+          "year": "1970",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Prettiest Star - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Prettiest_Star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1215",
+      "source": "tonyvisconti",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r1257",
+          "type": "production",
+          "text": "Produced Bowie's albums from Space Oddity (1969) through the Berlin trilogy and on to Blackstar (2016)",
+          "year": "1969-2016",
+          "verified": true,
+          "sources": [
+            {
+              "label": "10 famous albums produced by Tony Visconti - Radio X",
+              "url": "https://www.radiox.co.uk/features/x-lists/10-notable-albums-produced-by-tony-visconti/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1216",
+      "source": "tonyvisconti",
+      "target": "morrissey",
+      "reasons": [
+        {
+          "id": "r1258",
+          "type": "production",
+          "text": "Produced Morrissey's 2006 album Ringleader of the Tormentors, recorded in Rome",
+          "year": "2006",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Ringleader of the Tormentors - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Ringleader_of_the_Tormentors"
+            },
+            {
+              "label": "10 famous albums produced by Tony Visconti - Radio X",
+              "url": "https://www.radiox.co.uk/features/x-lists/10-notable-albums-produced-by-tony-visconti/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1217",
+      "source": "roxymusic",
+      "target": "bryanferry",
+      "reasons": [
+        {
+          "id": "r1259",
+          "type": "member",
+          "text": "Singer, principal songwriter and frontman who co-founded Roxy Music in 1971",
+          "year": "1971-1983, 2001-2011",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Roxy Music - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Roxy_Music"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1218",
+      "source": "roxymusic",
+      "target": "brianeno",
+      "reasons": [
+        {
+          "id": "r1260",
+          "type": "member",
+          "text": "Synthesizer and treatments player on Roxy Music's first two albums, leaving after For Your Pleasure in 1973",
+          "year": "1971-1973",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Roxy Music - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Roxy_Music"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1219",
+      "source": "roxymusic",
+      "target": "manzanera",
+      "reasons": [
+        {
+          "id": "r1261",
+          "type": "member",
+          "text": "Guitarist of Roxy Music from 1972, later co-writing material on Stranded and Country Life",
+          "year": "1972-1983, 2001-2011",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Roxy Music - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Roxy_Music"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1220",
+      "source": "newyorkdolls",
+      "target": "morrissey",
+      "reasons": [
+        {
+          "id": "r1262",
+          "type": "collaboration",
+          "text": "Morrissey, president of the band's British fan club, curated their 2004 reunion at Meltdown festival for the three surviving members",
+          "year": "2004",
+          "verified": true,
+          "sources": [
+            {
+              "label": "New York Dolls - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/New_York_Dolls"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1221",
+      "source": "bryanferry",
+      "target": "thevelvetunderground",
+      "reasons": [
+        {
+          "id": "r1263",
+          "type": "influence",
+          "text": "Covered the Velvet Underground's 'What Goes On' as a single from his 1978 solo album The Bride Stripped Bare",
+          "year": "1978",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "The Bride Stripped Bare (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Bride_Stripped_Bare_(album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1222",
+      "source": "newyorkdolls",
+      "target": "jesusandmarychain",
+      "reasons": [
+        {
+          "id": "r1264",
+          "type": "influence",
+          "text": "The Reid brothers named the New York Dolls among the Jesus and Mary Chain's early influences",
+          "year": "1983-1984",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "The Jesus and Mary Chain - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Jesus_and_Mary_Chain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1223",
+      "source": "lush",
+      "target": "coct",
+      "reasons": [
+        {
+          "id": "r1265",
+          "type": "influence",
+          "text": "Lush cited Cocteau Twins among the influences behind the band's earliest sound",
+          "year": "1987",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Lush (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Lush_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1224",
+      "source": "badseeds",
+      "target": "cave",
+      "reasons": [
+        {
+          "id": "r1266",
+          "type": "member",
+          "text": "Singer, songwriter and co-founder of the Bad Seeds in 1983 after The Birthday Party",
+          "year": "1983-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Nick Cave and the Bad Seeds - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nick_Cave_and_the_Bad_Seeds"
+            },
+            {
+              "label": "List of Nick Cave and the Bad Seeds members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Nick_Cave_and_the_Bad_Seeds_members"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1225",
+      "source": "badseeds",
+      "target": "mickharvey",
+      "reasons": [
+        {
+          "id": "r1267",
+          "type": "member",
+          "text": "Multi-instrumentalist and co-founder of the Bad Seeds in 1983, a member until 2009",
+          "year": "1983-2009",
+          "verified": true,
+          "sources": [
+            {
+              "label": "List of Nick Cave and the Bad Seeds members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Nick_Cave_and_the_Bad_Seeds_members"
+            },
+            {
+              "label": "Mick Harvey - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mick_Harvey"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1226",
+      "source": "badseeds",
+      "target": "warrenellis",
+      "reasons": [
+        {
+          "id": "r1268",
+          "type": "member",
+          "text": "Violinist who joined the Bad Seeds in 1994 after playing strings on Let Love In",
+          "year": "1994-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Warren Ellis (musician) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Warren_Ellis_(musician)"
+            },
+            {
+              "label": "List of Nick Cave and the Bad Seeds members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Nick_Cave_and_the_Bad_Seeds_members"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1227",
+      "source": "badseeds",
+      "target": "barryadamson",
+      "reasons": [
+        {
+          "id": "r1269",
+          "type": "member",
+          "text": "Bassist in the band's original 1983 lineup through Your Funeral... My Trial, returning for Push the Sky Away in 2013",
+          "year": "1983-1986, 2013-2015",
+          "verified": true,
+          "sources": [
+            {
+              "label": "List of Nick Cave and the Bad Seeds members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Nick_Cave_and_the_Bad_Seeds_members"
+            },
+            {
+              "label": "Nick Cave and the Bad Seeds - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nick_Cave_and_the_Bad_Seeds"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1228",
+      "source": "badseeds",
+      "target": "blixabargeld",
+      "reasons": [
+        {
+          "id": "r1270",
+          "type": "member",
+          "text": "Guitarist and vocalist of the Bad Seeds from their formation until 2003",
+          "year": "1983-2003",
+          "verified": true,
+          "sources": [
+            {
+              "label": "List of Nick Cave and the Bad Seeds members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Nick_Cave_and_the_Bad_Seeds_members"
+            },
+            {
+              "label": "Nick Cave and the Bad Seeds - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nick_Cave_and_the_Bad_Seeds"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1229",
+      "source": "mickharvey",
+      "target": "cave",
+      "reasons": [
+        {
+          "id": "r1271",
+          "type": "collaboration",
+          "text": "Co-founded the Bad Seeds with Nick Cave in 1983 and stayed until 2009, after playing with him in The Birthday Party",
+          "year": "1983-2009",
+          "verified": true,
+          "sources": [
+            {
+              "label": "List of Nick Cave and the Bad Seeds members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Nick_Cave_and_the_Bad_Seeds_members"
+            },
+            {
+              "label": "Mick Harvey - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mick_Harvey"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1230",
+      "source": "warrenellis",
+      "target": "cave",
+      "reasons": [
+        {
+          "id": "r1272",
+          "type": "collaboration",
+          "text": "Co-composed film scores with Nick Cave, beginning with The Proposition in 2005",
+          "year": "2005",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Warren Ellis (musician) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Warren_Ellis_(musician)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1231",
+      "source": "mickharvey",
+      "target": "birthday",
+      "reasons": [
+        {
+          "id": "r1273",
+          "type": "member",
+          "text": "Drummer and guitarist of The Birthday Party, then co-founder of the Bad Seeds with Nick Cave",
+          "year": "1978-1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mick Harvey - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mick_Harvey"
+            },
+            {
+              "label": "The Birthday Party (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Birthday_Party_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1232",
+      "source": "lush",
+      "target": "4ad",
+      "reasons": [
+        {
+          "id": "r1274",
+          "type": "label",
+          "text": "Signed to 4AD in 1989, releasing the Scar mini-album that year and Spooky in 1992",
+          "year": "1989-1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Lush (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Lush_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1233",
+      "source": "lush",
+      "target": "robinguthrie",
+      "reasons": [
+        {
+          "id": "r1275",
+          "type": "production",
+          "text": "Produced Lush's 1992 debut album Spooky, recorded at his September Sound studio",
+          "year": "1991-1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Spooky (Lush album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Spooky_(Lush_album)"
+            },
+            {
+              "label": "Spooky (2023 remaster) - 4AD",
+              "url": "https://shopusa.4ad.com/products/4ad0451-spooky-2023-remaster"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1234",
+      "source": "lush",
+      "target": "mbv",
+      "reasons": [
+        {
+          "id": "r1276",
+          "type": "influence",
+          "text": "Lush named My Bloody Valentine among the band's formative influences alongside Cocteau Twins and Siouxsie and the Banshees",
+          "year": "1987",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Lush (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Lush_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1235",
+      "source": "jesusandmarychain",
+      "target": "creation",
+      "reasons": [
+        {
+          "id": "r1277",
+          "type": "label",
+          "text": "Signed to Creation Records and released their first single 'Upside Down' there in 1984",
+          "year": "1984",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Jesus and Mary Chain - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Jesus_and_Mary_Chain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1236",
+      "source": "jesusandmarychain",
+      "target": "mbv",
+      "reasons": [
+        {
+          "id": "r1278",
+          "type": "touring",
+          "text": "Co-headlined the 1990 Rollercoaster tour with My Bloody Valentine, Dinosaur Jr. and Blur",
+          "year": "1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Jesus and Mary Chain - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Jesus_and_Mary_Chain"
+            },
+            {
+              "label": "Rollercoaster Tour - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Rollercoaster_Tour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1237",
+      "source": "jesusandmarychain",
+      "target": "subpop",
+      "reasons": [
+        {
+          "id": "r1279",
+          "type": "label",
+          "text": "Signed to Sub Pop in the US for the 1998 album Munki after leaving WEA",
+          "year": "1998",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Jesus and Mary Chain - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Jesus_and_Mary_Chain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1238",
+      "source": "thismortalcoil",
+      "target": "lynch",
+      "reasons": [
+        {
+          "id": "r1280",
+          "type": "influence",
+          "text": "Lynch prized This Mortal Coil's 'Song to the Siren' and, unable to afford it for Blue Velvet, had Badalamenti and Julee Cruise write 'Mysteries of Love' in its place",
+          "year": "1985-1986",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "David Lynch's music world, from Twin Peaks to Trent Reznor - NPR",
+              "url": "https://www.npr.org/2025/01/18/nx-s1-5262970/david-lynch-music-score-soundtrack-universe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1239",
+      "source": "derekjarman",
+      "target": "coil",
+      "reasons": [
+        {
+          "id": "r1282",
+          "type": "collaboration",
+          "text": "Commissioned Coil to score his 1985 film The Angelic Conversation, recorded largely improvised to picture",
+          "year": "1984-1985",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Angelic Conversation (film) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Angelic_Conversation_(film)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1240",
+      "source": "derekjarman",
+      "target": "ptv",
+      "reasons": [
+        {
+          "id": "r1283",
+          "type": "collaboration",
+          "text": "Genesis P-Orridge, of Psychic TV, scored Jarman's 1984 short Imagining October with Dave Ball",
+          "year": "1984",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Imagining October (Dir. Derek Jarman) O.S.T. - Cold Spring",
+              "url": "https://coldspring.bandcamp.com/album/imagining-october-dir-derek-jarman-o-s-t-csr300lp"
+            },
+            {
+              "label": "The Angelic Conversation (film) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Angelic_Conversation_(film)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1241",
+      "source": "juleecruise",
+      "target": "lynch",
+      "reasons": [
+        {
+          "id": "r1284",
+          "type": "collaboration",
+          "text": "Sang 'Mysteries of Love', written with Angelo Badalamenti for Blue Velvet after Lynch could not license This Mortal Coil's 'Song to the Siren'",
+          "year": "1986",
+          "verified": true,
+          "sources": [
+            {
+              "label": "David Lynch's music world, from Twin Peaks to Trent Reznor - NPR",
+              "url": "https://www.npr.org/2025/01/18/nx-s1-5262970/david-lynch-music-score-soundtrack-universe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1242",
+      "source": "davidcronenberg",
+      "target": "ballard",
+      "reasons": [
+        {
+          "id": "r1285",
+          "type": "collaboration",
+          "text": "Wrote, produced and directed the 1996 film Crash, adapted from Ballard's 1973 novel",
+          "year": "1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Crash (1996 film) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Crash_(1996_film)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1243",
+      "source": "davidcronenberg",
+      "target": "burroughs",
+      "reasons": [
+        {
+          "id": "r1286",
+          "type": "collaboration",
+          "text": "Wrote and directed the 1991 film Naked Lunch from Burroughs's novel and his life, with Burroughs's blessing",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Naked Lunch (film) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Naked_Lunch_(film)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1244",
+      "source": "boards",
+      "target": "autechre",
+      "reasons": [
+        {
+          "id": "r1287",
+          "type": "collaboration",
+          "text": "Sean Booth of Autechre passed the Twoism tape to Skam Records, and Boards of Canada later played a London show with Autechre in July 1996",
+          "year": "1995-1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Boards of Canada - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Boards_of_Canada"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1245",
+      "source": "boards",
+      "target": "warprecords",
+      "reasons": [
+        {
+          "id": "r1288",
+          "type": "label",
+          "text": "Warp jointly released Music Has the Right to Children with Skam in 1998 and issued Geogaddi in 2002",
+          "year": "1998-2002",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Boards of Canada - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Boards_of_Canada"
+            },
+            {
+              "label": "Warp Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Warp_Records"
             }
           ]
         }
