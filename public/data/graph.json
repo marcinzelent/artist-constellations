@@ -7175,6 +7175,41 @@
         "4ad"
       ],
       "aliases": []
+    },
+    {
+      "id": "kinggizzard",
+      "name": "King Gizzard & The Lizard Wizard",
+      "kind": "band",
+      "scene": "prog-art-rock",
+      "note": "Prolific Melbourne psychedelic rock group known for releasing albums in nearly every genre, from microtonal psych to thrash metal.",
+      "tags": [
+        "psychedelic-rock",
+        "garage-rock",
+        "australian",
+        "prolific"
+      ],
+      "aliases": [
+        "KGATLW",
+        "KGLW",
+        "Gizz",
+        "King Gizzard"
+      ]
+    },
+    {
+      "id": "blackmidi",
+      "name": "black midi",
+      "kind": "band",
+      "scene": "uk-experimental",
+      "note": "London experimental rock band formed in 2017 around frontman Geordie Greep, associated with the Brixton Windmill scene.",
+      "tags": [
+        "experimental-rock",
+        "math-rock",
+        "noise-rock",
+        "windmill"
+      ],
+      "aliases": [
+        "Black Midi"
+      ]
     }
   ],
   "links": [
@@ -32306,6 +32341,69 @@
             {
               "label": "New Long Leg - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/New_Long_Leg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "blackmidi",
+      "target": "kinggizzard",
+      "reasons": [
+        {
+          "id": "r1193",
+          "type": "influence",
+          "text": "Geordie Greep named King Gizzard & the Lizard Wizard a particular inspiration for black midi",
+          "year": "2023",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "black midi on Hellfire - Under the Radar",
+              "url": "https://www.undertheradarmag.com/interviews/black_midi_on_hellfire/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "kinggizzard",
+      "target": "metallica",
+      "reasons": [
+        {
+          "id": "r1194",
+          "type": "influence",
+          "text": "Stu Mackenzie cited Metallica among the influences on Infest the Rats' Nest",
+          "year": "2019",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Infest the Rats' Nest - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Infest_the_Rats'_Nest"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "blackmidi",
+      "target": "roughtrade",
+      "reasons": [
+        {
+          "id": "r1195",
+          "type": "label",
+          "text": "Signed to Rough Trade in 2019 and released Schlagenheim, Cavalcade and Hellfire on the label",
+          "year": "2019-2022",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Schlagenheim - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Schlagenheim"
+            },
+            {
+              "label": "Geordie Greep - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Geordie_Greep"
             }
           ]
         }
