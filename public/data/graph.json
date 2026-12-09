@@ -7066,6 +7066,51 @@
         "Madonna Louise Ciccone",
         "Queen of Pop"
       ]
+    },
+    {
+      "id": "bjork",
+      "name": "Björk",
+      "kind": "person",
+      "scene": "glam-art-rock",
+      "note": "Icelandic singer and songwriter who fronted the Sugarcubes before becoming one of the most acclaimed solo artists of her generation.",
+      "tags": [
+        "icelandic",
+        "art-pop",
+        "electronic"
+      ],
+      "aliases": [
+        "Björk Guðmundsdóttir",
+        "Bjork"
+      ]
+    },
+    {
+      "id": "sugarcubes",
+      "name": "The Sugarcubes",
+      "kind": "band",
+      "scene": "post-punk-wave",
+      "note": "Icelandic alternative rock band from Reykjavík whose 1988 debut Life's Too Good was the first Icelandic album with worldwide impact.",
+      "tags": [
+        "icelandic",
+        "alternative-rock",
+        "new-wave"
+      ],
+      "aliases": [
+        "Sykurmolarnir"
+      ]
+    },
+    {
+      "id": "808state",
+      "name": "808 State",
+      "kind": "band",
+      "scene": "uk-electronic",
+      "note": "Manchester electronic group whose acid-house tracks and the single Pacific State helped shape late-1980s UK dance music.",
+      "tags": [
+        "acid-house",
+        "techno",
+        "manchester",
+        "electronic"
+      ],
+      "aliases": []
     }
   ],
   "links": [
@@ -31830,6 +31875,166 @@
             {
               "label": "The Whitey Album - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/The_Whitey_Album"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "bjork",
+      "target": "sugarcubes",
+      "reasons": [
+        {
+          "id": "r1174",
+          "type": "member",
+          "text": "Björk was the band's lead singer and keyboardist from its formation in 1986 until it disbanded in 1992",
+          "year": "1986-1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Sugarcubes - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Sugarcubes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "bjork",
+      "target": "808state",
+      "reasons": [
+        {
+          "id": "r1175",
+          "type": "collaboration",
+          "text": "Sang and co-wrote \"Qmart\" and \"Ooops\" on 808 State's 1991 album ex:el",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "ex:el - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Ex:el"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "bjork",
+      "target": "madonna",
+      "reasons": [
+        {
+          "id": "r1176",
+          "type": "collaboration",
+          "text": "Wrote the lyrics to Madonna's single \"Bedtime Story\" after Madonna asked her to contribute a song to Bedtime Stories",
+          "year": "1994",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bedtime Stories (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bedtime_Stories_(album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "bjork",
+      "target": "hooper",
+      "reasons": [
+        {
+          "id": "r1177",
+          "type": "collaboration",
+          "text": "Co-wrote Madonna's 1994 single \"Bedtime Story\" with Björk and Marius De Vries",
+          "year": "1994",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bedtime Story (Madonna song) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bedtime_Story_(Madonna_song)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "sugarcubes",
+      "target": "neworder",
+      "reasons": [
+        {
+          "id": "r1178",
+          "type": "touring",
+          "text": "Toured the United States and Canada with New Order and Public Image Ltd on the 1989 Monsters of Alternative Rock tour",
+          "year": "1989",
+          "verified": true,
+          "sources": [
+            {
+              "label": "New Order (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/New_Order_(band)"
+            },
+            {
+              "label": "The Alternative Number Ones: The Sugarcubes' \"Hit\" - Stereogum",
+              "url": "https://stereogum.com/2277304/the-alternative-number-ones-the-sugarcubes-hit/columns"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "sugarcubes",
+      "target": "pil",
+      "reasons": [
+        {
+          "id": "r1179",
+          "type": "touring",
+          "text": "Toured North America as the third act on the 1989 Monsters of Alternative Rock tour with Public Image Ltd and New Order",
+          "year": "1989",
+          "verified": true,
+          "sources": [
+            {
+              "label": "New Order (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/New_Order_(band)"
+            },
+            {
+              "label": "The Alternative Number Ones: The Sugarcubes' \"Hit\" - Stereogum",
+              "url": "https://stereogum.com/2277304/the-alternative-number-ones-the-sugarcubes-hit/columns"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "sugarcubes",
+      "target": "elektra",
+      "reasons": [
+        {
+          "id": "r1180",
+          "type": "label",
+          "text": "Released their breakthrough debut Life's Too Good on Elektra Records in the US in 1988",
+          "year": "1988",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Sugarcubes - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Sugarcubes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "808state",
+      "target": "sumner",
+      "reasons": [
+        {
+          "id": "r1181",
+          "type": "collaboration",
+          "text": "Bernard Sumner sang on \"Spanish Heart\" on 808 State's album ex:el",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "ex:el - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Ex:el"
             }
           ]
         }
