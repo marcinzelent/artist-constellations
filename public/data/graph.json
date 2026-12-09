@@ -7111,6 +7111,38 @@
         "electronic"
       ],
       "aliases": []
+    },
+    {
+      "id": "katebush",
+      "name": "Kate Bush",
+      "kind": "person",
+      "scene": "prog-art-rock",
+      "note": "English art-pop singer-songwriter and producer whose early hits include Wuthering Heights and Running Up That Hill.",
+      "tags": [
+        "art-pop",
+        "art-rock",
+        "progressive-pop",
+        "uk"
+      ],
+      "aliases": [
+        "Catherine Bush"
+      ]
+    },
+    {
+      "id": "prince",
+      "name": "Prince",
+      "kind": "person",
+      "scene": "glam-art-rock",
+      "note": "Minneapolis multi-instrumentalist and songwriter whose genre-crossing records made him one of pop's defining figures.",
+      "tags": [
+        "pop",
+        "funk",
+        "minneapolis",
+        "purple-rain"
+      ],
+      "aliases": [
+        "Prince Rogers Nelson"
+      ]
     }
   ],
   "links": [
@@ -32035,6 +32067,99 @@
             {
               "label": "ex:el - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Ex:el"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "katebush",
+      "target": "peter",
+      "reasons": [
+        {
+          "id": "r1182",
+          "type": "collaboration",
+          "text": "Sang the choruses on Peter Gabriel's 1986 single \"Don't Give Up\" from the album So",
+          "year": "1986",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Don't Give Up (Peter Gabriel and Kate Bush song) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Don't_Give_Up_(Peter_Gabriel_and_Kate_Bush_song)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "katebush",
+      "target": "davidgilmour",
+      "reasons": [
+        {
+          "id": "r1183",
+          "type": "production",
+          "text": "Helped finance and produce Kate Bush's 1975 demo tape and played it to EMI, leading to her 1976 recording contract",
+          "year": "1975-1976",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Kate Bush - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kate_Bush"
+            },
+            {
+              "label": "The Man with the Child in His Eyes - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Man_with_the_Child_in_His_Eyes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "katebush",
+      "target": "prince",
+      "reasons": [
+        {
+          "id": "r1184",
+          "type": "collaboration",
+          "text": "Prince played guitar, keyboards, bass and background vocals on \"Why Should I Love You?\" from The Red Shoes, co-producing the track",
+          "year": "1993",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Red Shoes (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Red_Shoes_(album)"
+            }
+          ]
+        },
+        {
+          "id": "r1185",
+          "type": "collaboration",
+          "text": "Sang backing vocals on Prince's \"My Computer\" from his 1996 album Emancipation",
+          "year": "1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "2 Nearly Forgotten Collaborations Between Prince and Kate Bush - American Songwriter",
+              "url": "https://americansongwriter.com/2-nearly-forgotten-collaborations-between-prince-and-kate-bush-during-the-1990s/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "prince",
+      "target": "madonna",
+      "reasons": [
+        {
+          "id": "r1186",
+          "type": "collaboration",
+          "text": "Co-wrote and performed \"Love Song\" with Madonna on Like a Prayer",
+          "year": "1989",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Like a Prayer - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Like_a_Prayer"
             }
           ]
         }
