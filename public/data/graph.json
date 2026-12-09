@@ -4826,7 +4826,7 @@
       "id": "juleecruise",
       "name": "Julee Cruise",
       "kind": "person",
-      "scene": "lit-film"
+      "scene": "dream-pop"
     },
     {
       "id": "paulgordon",
@@ -33705,26 +33705,6 @@
       ]
     },
     {
-      "id": "l1192",
-      "source": "motherlovebone",
-      "target": "greenriver",
-      "reasons": [
-        {
-          "id": "r1233",
-          "type": "collaboration",
-          "text": "Formed in 1988 by former Green River members Jeff Ament, Stone Gossard and Bruce Fairweather with singer Andrew Wood",
-          "year": "1988",
-          "verified": true,
-          "sources": [
-            {
-              "label": "Mother Love Bone - Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Mother_Love_Bone"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "l1193",
       "source": "motherlovebone",
       "target": "jeffament",
@@ -33781,19 +33761,6 @@
               "url": "https://en.wikipedia.org/wiki/Mother_Love_Bone"
             }
           ]
-        },
-        {
-          "id": "r1237",
-          "type": "collaboration",
-          "text": "Sang with Gossard and Ament in their previous cover band Lords of the Wasteland, from which Mother Love Bone grew in 1987",
-          "year": "1987",
-          "verified": true,
-          "sources": [
-            {
-              "label": "Mother Love Bone - Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Mother_Love_Bone"
-            }
-          ]
         }
       ]
     },
@@ -33818,26 +33785,6 @@
       ]
     },
     {
-      "id": "l1197",
-      "source": "mudhoney",
-      "target": "greenriver",
-      "reasons": [
-        {
-          "id": "r1239",
-          "type": "collaboration",
-          "text": "Formed in January 1988 by Green River's Mark Arm and Steve Turner, weeks after that band's break-up",
-          "year": "1988",
-          "verified": true,
-          "sources": [
-            {
-              "label": "Mudhoney - Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Mudhoney"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "l1198",
       "source": "mudhoney",
       "target": "markarm",
@@ -33846,7 +33793,7 @@
           "id": "r1240",
           "type": "member",
           "text": "Singer and rhythm guitarist who co-founded Mudhoney in 1988 after Green River",
-          "year": "1988",
+          "year": "1988-",
           "verified": true,
           "sources": [
             {
@@ -33866,7 +33813,7 @@
           "id": "r1241",
           "type": "member",
           "text": "Lead guitarist who co-founded Mudhoney with Mark Arm in 1988",
-          "year": "1988",
+          "year": "1988-",
           "verified": true,
           "sources": [
             {
@@ -34000,12 +33947,12 @@
     {
       "id": "l1206",
       "source": "screamingtrees",
-      "target": "qotsa",
+      "target": "joshhomme",
       "reasons": [
         {
           "id": "r1248",
           "type": "touring",
-          "text": "Queens of the Stone Age's Josh Homme played rhythm guitar with Screaming Trees on tour from 1996 to 1998",
+          "text": "Josh Homme played rhythm guitar with Screaming Trees on tour from 1996 to 1998",
           "year": "1996-1998",
           "verified": true,
           "sources": [
@@ -34026,7 +33973,7 @@
           "id": "r1249",
           "type": "member",
           "text": "Drummer since 1984 and, with Buzz Osborne, one of the band's only constant members",
-          "year": "1984",
+          "year": "1984-",
           "verified": true,
           "sources": [
             {
@@ -34063,18 +34010,11 @@
               "url": "https://www.theguardian.com/music/musicblog/2015/nov/17/cult-heroes-melvins-buzz-osborne-kurt-cobain"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "l1209",
-      "source": "nirvana",
-      "target": "melvins",
-      "reasons": [
+        },
         {
           "id": "r1251",
           "type": "production",
-          "text": "Kurt Cobain co-produced the Melvins' 1993 album Houdini, though he was removed from the sessions before it was finished",
+          "text": "Co-produced the Melvins' 1993 album Houdini, though he was removed from the sessions before it was finished",
           "year": "1993",
           "verified": true,
           "sources": [
@@ -34105,30 +34045,6 @@
             {
               "label": "Bleach (Nirvana album) - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Bleach_(Nirvana_album)"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "l1211",
-      "source": "melvins",
-      "target": "mudhoney",
-      "reasons": [
-        {
-          "id": "r1253",
-          "type": "collaboration",
-          "text": "Matt Lukin left the Melvins in 1988 and became Mudhoney's original bassist",
-          "year": "1988",
-          "verified": true,
-          "sources": [
-            {
-              "label": "Melvins - Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Melvins"
-            },
-            {
-              "label": "Mudhoney - Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Mudhoney"
             }
           ]
         }
@@ -34166,8 +34082,8 @@
         {
           "id": "r1255",
           "type": "production",
-          "text": "Produced the band's breakthrough albums Electric Warrior (1971) and The Slider (1972)",
-          "year": "1971-1972",
+          "text": "Produced the band from Tyrannosaurus Rex's 1968 debut through Tanx (1973), including the breakthrough albums Electric Warrior and The Slider",
+          "year": "1968-1973",
           "verified": true,
           "sources": [
             {
@@ -34255,7 +34171,7 @@
           "id": "r1259",
           "type": "member",
           "text": "Singer, principal songwriter and frontman who co-founded Roxy Music in 1971",
-          "year": "1971-1983, 2001-2011",
+          "year": "1971-1983, 2001-2011, 2019, 2022",
           "verified": true,
           "sources": [
             {
@@ -34295,7 +34211,7 @@
           "id": "r1261",
           "type": "member",
           "text": "Guitarist of Roxy Music from 1972, later co-writing material on Stranded and Country Life",
-          "year": "1972-1983, 2001-2011",
+          "year": "1972-1983, 2001-2011, 2019, 2022",
           "verified": true,
           "sources": [
             {
@@ -34308,15 +34224,16 @@
     },
     {
       "id": "l1220",
-      "source": "newyorkdolls",
-      "target": "morrissey",
+      "source": "morrissey",
+      "target": "newyorkdolls",
       "reasons": [
         {
           "id": "r1262",
-          "type": "collaboration",
-          "text": "Morrissey, president of the band's British fan club, curated their 2004 reunion at Meltdown festival for the three surviving members",
+          "type": "influence",
+          "text": "Morrissey, president of the Dolls' British fan club, curated their 2004 reunion at Meltdown festival for the three surviving members",
           "year": "2004",
           "verified": true,
+          "directed": true,
           "sources": [
             {
               "label": "New York Dolls - Wikipedia",
@@ -34349,8 +34266,8 @@
     },
     {
       "id": "l1222",
-      "source": "newyorkdolls",
-      "target": "jesusandmarychain",
+      "source": "jesusandmarychain",
+      "target": "newyorkdolls",
       "reasons": [
         {
           "id": "r1264",
@@ -34504,30 +34421,6 @@
             {
               "label": "Nick Cave and the Bad Seeds - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Nick_Cave_and_the_Bad_Seeds"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "l1229",
-      "source": "mickharvey",
-      "target": "cave",
-      "reasons": [
-        {
-          "id": "r1271",
-          "type": "collaboration",
-          "text": "Co-founded the Bad Seeds with Nick Cave in 1983 and stayed until 2009, after playing with him in The Birthday Party",
-          "year": "1983-2009",
-          "verified": true,
-          "sources": [
-            {
-              "label": "List of Nick Cave and the Bad Seeds members - Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/List_of_Nick_Cave_and_the_Bad_Seeds_members"
-            },
-            {
-              "label": "Mick Harvey - Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Mick_Harvey"
             }
           ]
         }
@@ -34708,8 +34601,8 @@
     },
     {
       "id": "l1238",
-      "source": "thismortalcoil",
-      "target": "lynch",
+      "source": "lynch",
+      "target": "thismortalcoil",
       "reasons": [
         {
           "id": "r1280",
@@ -34750,22 +34643,18 @@
     {
       "id": "l1240",
       "source": "derekjarman",
-      "target": "ptv",
+      "target": "genesis",
       "reasons": [
         {
           "id": "r1283",
           "type": "collaboration",
-          "text": "Genesis P-Orridge, of Psychic TV, scored Jarman's 1984 short Imagining October with Dave Ball",
+          "text": "Genesis P-Orridge scored Jarman's 1984 short Imagining October with Dave Ball",
           "year": "1984",
           "verified": true,
           "sources": [
             {
               "label": "Imagining October (Dir. Derek Jarman) O.S.T. - Cold Spring",
               "url": "https://coldspring.bandcamp.com/album/imagining-october-dir-derek-jarman-o-s-t-csr300lp"
-            },
-            {
-              "label": "The Angelic Conversation (film) - Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/The_Angelic_Conversation_(film)"
             }
           ]
         }
@@ -34798,10 +34687,11 @@
       "reasons": [
         {
           "id": "r1285",
-          "type": "collaboration",
-          "text": "Wrote, produced and directed the 1996 film Crash, adapted from Ballard's 1973 novel",
+          "type": "influence",
+          "text": "Adapted Ballard's 1973 novel Crash into his 1996 film, which he wrote, produced and directed",
           "year": "1996",
           "verified": true,
+          "directed": true,
           "sources": [
             {
               "label": "Crash (1996 film) - Wikipedia",
@@ -34826,26 +34716,6 @@
             {
               "label": "Naked Lunch (film) - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Naked_Lunch_(film)"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "l1244",
-      "source": "boards",
-      "target": "autechre",
-      "reasons": [
-        {
-          "id": "r1287",
-          "type": "collaboration",
-          "text": "Sean Booth of Autechre passed the Twoism tape to Skam Records, and Boards of Canada later played a London show with Autechre in July 1996",
-          "year": "1995-1996",
-          "verified": true,
-          "sources": [
-            {
-              "label": "Boards of Canada - Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Boards_of_Canada"
             }
           ]
         }
