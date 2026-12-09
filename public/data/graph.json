@@ -6250,6 +6250,70 @@
       "aliases": [
         "Vincent Furnier"
       ]
+    },
+    {
+      "id": "metallica",
+      "name": "Metallica",
+      "kind": "band",
+      "scene": "metal",
+      "note": "American thrash metal band formed in Los Angeles in 1981 by James Hetfield and Lars Ulrich, later based in the San Francisco Bay Area.",
+      "tags": [
+        "thrash-metal",
+        "heavy-metal",
+        "bay-area"
+      ]
+    },
+    {
+      "id": "anthrax",
+      "name": "Anthrax",
+      "kind": "band",
+      "scene": "metal",
+      "note": "New York thrash metal band formed in 1981 by Scott Ian and Danny Lilker, one of the genre's \"Big Four\".",
+      "tags": [
+        "thrash-metal",
+        "new-york"
+      ]
+    },
+    {
+      "id": "testament",
+      "name": "Testament",
+      "kind": "band",
+      "scene": "metal",
+      "note": "Bay Area thrash metal band formed in 1983 as Legacy and fronted by Chuck Billy.",
+      "tags": [
+        "thrash-metal",
+        "bay-area"
+      ],
+      "aliases": [
+        "Legacy"
+      ]
+    },
+    {
+      "id": "angelwitch",
+      "name": "Angel Witch",
+      "kind": "band",
+      "scene": "metal",
+      "note": "London heavy metal band formed in 1976 and led by Kevin Heybourne, a pioneer of the new wave of British heavy metal.",
+      "tags": [
+        "nwobhm",
+        "heavy-metal",
+        "london"
+      ]
+    },
+    {
+      "id": "megaforce",
+      "name": "Megaforce Records",
+      "kind": "label",
+      "scene": "metal",
+      "note": "New Jersey independent label founded in 1982 by Jon and Marsha Zazula that issued early records by Metallica, Anthrax and Testament.",
+      "tags": [
+        "thrash-metal",
+        "independent",
+        "new-jersey"
+      ],
+      "aliases": [
+        "Megaforce"
+      ]
     }
   ],
   "links": [
@@ -26471,6 +26535,328 @@
           ]
         }
       ]
+    },
+    {
+      "id": "l927",
+      "source": "metallica",
+      "target": "loureed",
+      "reasons": [
+        {
+          "id": "r961",
+          "type": "collaboration",
+          "text": "Recorded the double album Lulu with Lou Reed, who delivered spoken-word poetry over music by Metallica, after the two played together at the 2009 Rock and Roll Hall of Fame 25th anniversary concerts.",
+          "year": "2011",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Lulu (Lou Reed and Metallica album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Lulu_(Lou_Reed_and_Metallica_album)"
+            },
+            {
+              "label": "Metallica and Lou Reed: Lulu physical releases detailed - Blabbermouth",
+              "url": "https://blabbermouth.net/news/metallica-and-lou-reed-lulu-physical-releases-detailed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l928",
+      "source": "metallica",
+      "target": "killingjoke",
+      "reasons": [
+        {
+          "id": "r962",
+          "type": "influence",
+          "text": "Covered Killing Joke's \"The Wait\" on The $5.98 E.P.: Garage Days Re-Revisited after Kirk Hammett started playing it in rehearsal.",
+          "directed": true,
+          "year": "1987",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The $5.98 E.P. – Garage Days Re-Revisited - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_$5.98_E.P._%E2%80%93_Garage_Days_Re-Revisited"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l929",
+      "source": "metallica",
+      "target": "blacksabbath",
+      "reasons": [
+        {
+          "id": "r963",
+          "type": "influence",
+          "text": "Covered Black Sabbath's \"Sabbra Cadabra\", with a section of \"A National Acrobat\", on the covers album Garage Inc.",
+          "directed": true,
+          "year": "1998",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Sabbath Bloody Sabbath - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sabbath_Bloody_Sabbath"
+            },
+            {
+              "label": "Sabbra Cadabra (song) - Metallica Wiki",
+              "url": "https://metallica.fandom.com/wiki/Sabbra_Cadabra_(song)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l930",
+      "source": "metallica",
+      "target": "ozzyosbourne",
+      "reasons": [
+        {
+          "id": "r964",
+          "type": "touring",
+          "text": "Opened for Ozzy Osbourne's US tour from March to August 1986, the first tour on which Metallica played arenas, in support of Master of Puppets.",
+          "year": "1986",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Damage, Inc. Tour - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Damage,_Inc._Tour"
+            },
+            {
+              "label": "Master of Puppets - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Master_of_Puppets"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l931",
+      "source": "metallica",
+      "target": "elektra",
+      "reasons": [
+        {
+          "id": "r965",
+          "type": "label",
+          "text": "Left Megaforce for Elektra Records in 1984 and released Master of Puppets on the label in 1986.",
+          "year": "1984",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Jon Zazula, Megaforce Records Co-Founder Who Discovered Metallica, Dies at 69 - Billboard",
+              "url": "https://www.billboard.com/music/music-news/jon-zazula-megaforce-records-metallica-obit-1235026192/"
+            },
+            {
+              "label": "Master of Puppets - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Master_of_Puppets"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l932",
+      "source": "metallica",
+      "target": "megaforce",
+      "reasons": [
+        {
+          "id": "r966",
+          "type": "label",
+          "text": "Released Kill 'Em All (1983) and Ride the Lightning (1984) on Megaforce, the label the Zazulas launched to get the band's demo heard.",
+          "year": "1983-1984",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Jon Zazula, Megaforce Records Co-Founder Who Discovered Metallica, Dies at 69 - Billboard",
+              "url": "https://www.billboard.com/music/music-news/jon-zazula-megaforce-records-metallica-obit-1235026192/"
+            },
+            {
+              "label": "Jon Zazula, Co-Founder of Metallica's First Label Megaforce, Dead at 69 - Rolling Stone",
+              "url": "https://www.rollingstone.com/music/music-news/jon-zazula-megaforce-metallica-anthrax-dead-obituary-1293604/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l933",
+      "source": "anthrax",
+      "target": "metallica",
+      "reasons": [
+        {
+          "id": "r967",
+          "type": "touring",
+          "text": "Supported Metallica on the headlining legs of the Damage, Inc. Tour, including the European dates in September 1986.",
+          "year": "1986-1987",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Damage, Inc. Tour - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Damage,_Inc._Tour"
+            },
+            {
+              "label": "Master of Puppets - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Master_of_Puppets"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l934",
+      "source": "anthrax",
+      "target": "megaforce",
+      "reasons": [
+        {
+          "id": "r968",
+          "type": "label",
+          "text": "Released the debut album Fistful of Metal on Megaforce and stayed with the label through the 1980s.",
+          "year": "1984",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Jon Zazula, Co-Founder of Metallica's First Label Megaforce, Dead at 69 - Rolling Stone",
+              "url": "https://www.rollingstone.com/music/music-news/jon-zazula-megaforce-metallica-anthrax-dead-obituary-1293604/"
+            },
+            {
+              "label": "Anthrax discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Anthrax_discography"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l935",
+      "source": "anthrax",
+      "target": "island",
+      "reasons": [
+        {
+          "id": "r969",
+          "type": "label",
+          "text": "Signed to Island Records after the debut; Spreading the Disease (1985) and Persistence of Time (1990) came out as Megaforce/Island releases.",
+          "year": "1985-1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Anthrax discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Anthrax_discography"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l936",
+      "source": "testament",
+      "target": "megaforce",
+      "reasons": [
+        {
+          "id": "r970",
+          "type": "label",
+          "text": "Signed to Megaforce as Legacy in 1986 and released the debut album The Legacy on the label, distributed by Atlantic.",
+          "year": "1986-1987",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Testament (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Testament_(band)"
+            },
+            {
+              "label": "The Legacy (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Legacy_(album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l937",
+      "source": "testament",
+      "target": "anthrax",
+      "reasons": [
+        {
+          "id": "r971",
+          "type": "touring",
+          "text": "Opened for Anthrax on the Among the Living tour in North America and Europe, a run that produced the Live at Eindhoven EP.",
+          "year": "1987",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Legacy (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Legacy_(album)"
+            },
+            {
+              "label": "Testament - Live Offerings (May 2016) - Metal Forces Magazine",
+              "url": "https://www.metalforcesmagazine.com/site/feature-testament-05-16/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l938",
+      "source": "metallica",
+      "target": "angelwitch",
+      "reasons": [
+        {
+          "id": "r972",
+          "type": "influence",
+          "text": "Named among the bands who cite Angel Witch as an influence; the band's original bassist recalls Lars Ulrich naming them as an influence on Metallica.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Angel Witch - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Angel_Witch"
+            },
+            {
+              "label": "Interview: Kevin Riddles' Baphomet to honour Angel Witch memories - MetalTalk",
+              "url": "https://www.metaltalk.net/interview-kevin-riddles-baphomet-to-honour-angel-witch-memories-beginning-at-the-dev.php"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l939",
+      "source": "anthrax",
+      "target": "angelwitch",
+      "reasons": [
+        {
+          "id": "r973",
+          "type": "influence",
+          "text": "Named among the thrash bands who have cited Angel Witch as an influence.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Angel Witch - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Angel_Witch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l940",
+      "source": "testament",
+      "target": "angelwitch",
+      "reasons": [
+        {
+          "id": "r974",
+          "type": "influence",
+          "text": "Named among the thrash bands who have cited Angel Witch as an influence.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Angel Witch - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Angel_Witch"
+            }
+          ]
+        }
+      ]
     }
   ],
   "scenes": {
@@ -26533,6 +26919,10 @@
     "uk-idm": {
       "label": "UK Electronic & IDM",
       "color": "#c084fc"
+    },
+    "metal": {
+      "label": "Thrash & Heavy Metal",
+      "color": "#84cc16"
     }
   }
 }
