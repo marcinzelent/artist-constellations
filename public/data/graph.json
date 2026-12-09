@@ -6762,6 +6762,93 @@
         "thrash",
         "metal"
       ]
+    },
+    {
+      "id": "beatles",
+      "name": "The Beatles",
+      "kind": "band",
+      "note": "Liverpool rock band (1960-1970) formed by John Lennon, Paul McCartney, George Harrison and Ringo Starr whose studio innovations transformed popular music.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "rock",
+        "psychedelia",
+        "liverpool"
+      ],
+      "aliases": [
+        "The Fab Four"
+      ]
+    },
+    {
+      "id": "johnlennon",
+      "name": "John Lennon",
+      "kind": "person",
+      "note": "Co-founder, singer, guitarist and co-lead songwriter of The Beatles, later a solo artist and Plastic Ono Band leader (1940-1980).",
+      "scene": "glam-art-rock",
+      "tags": [
+        "vocals",
+        "guitar",
+        "songwriting"
+      ]
+    },
+    {
+      "id": "paulmccartney",
+      "name": "Paul McCartney",
+      "kind": "person",
+      "note": "Co-founder, bassist, singer and co-lead songwriter of The Beatles, later founder of Wings and prolific solo artist.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "bass",
+        "vocals",
+        "songwriting"
+      ],
+      "aliases": [
+        "Sir Paul McCartney"
+      ]
+    },
+    {
+      "id": "rollingstones",
+      "name": "The Rolling Stones",
+      "kind": "band",
+      "note": "London rock band formed in 1962 around Mick Jagger and Keith Richards, turning Chicago blues into hard-edged rock and roll.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "rock",
+        "blues-rock",
+        "london"
+      ],
+      "aliases": [
+        "The Stones"
+      ]
+    },
+    {
+      "id": "mickjagger",
+      "name": "Mick Jagger",
+      "kind": "person",
+      "note": "Co-founder, lead singer and lyricist of The Rolling Stones since 1962.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "vocals",
+        "rock",
+        "london"
+      ],
+      "aliases": [
+        "Sir Mick Jagger"
+      ]
+    },
+    {
+      "id": "keithrichards",
+      "name": "Keith Richards",
+      "kind": "person",
+      "note": "Co-founder, guitarist and co-principal songwriter of The Rolling Stones since 1962.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "guitar",
+        "rock",
+        "london"
+      ],
+      "aliases": [
+        "Keef"
+      ]
     }
   ],
   "links": [
@@ -29324,6 +29411,443 @@
             {
               "label": "Rob Zombie, Alice Cooper: 'The Gruesome Twosome Tour' dates announced - Blabbermouth",
               "url": "https://blabbermouth.net/news/rob-zombie-alice-cooper-the-gruesome-twosome-tour-dates-announced"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1032",
+      "source": "johnlennon",
+      "target": "beatles",
+      "reasons": [
+        {
+          "id": "r1068",
+          "type": "member",
+          "text": "Founded The Beatles in Liverpool and sang and played guitar across the band's entire run",
+          "year": "1960-1970",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Beatles - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1033",
+      "source": "paulmccartney",
+      "target": "beatles",
+      "reasons": [
+        {
+          "id": "r1069",
+          "type": "member",
+          "text": "Co-founded The Beatles, playing bass and sharing lead vocals and songwriting with John Lennon",
+          "year": "1960-1970",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Beatles - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1034",
+      "source": "johnlennon",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r1070",
+          "type": "collaboration",
+          "text": "Co-wrote and sang backing vocals and played guitar on David Bowie's US number-one single \"Fame\", recorded with Bowie at Electric Lady Studios",
+          "year": "1975",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Fame (David Bowie song) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fame_(David_Bowie_song)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1035",
+      "source": "paulmccartney",
+      "target": "youth",
+      "reasons": [
+        {
+          "id": "r1071",
+          "type": "collaboration",
+          "text": "Formed the experimental electronic duo The Fireman with Killing Joke bassist Youth, releasing three albums together",
+          "year": "1993-2008",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Fireman (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Fireman_(band)"
+            },
+            {
+              "label": "Youth (musician) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Youth_(musician)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1036",
+      "source": "paulmccartney",
+      "target": "grohl",
+      "reasons": [
+        {
+          "id": "r1072",
+          "type": "collaboration",
+          "text": "Co-wrote and recorded the Grammy-winning song \"Cut Me Some Slack\" with Dave Grohl, Krist Novoselic and Pat Smear for Grohl's Sound City documentary",
+          "year": "2012",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Cut Me Some Slack - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Cut_Me_Some_Slack"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1037",
+      "source": "paulmccartney",
+      "target": "novoselic",
+      "reasons": [
+        {
+          "id": "r1073",
+          "type": "collaboration",
+          "text": "Co-wrote and recorded \"Cut Me Some Slack\" with Krist Novoselic, Dave Grohl and Pat Smear for the Sound City soundtrack",
+          "year": "2012",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Cut Me Some Slack - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Cut_Me_Some_Slack"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1038",
+      "source": "paulmccartney",
+      "target": "vig",
+      "reasons": [
+        {
+          "id": "r1074",
+          "type": "production",
+          "text": "Butch Vig produced \"Cut Me Some Slack\" for Paul McCartney, Dave Grohl, Krist Novoselic and Pat Smear",
+          "year": "2012",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Cut Me Some Slack - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Cut_Me_Some_Slack"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1039",
+      "source": "siouxsie",
+      "target": "beatles",
+      "reasons": [
+        {
+          "id": "r1075",
+          "type": "influence",
+          "text": "Covered The Beatles' \"Helter Skelter\" on their debut album The Scream (1978) and scored a UK top-three hit covering \"Dear Prudence\" (1983)",
+          "year": "1978, 1983",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Dear Prudence - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dear_Prudence"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1040",
+      "source": "laibach",
+      "target": "beatles",
+      "reasons": [
+        {
+          "id": "r1076",
+          "type": "influence",
+          "text": "Reworked nearly the entire Beatles album Let It Be as their 1988 martial-industrial cover album of the same name",
+          "year": "1988",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Let It Be (Laibach album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Let_It_Be_(Laibach_album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1041",
+      "source": "chemical",
+      "target": "beatles",
+      "reasons": [
+        {
+          "id": "r1077",
+          "type": "influence",
+          "text": "Described The Beatles' \"Tomorrow Never Knows\" as the template for their music and paid direct tribute to it on \"Setting Sun\" and \"Let Forever Be\"",
+          "year": "1996-1999",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Tomorrow Never Knows - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tomorrow_Never_Knows"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1042",
+      "source": "cobain",
+      "target": "beatles",
+      "reasons": [
+        {
+          "id": "r1078",
+          "type": "influence",
+          "text": "Cited The Beatles as a lifelong influence and wrote Nirvana's \"About a Girl\" after spending an afternoon repeatedly playing Meet the Beatles!",
+          "year": "1988",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "About a Girl (Nirvana song) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/About_a_Girl_(Nirvana_song)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1043",
+      "source": "mickjagger",
+      "target": "rollingstones",
+      "reasons": [
+        {
+          "id": "r1079",
+          "type": "member",
+          "text": "Co-founded The Rolling Stones in 1962 and has fronted the band across its entire career",
+          "year": "1962-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Rolling Stones - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Rolling_Stones"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1044",
+      "source": "keithrichards",
+      "target": "rollingstones",
+      "reasons": [
+        {
+          "id": "r1080",
+          "type": "member",
+          "text": "Co-founded The Rolling Stones in 1962 as guitarist, co-principal songwriter and occasional lead vocalist",
+          "year": "1962-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Keith Richards - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Keith_Richards"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1045",
+      "source": "rollingstones",
+      "target": "beatles",
+      "reasons": [
+        {
+          "id": "r1081",
+          "type": "collaboration",
+          "text": "John Lennon and Paul McCartney gave The Rolling Stones \"I Wanna Be Your Man\" for their first UK top-20 single (1963) and sang backing vocals on \"We Love You\" (1967), while Mick Jagger and Keith Richards sang on the Beatles' \"All You Need Is Love\" broadcast",
+          "year": "1963, 1967",
+          "verified": true,
+          "sources": [
+            {
+              "label": "I Wanna Be Your Man - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/I_Wanna_Be_Your_Man"
+            },
+            {
+              "label": "We Love You - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/We_Love_You"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1046",
+      "source": "johnlennon",
+      "target": "keithrichards",
+      "reasons": [
+        {
+          "id": "r1082",
+          "type": "collaboration",
+          "text": "Formed the one-off supergroup The Dirty Mac with Eric Clapton and Mitch Mitchell to perform \"Yer Blues\" for The Rolling Stones Rock and Roll Circus",
+          "year": "1968",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Dirty Mac - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Dirty_Mac"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1047",
+      "source": "mickjagger",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r1083",
+          "type": "collaboration",
+          "text": "Recorded a charity duet cover of \"Dancing in the Street\" for Live Aid that reached number one in the UK",
+          "year": "1985",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Dancing in the Street (David Bowie and Mick Jagger single) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dancing_in_the_Street_(David_Bowie_and_Mick_Jagger_single)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1048",
+      "source": "rollingstones",
+      "target": "andywarhol",
+      "reasons": [
+        {
+          "id": "r1084",
+          "type": "collaboration",
+          "text": "Andy Warhol conceived and photographed the zippered jeans cover of Sticky Fingers (1971) and created the cover artwork for Love You Live (1977)",
+          "year": "1971, 1977",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Sticky Fingers - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sticky_Fingers"
+            },
+            {
+              "label": "Love You Live - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Love_You_Live"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1049",
+      "source": "rollingstones",
+      "target": "virgin",
+      "reasons": [
+        {
+          "id": "r1085",
+          "type": "label",
+          "text": "Signed with Virgin Records and released Voodoo Lounge as their first studio album on the label",
+          "year": "1994",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Voodoo Lounge - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Voodoo_Lounge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1050",
+      "source": "rollingstones",
+      "target": "iggypop",
+      "reasons": [
+        {
+          "id": "r1086",
+          "type": "touring",
+          "text": "Iggy Pop opened for The Rolling Stones at two Pontiac Silverdome stadium concerts on their 1981 American Tour",
+          "year": "1981",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Rolling Stones American Tour 1981 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Rolling_Stones_American_Tour_1981"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1051",
+      "source": "rollingstones",
+      "target": "metallica",
+      "reasons": [
+        {
+          "id": "r1087",
+          "type": "touring",
+          "text": "Metallica broke a 17-year hiatus from support slots to open two San Francisco stadium shows for The Rolling Stones on the A Bigger Bang Tour",
+          "year": "2005",
+          "verified": true,
+          "sources": [
+            {
+              "label": "A Bigger Bang Tour - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/A_Bigger_Bang_Tour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1052",
+      "source": "laibach",
+      "target": "rollingstones",
+      "reasons": [
+        {
+          "id": "r1088",
+          "type": "influence",
+          "text": "Released seven industrial reworkings of The Rolling Stones' \"Sympathy for the Devil\" across 1988 singles collected on a 1990 album",
+          "year": "1988-1990",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Sympathy for the Devil (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sympathy_for_the_Devil_(EP)"
             }
           ]
         }
