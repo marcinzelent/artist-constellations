@@ -82,6 +82,10 @@
       [
         "madonna",
         "ministry"
+      ],
+      [
+        "devo",
+        "peter"
       ]
     ]
   },
@@ -7143,6 +7147,20 @@
       "aliases": [
         "Prince Rogers Nelson"
       ]
+    },
+    {
+      "id": "devo",
+      "name": "Devo",
+      "kind": "band",
+      "scene": "post-punk-wave",
+      "note": "Akron, Ohio new wave band who built their \"de-evolution\" concept into synth-driven hits like Whip It.",
+      "tags": [
+        "new-wave",
+        "synth-pop",
+        "akron",
+        "de-evolution"
+      ],
+      "aliases": []
     }
   ],
   "links": [
@@ -32160,6 +32178,82 @@
             {
               "label": "Like a Prayer - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Like_a_Prayer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "devo",
+      "target": "brianeno",
+      "reasons": [
+        {
+          "id": "r1187",
+          "type": "production",
+          "text": "Produced Devo's debut album Q: Are We Not Men? A: We Are Devo!, paying for the Cologne sessions before the band had a record deal",
+          "year": "1978",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Q: Are We Not Men? A: We Are Devo! - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Q._Are_We_Not_Men%3F_A:_We_Are_Devo!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "devo",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r1188",
+          "type": "production",
+          "text": "Remixed most of Devo's debut after the friction of the band's sessions with Brian Eno",
+          "year": "1978",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Q: Are We Not Men? A: We Are Devo! - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Q._Are_We_Not_Men%3F_A:_We_Are_Devo!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "devo",
+      "target": "warnerbros",
+      "reasons": [
+        {
+          "id": "r1189",
+          "type": "label",
+          "text": "Released Devo's debut Q: Are We Not Men? A: We Are Devo! in North America in 1978",
+          "year": "1978",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Q: Are We Not Men? A: We Are Devo! - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Q._Are_We_Not_Men%3F_A:_We_Are_Devo!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "devo",
+      "target": "virgin",
+      "reasons": [
+        {
+          "id": "r1190",
+          "type": "label",
+          "text": "Released Devo's debut in the UK and Europe from September 1978",
+          "year": "1978",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Q: Are We Not Men? A: We Are Devo! - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Q._Are_We_Not_Men%3F_A:_We_Are_Devo!"
             }
           ]
         }
