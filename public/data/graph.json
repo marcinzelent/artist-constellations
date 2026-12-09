@@ -74,6 +74,10 @@
       [
         "slayer",
         "reznor"
+      ],
+      [
+        "beastieboys",
+        "slayer"
       ]
     ]
   },
@@ -6512,6 +6516,33 @@
       "aliases": [
         "Justin K. Broadrick",
         "JK Flesh"
+      ]
+    },
+    {
+      "id": "beastieboys",
+      "name": "Beastie Boys",
+      "kind": "band",
+      "note": "New York trio who mixed hardcore punk energy with hip-hop and became rap-rock's first chart-topping act.",
+      "scene": "us-alt",
+      "tags": [
+        "hip-hop",
+        "rap-rock",
+        "hardcore",
+        "nyc"
+      ],
+      "aliases": [
+        "Beasties"
+      ]
+    },
+    {
+      "id": "kerryking",
+      "name": "Kerry King",
+      "kind": "person",
+      "note": "Slayer's co-founder and guitarist, known for his chaotic solos and war-themed riffs since 1981.",
+      "scene": "metal",
+      "tags": [
+        "thrash",
+        "guitar"
       ]
     }
   ],
@@ -27900,6 +27931,74 @@
             {
               "label": "Head of David - AllMusic",
               "url": "https://allmusic.com/artist/head-of-david-mn0000669325/biography"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l977",
+      "source": "beastieboys",
+      "target": "kerryking",
+      "reasons": [
+        {
+          "id": "r1012",
+          "type": "collaboration",
+          "text": "Played the guitar solo on Beastie Boys' 'No Sleep till Brooklyn' while Slayer were recording Reign in Blood down the hall",
+          "year": "1986",
+          "verified": true,
+          "sources": [
+            {
+              "label": "No Sleep till Brooklyn - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/No_Sleep_till_Brooklyn"
+            },
+            {
+              "label": "Kerry King - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kerry_King"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l978",
+      "source": "kerryking",
+      "target": "slayer",
+      "reasons": [
+        {
+          "id": "r1013",
+          "type": "member",
+          "text": "Co-founded Slayer with Jeff Hanneman in 1981 and has been its guitarist ever since, apart from the band's 2019-2024 break",
+          "year": "1981-2019, 2024-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Kerry King - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kerry_King"
+            },
+            {
+              "label": "Slayer discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Slayer_discography"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l979",
+      "source": "beastieboys",
+      "target": "columbiarecords",
+      "reasons": [
+        {
+          "id": "r1014",
+          "type": "label",
+          "text": "Licensed to Ill was released in 1986 by Def Jam and Columbia Records",
+          "year": "1986",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Licensed to Ill - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Licensed_to_Ill"
             }
           ]
         }
