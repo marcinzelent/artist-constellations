@@ -6614,6 +6614,91 @@
       "aliases": [
         "Surgical Penis Klinik"
       ]
+    },
+    {
+      "id": "current93",
+      "name": "Current 93",
+      "kind": "band",
+      "note": "David Tibet's experimental group, founded in 1982 and originator of the apocalyptic folk style.",
+      "scene": "uk-industrial",
+      "tags": [
+        "neofolk",
+        "apocalyptic-folk",
+        "experimental"
+      ]
+    },
+    {
+      "id": "davidtibet",
+      "name": "David Tibet",
+      "kind": "person",
+      "note": "Poet and musician who founded Current 93 after early stints in Psychic TV and Death in June.",
+      "scene": "uk-industrial",
+      "tags": [
+        "neofolk",
+        "vocals"
+      ],
+      "aliases": [
+        "David Michael Bunting"
+      ]
+    },
+    {
+      "id": "deathinjune",
+      "name": "Death in June",
+      "kind": "band",
+      "note": "Douglas P.'s neofolk group, formed in 1981 from the ashes of the punk band Crisis.",
+      "scene": "uk-industrial",
+      "tags": [
+        "neofolk",
+        "post-punk",
+        "martial-industrial"
+      ],
+      "aliases": [
+        "DIJ",
+        "DI6"
+      ]
+    },
+    {
+      "id": "douglasp",
+      "name": "Douglas P.",
+      "kind": "person",
+      "note": "Douglas Pearce, Death in June's founder and an originator of the neofolk genre.",
+      "scene": "uk-industrial",
+      "tags": [
+        "neofolk",
+        "guitar"
+      ],
+      "aliases": [
+        "Douglas Pearce"
+      ]
+    },
+    {
+      "id": "nursewithwound",
+      "name": "Nurse With Wound",
+      "kind": "band",
+      "note": "Steven Stapleton's experimental project, a rotating cast exploring noise, tape collage and surrealism since 1978.",
+      "scene": "uk-industrial",
+      "tags": [
+        "experimental",
+        "noise",
+        "industrial"
+      ],
+      "aliases": [
+        "NWW"
+      ]
+    },
+    {
+      "id": "stevenstapleton",
+      "name": "Steven Stapleton",
+      "kind": "person",
+      "note": "Founder and sole constant member of Nurse With Wound, producer, tape manipulator and cover artist.",
+      "scene": "uk-industrial",
+      "tags": [
+        "experimental",
+        "production"
+      ],
+      "aliases": [
+        "Babs Santini"
+      ]
     }
   ],
   "links": [
@@ -28641,6 +28726,252 @@
             {
               "label": "SPK (band) - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/SPK_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1007",
+      "source": "current93",
+      "target": "davidtibet",
+      "reasons": [
+        {
+          "id": "r1042",
+          "type": "member",
+          "text": "Founded Current 93 in 1982 and is its only constant member",
+          "year": "1982-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Current 93 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Current_93"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1008",
+      "source": "davidtibet",
+      "target": "ptv",
+      "reasons": [
+        {
+          "id": "r1043",
+          "type": "member",
+          "text": "Credited on Psychic TV's Force the Hand of Chance and Dreams Less Sweet; Genesis P-Orridge gave him the name Tibet before he left in 1983",
+          "year": "1982-1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "David Tibet - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/David_Tibet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1009",
+      "source": "davidtibet",
+      "target": "deathinjune",
+      "reasons": [
+        {
+          "id": "r1044",
+          "type": "member",
+          "text": "Contributed to Death in June from Nada! (1985) through Rose Clouds of Holocaust (1995) and is a past member of the group",
+          "year": "1985-1995",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Death in June - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Death_in_June"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1010",
+      "source": "current93",
+      "target": "deathinjune",
+      "reasons": [
+        {
+          "id": "r1045",
+          "type": "collaboration",
+          "text": "Death in June's Douglas P. and Tony Wakeford appeared on Current 93 releases from 1987 to 1993",
+          "year": "1987-1993",
+          "verified": true,
+          "sources": [
+            {
+              "label": "David Tibet - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/David_Tibet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1011",
+      "source": "douglasp",
+      "target": "deathinjune",
+      "reasons": [
+        {
+          "id": "r1046",
+          "type": "member",
+          "text": "Founded Death in June in 1981 with Patrick Leagas and Tony Wakeford and leads the group to this day",
+          "year": "1981-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Death in June - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Death_in_June"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1012",
+      "source": "douglasp",
+      "target": "current93",
+      "reasons": [
+        {
+          "id": "r1047",
+          "type": "collaboration",
+          "text": "Played on well over a dozen Current 93 releases and performed live with Tibet's group from 1986 to 1993",
+          "year": "1986-1993",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Current 93 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Current_93"
+            },
+            {
+              "label": "Death in June - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Death_in_June"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1013",
+      "source": "current93",
+      "target": "nursewithwound",
+      "reasons": [
+        {
+          "id": "r1048",
+          "type": "collaboration",
+          "text": "Steven Stapleton appeared on nearly every Current 93 release until 2010, and David Tibet is one of Nurse With Wound's most regular collaborators",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Current 93 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Current_93"
+            },
+            {
+              "label": "Nurse with Wound - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nurse_With_Wound"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1014",
+      "source": "nursewithwound",
+      "target": "stevenstapleton",
+      "reasons": [
+        {
+          "id": "r1049",
+          "type": "member",
+          "text": "Founded Nurse with Wound in 1978 with John Fothergill and Heman Pathak and is its sole constant member",
+          "year": "1978-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Nurse with Wound - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nurse_With_Wound"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1015",
+      "source": "nursewithwound",
+      "target": "thirlwell",
+      "reasons": [
+        {
+          "id": "r1050",
+          "type": "collaboration",
+          "text": "JG Thirlwell of Foetus is among the long list of Nurse With Wound recording collaborators",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Nurse with Wound - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nurse_With_Wound"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1016",
+      "source": "balance",
+      "target": "current93",
+      "reasons": [
+        {
+          "id": "r1051",
+          "type": "member",
+          "text": "Was part of the first Current 93 line-up alongside David Tibet and 23 Skidoo's Fritz Catlin",
+          "year": "1982",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Current 93 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Current_93"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1017",
+      "source": "deathinjune",
+      "target": "birthday",
+      "reasons": [
+        {
+          "id": "r1052",
+          "type": "touring",
+          "text": "Death in June played their first show in London in November 1981 supporting The Birthday Party",
+          "year": "1981",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Death In June 'Operation Control' announcement - Side-line.com",
+              "url": "https://www.side-line.com/death-in-june-release-operation-control-2lp-in-3-different-versions/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1018",
+      "source": "deathinjune",
+      "target": "jd",
+      "reasons": [
+        {
+          "id": "r1053",
+          "type": "influence",
+          "text": "Early Death in June mixed electronics and martial drumming with a Joy Division-influenced post-punk sound",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Death in June - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Death_in_June"
             }
           ]
         }
