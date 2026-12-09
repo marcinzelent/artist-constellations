@@ -6544,6 +6544,33 @@
         "thrash",
         "guitar"
       ]
+    },
+    {
+      "id": "soad",
+      "name": "System of a Down",
+      "kind": "band",
+      "note": "Armenian-American metal band from Glendale, California, mixing thrash riffs, odd time signatures and political lyrics.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "alt-metal",
+        "nu-metal",
+        "los-angeles"
+      ],
+      "aliases": [
+        "SOAD"
+      ]
+    },
+    {
+      "id": "tankian",
+      "name": "Serj Tankian",
+      "kind": "person",
+      "note": "System of a Down's co-founder, lead vocalist and primary lyricist, also a solo artist and political activist.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "vocals",
+        "alt-metal",
+        "activism"
+      ]
     }
   ],
   "links": [
@@ -27999,6 +28026,94 @@
             {
               "label": "Licensed to Ill - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Licensed_to_Ill"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l980",
+      "source": "soad",
+      "target": "tankian",
+      "reasons": [
+        {
+          "id": "r1015",
+          "type": "member",
+          "text": "Co-founded System of a Down in 1994 and is its lead vocalist and primary lyricist",
+          "year": "1994-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Serj Tankian - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Serj_Tankian"
+            },
+            {
+              "label": "System of a Down discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/System_of_a_Down_discography"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l981",
+      "source": "soad",
+      "target": "columbiarecords",
+      "reasons": [
+        {
+          "id": "r1016",
+          "type": "label",
+          "text": "Steal This Album!, Mezmerize and Hypnotize were released by American Recordings and Columbia Records",
+          "year": "2002-2005",
+          "verified": true,
+          "sources": [
+            {
+              "label": "System of a Down discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/System_of_a_Down_discography"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l982",
+      "source": "soad",
+      "target": "slayer",
+      "reasons": [
+        {
+          "id": "r1017",
+          "type": "touring",
+          "text": "Their first US tour and their first European tour were as Slayer's opening act in 1998",
+          "year": "1998",
+          "verified": true,
+          "sources": [
+            {
+              "label": "How System Of A Down invaded nu metal, baited Slayer fans - Louder",
+              "url": "https://www.loudersound.com/features/the-story-behind-system-of-a-down-self-titled-debut"
+            },
+            {
+              "label": "Shavo Odadjian recalls touring with Slayer as opening act - Ultimate Guitar",
+              "url": "https://www.ultimate-guitar.com/news/general_music_news/soad_bassist_recalls_how_slayer_fans_treated_them_as_opening_act__how_the_band_reacted.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l983",
+      "source": "tankian",
+      "target": "tommorello",
+      "reasons": [
+        {
+          "id": "r1018",
+          "type": "collaboration",
+          "text": "Co-founded the political activism organization Axis of Justice with Tom Morello in 2002",
+          "year": "2002",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Axis of Justice - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Axis_of_Justice"
             }
           ]
         }
