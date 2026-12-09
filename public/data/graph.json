@@ -6583,6 +6583,22 @@
         "supergroup",
         "chicago"
       ]
+    },
+    {
+      "id": "revco",
+      "name": "Revolting Cocks",
+      "kind": "band",
+      "note": "Industrial dance supergroup formed in 1985 by Ministry's Al Jourgensen, Front 242's Richard 23 and Luc van Acker.",
+      "scene": "uk-industrial",
+      "tags": [
+        "industrial",
+        "ebm",
+        "wax-trax"
+      ],
+      "aliases": [
+        "RevCo",
+        "The Cocks"
+      ]
     }
   ],
   "links": [
@@ -28338,6 +28354,154 @@
             {
               "label": "Pigface - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Pigface"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l994",
+      "source": "revco",
+      "target": "aljourgensen",
+      "reasons": [
+        {
+          "id": "r1029",
+          "type": "member",
+          "text": "Co-founded the Cocks with Richard 23 and Luc van Acker in 1985 and revived the band in 2004",
+          "year": "1985-1993, 2004-2010",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Revolting Cocks - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Revolting_Cocks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l995",
+      "source": "revco",
+      "target": "richard23",
+      "reasons": [
+        {
+          "id": "r1030",
+          "type": "member",
+          "text": "Front 242's Richard 23 co-founded Revolting Cocks in 1985 and sang on Big Sexy Land before quitting in 1986",
+          "year": "1985-1986, 2016-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Revolting Cocks - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Revolting_Cocks"
+            },
+            {
+              "label": "Big Sexy Land - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Big_Sexy_Land"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l996",
+      "source": "revco",
+      "target": "chrisconnelly",
+      "reasons": [
+        {
+          "id": "r1031",
+          "type": "member",
+          "text": "Joined after Richard 23's 1986 departure and sang on the band's classic records; rejoined for the 2016-2017 reunions",
+          "year": "1986-1993, 2016-2017",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Revolting Cocks - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Revolting_Cocks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l997",
+      "source": "revco",
+      "target": "paulbarker",
+      "reasons": [
+        {
+          "id": "r1032",
+          "type": "member",
+          "text": "Ministry's bassist Paul Barker joined in 1986 and played on the band's classic records; rejoined for the 2016-2017 reunions",
+          "year": "1986-1993, 2016-2017",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Revolting Cocks - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Revolting_Cocks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l998",
+      "source": "revco",
+      "target": "billrieflin",
+      "reasons": [
+        {
+          "id": "r1033",
+          "type": "member",
+          "text": "Ministry's drummer Bill Rieflin played drums, keyboards and programming with the Cocks through their classic era",
+          "year": "1986-1993",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Revolting Cocks - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Revolting_Cocks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l999",
+      "source": "revco",
+      "target": "waxtrax",
+      "reasons": [
+        {
+          "id": "r1034",
+          "type": "label",
+          "text": "Released No Devotion (1985), Big Sexy Land (1986) and Beers, Steers, and Queers (1990) on Wax Trax!",
+          "year": "1985-1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Revolting Cocks - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Revolting_Cocks"
+            },
+            {
+              "label": "Big Sexy Land - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Big_Sexy_Land"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1000",
+      "source": "revco",
+      "target": "sire",
+      "reasons": [
+        {
+          "id": "r1035",
+          "type": "label",
+          "text": "Linger Ficken' Good was released by Sire Records in 1993",
+          "year": "1993",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Revolting Cocks - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Revolting_Cocks"
             }
           ]
         }
