@@ -7161,6 +7161,20 @@
         "de-evolution"
       ],
       "aliases": []
+    },
+    {
+      "id": "drycleaning",
+      "name": "Dry Cleaning",
+      "kind": "band",
+      "scene": "post-punk",
+      "note": "South London post-punk band fronted by Florence Shaw's spoken-word vocals.",
+      "tags": [
+        "post-punk",
+        "spoken-word",
+        "london",
+        "4ad"
+      ],
+      "aliases": []
     }
   ],
   "links": [
@@ -32254,6 +32268,44 @@
             {
               "label": "Q: Are We Not Men? A: We Are Devo! - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Q._Are_We_Not_Men%3F_A:_We_Are_Devo!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "drycleaning",
+      "target": "4ad",
+      "reasons": [
+        {
+          "id": "r1191",
+          "type": "label",
+          "text": "Signed to 4AD in 2021 and released their debut album New Long Leg that April",
+          "year": "2021",
+          "verified": true,
+          "sources": [
+            {
+              "label": "New Long Leg - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/New_Long_Leg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "drycleaning",
+      "target": "bjork",
+      "reasons": [
+        {
+          "id": "r1192",
+          "type": "influence",
+          "text": "Florence Shaw has cited Björk as an influence on her lyrics",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "New Long Leg - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/New_Long_Leg"
             }
           ]
         }
