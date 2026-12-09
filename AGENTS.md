@@ -13,6 +13,7 @@ Requires Node 22+.
 ```sh
 npm ci
 npm run validate   # check the dataset; run after every data change
+npm run stats      # network report: hubs, bridges, scenes, decades, sourcing
 npx vitest run     # tests, including assertions about the dataset
 npm run build      # single-file build in dist/
 npm run dev        # dev server
@@ -123,6 +124,8 @@ update the test when the data was actually wrong.
 - `src/components/GraphCanvas.tsx`: the SVG graph, force and timeline layouts,
   image export.
 - `src/components/Panels.tsx`: node, connection and path panels.
+- `src/stats.ts`: whole-dataset statistics, shared by the Insights tab
+  (`src/components/InsightsPanel.tsx`) and `npm run stats`.
 - `src/graph.ts`: scoring, paths, year parsing. `src/layout.ts`: layout
   geometry. `src/types.ts`: data types, normalisation, search.
 - `scripts/validate-data.mjs`: the dataset validator (plain Node, no

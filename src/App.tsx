@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import GraphCanvas, { type ColorMode, type LayoutMode } from "./components/GraphCanvas";
+import { InsightsPanel } from "./components/InsightsPanel";
 import { LinkPanel, NodePanel, PathPanel } from "./components/Panels";
 import { Btn, KindIcon, SceneChip, Section } from "./components/ui";
 import {
@@ -34,7 +35,7 @@ import {
   type SceneMeta,
 } from "./types";
 
-type Tab = "explore" | "path";
+type Tab = "explore" | "path" | "insights";
 
 export default function App() {
   const [data, setData] = useState<GraphData>(() => emptyGraphData());
@@ -320,6 +321,7 @@ export default function App() {
       setSelectedNode(id);
       return;
     }
+    if (tab === "insights" && id) setTab("explore");
     selectNode(id);
   };
 
@@ -476,11 +478,12 @@ export default function App() {
         {/* Collapsible Sidebar (desktop left pane / mobile bottom drawer) */}
         {sidebarOpen && (
           <aside className="z-20 flex max-h-[48vh] w-full shrink-0 flex-col border-b border-white/5 bg-[#0e0e17] md:max-h-none md:w-[385px] md:border-b-0 md:border-r">
-            <nav className="grid grid-cols-2 gap-1 border-b border-white/5 p-2">
+            <nav className="grid grid-cols-3 gap-1 border-b border-white/5 p-2">
               {(
                 [
                   ["explore", "Explore"],
                   ["path", "Trace"],
+                  ["insights", "Insights"],
                 ] as [Tab, string][]
               ).map(([t, label]) => (
                 <button
@@ -587,6 +590,25 @@ export default function App() {
                   pathIndex={pathIndex}
                   setPathIndex={setPathIndex}
                   onSelectNode={(id) => setFocusRequest({ id, n: Date.now() })}
+                />
+              )}
+
+              {tab === "insights" && (
+                <InsightsPanel
+                  data={data}
+                  kindMap={kindMap}
+                  sceneMap={sceneMap}
+                  reasonMap={reasonMap}
+                  onSelectNode={(id) => {
+                    setTab("explore");
+                    selectNode(id, true);
+                  }}
+                  onSelectLink={selectLink}
+                  onTrace={(a, b) => {
+                    setFrom(a);
+                    setTo(b);
+                    setTab("path");
+                  }}
                 />
               )}
 
