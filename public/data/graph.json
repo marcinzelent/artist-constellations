@@ -7210,6 +7210,50 @@
       "aliases": [
         "Black Midi"
       ]
+    },
+    {
+      "id": "blackcountrynewroad",
+      "name": "Black Country, New Road",
+      "kind": "band",
+      "scene": "uk-experimental",
+      "note": "English avant-rock band that began in Cambridge in 2018 and shifted to shared lead vocals after Isaac Wood's departure in 2022.",
+      "tags": [
+        "avant-rock",
+        "post-rock",
+        "art-rock",
+        "windmill"
+      ],
+      "aliases": [
+        "BC,NR",
+        "BCNR"
+      ]
+    },
+    {
+      "id": "jockstrap",
+      "name": "Jockstrap",
+      "kind": "band",
+      "scene": "uk-idm",
+      "note": "London experimental pop duo of Georgia Ellery and Taylor Skye.",
+      "tags": [
+        "experimental-pop",
+        "art-pop",
+        "electronic",
+        "london"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "ninjatune",
+      "name": "Ninja Tune",
+      "kind": "label",
+      "scene": "uk-electronic",
+      "note": "London independent electronic label founded by Coldcut in 1990.",
+      "tags": [
+        "electronic",
+        "independent",
+        "london"
+      ],
+      "aliases": []
     }
   ],
   "links": [
@@ -32404,6 +32448,86 @@
             {
               "label": "Geordie Greep - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Geordie_Greep"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "blackcountrynewroad",
+      "target": "jockstrap",
+      "reasons": [
+        {
+          "id": "r1196",
+          "type": "member",
+          "text": "Georgia Ellery is a member of both bands, having co-founded Jockstrap in 2017 and Black Country, New Road in 2018",
+          "year": "2018-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Black Country, New Road - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Black_Country,_New_Road"
+            },
+            {
+              "label": "Jockstrap (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Jockstrap_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "blackcountrynewroad",
+      "target": "ninjatune",
+      "reasons": [
+        {
+          "id": "r1197",
+          "type": "label",
+          "text": "Signed to Ninja Tune in 2020 and released For the First Time (2021) and Ants from Up There (2022) on the label",
+          "year": "2020-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Black Country, New Road - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Black_Country,_New_Road"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "jockstrap",
+      "target": "warprecords",
+      "reasons": [
+        {
+          "id": "r1198",
+          "type": "label",
+          "text": "Signed to Warp Records in 2020 and released their EP Wicked City on the label",
+          "year": "2020",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Jockstrap (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Jockstrap_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "jockstrap",
+      "target": "roughtrade",
+      "reasons": [
+        {
+          "id": "r1199",
+          "type": "label",
+          "text": "Signed to Rough Trade in 2021 and released their debut album I Love You Jennifer B on the label in 2022",
+          "year": "2021-2022",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Jockstrap (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Jockstrap_(band)"
             }
           ]
         }
