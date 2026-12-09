@@ -6699,6 +6699,30 @@
       "aliases": [
         "Babs Santini"
       ]
+    },
+    {
+      "id": "kingcrimson",
+      "name": "King Crimson",
+      "kind": "band",
+      "note": "Robert Fripp's progressive rock institution, formed in London in 1968 and endlessly re-formed across five decades.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "prog",
+        "art-rock",
+        "experimental"
+      ]
+    },
+    {
+      "id": "fripp",
+      "name": "Robert Fripp",
+      "kind": "person",
+      "note": "King Crimson's founder and sole constant member, guitarist and producer on Bowie, Eno and Peter Gabriel sessions.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "guitar",
+        "prog",
+        "production"
+      ]
     }
   ],
   "links": [
@@ -28972,6 +28996,147 @@
             {
               "label": "Death in June - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Death_in_June"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1019",
+      "source": "kingcrimson",
+      "target": "fripp",
+      "reasons": [
+        {
+          "id": "r1054",
+          "type": "member",
+          "text": "Founded King Crimson in 1968 and was its sole constant member and primary composer",
+          "year": "1968-1974, 1981-1984, 1994-2008, 2013-2021",
+          "verified": true,
+          "sources": [
+            {
+              "label": "King Crimson - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/King_Crimson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1020",
+      "source": "kingcrimson",
+      "target": "billrieflin",
+      "reasons": [
+        {
+          "id": "r1055",
+          "type": "member",
+          "text": "Bill Rieflin was a member of King Crimson from 2013 until his death in 2020, first on drums and later on keyboards",
+          "year": "2013-2020",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bill Rieflin - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bill_Rieflin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1021",
+      "source": "billrieflin",
+      "target": "swans",
+      "reasons": [
+        {
+          "id": "r1056",
+          "type": "member",
+          "text": "Played on Swans records from The Great Annihilator (1995) through The Glowing Man (2016) and is credited as an honorary Swan",
+          "year": "1995-2016",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bill Rieflin - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bill_Rieflin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1022",
+      "source": "fripp",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r1057",
+          "type": "collaboration",
+          "text": "Played the feedback-drenched lead guitar on Bowie's Heroes album, including the title track",
+          "year": "1977",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Robert Fripp discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Robert_Fripp_discography"
+            },
+            {
+              "label": "Robert Fripp - AllMusic",
+              "url": "https://www.allmusic.com/artist/mn0000238440"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1023",
+      "source": "fripp",
+      "target": "peter",
+      "reasons": [
+        {
+          "id": "r1058",
+          "type": "production",
+          "text": "Produced Peter Gabriel's second self-titled solo album, adding Frippertronics textures to the sessions",
+          "year": "1978",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Robert Fripp discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Robert_Fripp_discography"
+            }
+          ]
+        },
+        {
+          "id": "r1059",
+          "type": "collaboration",
+          "text": "Played electric and classical guitar and banjo on Peter Gabriel's first solo album",
+          "year": "1977",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Robert Fripp discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Robert_Fripp_discography"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1024",
+      "source": "fripp",
+      "target": "brianeno",
+      "reasons": [
+        {
+          "id": "r1060",
+          "type": "collaboration",
+          "text": "Recorded the pioneering Frippertronics albums (No Pussyfooting) and Evening Star with Brian Eno",
+          "year": "1973-1975",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Robert Fripp - AllMusic",
+              "url": "https://www.allmusic.com/artist/mn0000238440"
+            },
+            {
+              "label": "Robert Fripp discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Robert_Fripp_discography"
             }
           ]
         }
