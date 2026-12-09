@@ -6966,6 +6966,70 @@
       "aliases": [
         "Rustin Man"
       ]
+    },
+    {
+      "id": "neworder",
+      "name": "New Order",
+      "kind": "band",
+      "note": "Manchester band formed in 1980 from the surviving members of Joy Division with Gillian Gilbert, fusing post-punk with club electronics.",
+      "scene": "post-punk",
+      "tags": [
+        "synth-pop",
+        "post-punk",
+        "manchester"
+      ]
+    },
+    {
+      "id": "stephenmorris",
+      "name": "Stephen Morris",
+      "kind": "person",
+      "note": "Drummer and percussionist of Joy Division (1977-1980) and co-founder of New Order (1980-present).",
+      "scene": "post-punk",
+      "tags": [
+        "drums",
+        "post-punk",
+        "manchester"
+      ]
+    },
+    {
+      "id": "gilliangilbert",
+      "name": "Gillian Gilbert",
+      "kind": "person",
+      "note": "Keyboardist and guitarist of New Order who joined in October 1980 and helped shape the band's electronic sound.",
+      "scene": "post-punk",
+      "tags": [
+        "keyboards",
+        "guitar",
+        "manchester"
+      ]
+    },
+    {
+      "id": "electronic",
+      "name": "Electronic",
+      "kind": "band",
+      "note": "Alternative dance supergroup formed in Manchester by New Order's Bernard Sumner and The Smiths' Johnny Marr (1988-2001).",
+      "scene": "post-punk-wave",
+      "tags": [
+        "synth-pop",
+        "alt-dance",
+        "manchester"
+      ]
+    },
+    {
+      "id": "garynuman",
+      "name": "Gary Numan",
+      "kind": "person",
+      "note": "English synth-pop and industrial rock pioneer who topped the 1979 UK charts with Tubeway Army and his solo debut The Pleasure Principle.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "synth-pop",
+        "industrial-rock",
+        "london"
+      ],
+      "aliases": [
+        "Gary Webb",
+        "Tubeway Army"
+      ]
     }
   ],
   "links": [
@@ -30776,6 +30840,577 @@
             {
               "label": "Spirit of Talk Talk credits - Discogs",
               "url": "https://www.discogs.com/release/3864889-Various-Spirit-Of-Talk-Talk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1091",
+      "source": "sumner",
+      "target": "neworder",
+      "reasons": [
+        {
+          "id": "r1128",
+          "type": "member",
+          "text": "Co-founded New Order in 1980 after Ian Curtis's death, taking over lead vocals alongside guitar and synthesizers",
+          "year": "1980-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "New Order (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/New_Order_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1092",
+      "source": "hook",
+      "target": "neworder",
+      "reasons": [
+        {
+          "id": "r1129",
+          "type": "member",
+          "text": "Co-founded New Order in 1980 and played melodic lead bass across the band's first eight studio albums until 2007",
+          "year": "1980-2007",
+          "verified": true,
+          "sources": [
+            {
+              "label": "New Order (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/New_Order_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1093",
+      "source": "stephenmorris",
+      "target": "jd",
+      "reasons": [
+        {
+          "id": "r1130",
+          "type": "member",
+          "text": "Joined Warsaw in August 1977 and played drums and percussion across Joy Division's entire recording career",
+          "year": "1977-1980",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Joy Division - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Joy_Division"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1094",
+      "source": "stephenmorris",
+      "target": "neworder",
+      "reasons": [
+        {
+          "id": "r1131",
+          "type": "member",
+          "text": "Co-founded New Order in 1980 as drummer, percussionist and drum programmer",
+          "year": "1980-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "New Order (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/New_Order_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1095",
+      "source": "gilliangilbert",
+      "target": "neworder",
+      "reasons": [
+        {
+          "id": "r1132",
+          "type": "member",
+          "text": "Joined New Order in October 1980 on keyboards and guitar, playing from 1980 to 2001 and returning in 2011",
+          "year": "1980-2001, 2011-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "New Order (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/New_Order_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1096",
+      "source": "neworder",
+      "target": "factory",
+      "reasons": [
+        {
+          "id": "r1133",
+          "type": "label",
+          "text": "Released their first five studio albums and landmark 12-inch single \"Blue Monday\" on Factory Records until the label's 1992 collapse",
+          "year": "1981-1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "New Order discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/New_Order_discography"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1097",
+      "source": "hannett",
+      "target": "neworder",
+      "reasons": [
+        {
+          "id": "r1134",
+          "type": "production",
+          "text": "Produced New Order's debut single \"Ceremony\" and their 1981 debut album Movement",
+          "year": "1981",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Movement (New Order album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Movement_(New_Order_album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1098",
+      "source": "neworder",
+      "target": "mute",
+      "reasons": [
+        {
+          "id": "r1135",
+          "type": "label",
+          "text": "Signed to Mute Records in September 2014 and released their tenth studio album Music Complete on the label",
+          "year": "2014-2015",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Music Complete - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Music_Complete"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1099",
+      "source": "neworder",
+      "target": "pil",
+      "reasons": [
+        {
+          "id": "r1136",
+          "type": "touring",
+          "text": "Toured the United States and Canada together with Public Image Ltd and the Sugarcubes on the summer 1989 Monsters of Alternative Rock tour",
+          "year": "1989",
+          "verified": true,
+          "sources": [
+            {
+              "label": "New Order (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/New_Order_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1100",
+      "source": "neworder",
+      "target": "chemical",
+      "reasons": [
+        {
+          "id": "r1137",
+          "type": "production",
+          "text": "The Chemical Brothers co-wrote and produced New Order's 2002 single \"Here to Stay\" for the 24 Hour Party People soundtrack",
+          "year": "2002",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Here to Stay (New Order song) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Here_to_Stay_(New_Order_song)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1101",
+      "source": "rowlands",
+      "target": "neworder",
+      "reasons": [
+        {
+          "id": "r1138",
+          "type": "production",
+          "text": "Chemical Brothers member Tom Rowlands produced \"Singularity\" and \"Unlearn This Hatred\" on New Order's album Music Complete",
+          "year": "2015",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Music Complete - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Music_Complete"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1102",
+      "source": "iggypop",
+      "target": "neworder",
+      "reasons": [
+        {
+          "id": "r1139",
+          "type": "collaboration",
+          "text": "Performed lead spoken-word vocals on \"Stray Dog\" on New Order's 2015 album Music Complete",
+          "year": "2015",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Music Complete - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Music_Complete"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1103",
+      "source": "neworder",
+      "target": "kraftwerk",
+      "reasons": [
+        {
+          "id": "r1140",
+          "type": "influence",
+          "text": "Sampled choir sounds from Kraftwerk's \"Uranium\" on \"Blue Monday\" and cited Kraftwerk as a primary inspiration for their turn to electronic music",
+          "year": "1982-1983",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Blue Monday (New Order song) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Blue_Monday_(New_Order_song)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1104",
+      "source": "stephenmorris",
+      "target": "nin",
+      "reasons": [
+        {
+          "id": "r1141",
+          "type": "production",
+          "text": "Remixed \"Zero-Sum\" (and \"God Given\" on vinyl) with Gillian Gilbert as The Other Two for Nine Inch Nails' Year Zero Remixed",
+          "year": "2007",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Year Zero Remixed - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Year_Zero_Remixed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1105",
+      "source": "gilliangilbert",
+      "target": "nin",
+      "reasons": [
+        {
+          "id": "r1142",
+          "type": "production",
+          "text": "Remixed \"Zero-Sum\" (and \"God Given\" on vinyl) with Stephen Morris as The Other Two for Nine Inch Nails' Year Zero Remixed",
+          "year": "2007",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Year Zero Remixed - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Year_Zero_Remixed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1106",
+      "source": "sumner",
+      "target": "electronic",
+      "reasons": [
+        {
+          "id": "r1143",
+          "type": "member",
+          "text": "Co-founded Electronic in 1988 with Johnny Marr as vocalist, guitarist, keyboardist and lyricist across three studio albums",
+          "year": "1988-2001",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Electronic (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Electronic_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1107",
+      "source": "johnnymarr",
+      "target": "electronic",
+      "reasons": [
+        {
+          "id": "r1144",
+          "type": "member",
+          "text": "Co-founded Electronic in 1988 with Bernard Sumner after leaving The Smiths, playing guitar, bass and keyboards",
+          "year": "1988-2001",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Electronic (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Electronic_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1108",
+      "source": "electronic",
+      "target": "factory",
+      "reasons": [
+        {
+          "id": "r1145",
+          "type": "label",
+          "text": "Released their self-titled debut album Electronic in the UK on Factory Records",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Electronic (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Electronic_(album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1109",
+      "source": "karlbartos",
+      "target": "electronic",
+      "reasons": [
+        {
+          "id": "r1146",
+          "type": "collaboration",
+          "text": "Former Kraftwerk percussionist Karl Bartos co-wrote and performed on six songs on Electronic's second album Raise the Pressure",
+          "year": "1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Raise the Pressure - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Raise_the_Pressure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1110",
+      "source": "garynuman",
+      "target": "beggarsbanquet",
+      "reasons": [
+        {
+          "id": "r1147",
+          "type": "label",
+          "text": "Signed to Beggars Banquet Records in 1978, releasing Tubeway Army's Replicas and his UK number-one solo debut The Pleasure Principle on the label",
+          "year": "1978-1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Pleasure Principle (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Pleasure_Principle_(album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1111",
+      "source": "garynuman",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r1148",
+          "type": "influence",
+          "text": "Cited David Bowie's 1977 album Low, particularly \"Speed of Life\" and \"Breaking Glass\", as a key influence on his breakthrough synth-rock work",
+          "year": "1978-1979",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Replicas (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Replicas_(album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1112",
+      "source": "garynuman",
+      "target": "kraftwerk",
+      "reasons": [
+        {
+          "id": "r1149",
+          "type": "influence",
+          "text": "Cited Kraftwerk's 1978 album The Man-Machine as a central influence on Replicas (1979) and Dance (1981)",
+          "year": "1979-1981",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Replicas (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Replicas_(album)"
+            },
+            {
+              "label": "Dance (Gary Numan album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dance_(Gary_Numan_album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1113",
+      "source": "garynuman",
+      "target": "brianeno",
+      "reasons": [
+        {
+          "id": "r1150",
+          "type": "influence",
+          "text": "Cited Brian Eno's ambient and electronic records as a direct inspiration for his experimental 1981 album Dance",
+          "year": "1981",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Dance (Gary Numan album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dance_(Gary_Numan_album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1114",
+      "source": "garynuman",
+      "target": "burroughs",
+      "reasons": [
+        {
+          "id": "r1151",
+          "type": "influence",
+          "text": "Drew on William S. Burroughs's imagery for the lyrics of his 1981 album Dance",
+          "year": "1981",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Dance (Gary Numan album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dance_(Gary_Numan_album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1115",
+      "source": "nin",
+      "target": "garynuman",
+      "reasons": [
+        {
+          "id": "r1152",
+          "type": "influence",
+          "text": "Nine Inch Nails covered Gary Numan's \"Metal\" on Things Falling Apart (2000), with Trent Reznor calling Numan's work \"vitally important and a huge inspiration\"",
+          "year": "2000",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Things Falling Apart - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Things_Falling_Apart"
+            },
+            {
+              "label": "Gary Numan - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Gary_Numan"
+            }
+          ]
+        },
+        {
+          "id": "r1153",
+          "type": "collaboration",
+          "text": "Gary Numan joined Nine Inch Nails onstage in London and Los Angeles in 2009 and again in Las Vegas in 2018 to perform \"Metal\" and \"Cars\" together",
+          "year": "2009, 2018",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Gary Numan joins Nine Inch Nails onstage in London - NME",
+              "url": "https://www.nme.com/news/music/nine-inch-nails-131-1312825"
+            },
+            {
+              "label": "Gary Numan - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Gary_Numan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1116",
+      "source": "grohl",
+      "target": "garynuman",
+      "reasons": [
+        {
+          "id": "r1154",
+          "type": "collaboration",
+          "text": "Covered \"Down in the Park\" with Foo Fighters and collaborated with Gary Numan on the 1996 compilation Songs in the Key of X, citing Numan as an influence",
+          "year": "1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Gary Numan - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Gary_Numan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1117",
+      "source": "garynuman",
+      "target": "rhysfulber",
+      "reasons": [
+        {
+          "id": "r1155",
+          "type": "production",
+          "text": "Front Line Assembly's Rhys Fulber co-produced Fear Factory's 1999 hit cover of \"Cars\" featuring guest vocals by Gary Numan",
+          "year": "1998-1999",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Obsolete (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Obsolete_(album)"
             }
           ]
         }
