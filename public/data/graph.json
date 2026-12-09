@@ -6891,6 +6891,81 @@
         "Lemmy Kilmister",
         "Ian Fraser Kilmister"
       ]
+    },
+    {
+      "id": "cranberries",
+      "name": "The Cranberries",
+      "kind": "band",
+      "note": "Limerick alternative rock band (1989-2019) fronted by Dolores O'Riordan, blending jangle-pop guitars with Irish vocal inflections.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "alt-rock",
+        "jangle-pop",
+        "ireland"
+      ]
+    },
+    {
+      "id": "doloresoriordan",
+      "name": "Dolores O'Riordan",
+      "kind": "person",
+      "note": "Lead vocalist, guitarist and lyricist of The Cranberries from 1990 until her death in 2018.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "vocals",
+        "guitar",
+        "ireland"
+      ]
+    },
+    {
+      "id": "stephenstreet",
+      "name": "Stephen Street",
+      "kind": "person",
+      "note": "English record producer and engineer best known for his work with The Smiths, Morrissey and The Cranberries.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "producer",
+        "engineer",
+        "indie-rock"
+      ]
+    },
+    {
+      "id": "talktalk",
+      "name": "Talk Talk",
+      "kind": "band",
+      "note": "London band (1981-1991) led by Mark Hollis that evolved from synth-pop hits to the pioneering post-rock albums Spirit of Eden and Laughing Stock.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-rock",
+        "synth-pop",
+        "london"
+      ]
+    },
+    {
+      "id": "markhollis",
+      "name": "Mark Hollis",
+      "kind": "person",
+      "note": "Co-founder, lead singer and principal songwriter of Talk Talk (1955-2019), who released one minimalist solo album before retiring from music.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "vocals",
+        "songwriting",
+        "post-rock"
+      ]
+    },
+    {
+      "id": "paulwebb",
+      "name": "Paul Webb",
+      "kind": "person",
+      "note": "Founding bassist of Talk Talk who later recorded as Rustin Man, including the 2002 album Out of Season with Beth Gibbons.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "bass",
+        "post-rock",
+        "production"
+      ],
+      "aliases": [
+        "Rustin Man"
+      ]
     }
   ],
   "links": [
@@ -30300,6 +30375,407 @@
             {
               "label": "Under Cöver - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Under_C%C3%B6ver"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1072",
+      "source": "doloresoriordan",
+      "target": "cranberries",
+      "reasons": [
+        {
+          "id": "r1109",
+          "type": "member",
+          "text": "Joined The Cranberries as lead vocalist and lyricist in 1990 and fronted the band until her death in 2018",
+          "year": "1990-2018",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Cranberries - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Cranberries"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1073",
+      "source": "cranberries",
+      "target": "island",
+      "reasons": [
+        {
+          "id": "r1110",
+          "type": "label",
+          "text": "Signed to Island Records and released Everybody Else Is Doing It, So Why Can't We? (1993) and No Need to Argue (1994) on the label",
+          "year": "1991-1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Everybody Else Is Doing It, So Why Can't We? - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Everybody_Else_Is_Doing_It,_So_Why_Can%27t_We%3F"
+            },
+            {
+              "label": "No Need to Argue - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/No_Need_to_Argue"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1074",
+      "source": "stephenstreet",
+      "target": "cranberries",
+      "reasons": [
+        {
+          "id": "r1111",
+          "type": "production",
+          "text": "Produced The Cranberries' breakthrough albums Everybody Else Is Doing It, So Why Can't We? (1993) and No Need to Argue (1994), as well as their final album In the End (2019)",
+          "year": "1993-2019",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Stephen Street - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Stephen_Street"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1075",
+      "source": "stephenstreet",
+      "target": "thesmiths",
+      "reasons": [
+        {
+          "id": "r1112",
+          "type": "production",
+          "text": "Engineered The Smiths' studio albums from Meat Is Murder onward and co-produced their final studio album Strangeways, Here We Come",
+          "year": "1985-1987",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Stephen Street - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Stephen_Street"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1076",
+      "source": "stephenstreet",
+      "target": "morrissey",
+      "reasons": [
+        {
+          "id": "r1113",
+          "type": "production",
+          "text": "Co-wrote and produced Morrissey's solo debut album Viva Hate",
+          "year": "1988",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Stephen Street - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Stephen_Street"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1077",
+      "source": "cranberries",
+      "target": "rollingstones",
+      "reasons": [
+        {
+          "id": "r1114",
+          "type": "touring",
+          "text": "Opened European stadium dates in Germany and Italy for The Rolling Stones on the 2003 Licks Tour",
+          "year": "2003",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Licks Tour - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Licks_Tour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1078",
+      "source": "cranberries",
+      "target": "thesmiths",
+      "reasons": [
+        {
+          "id": "r1115",
+          "type": "influence",
+          "text": "Guitarist Noel Hogan modeled his jangle-pop playing on Johnny Marr and stated that at the band's beginnings \"all these roads led to The Smiths\"",
+          "year": "1989",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Cranberries - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Cranberries"
+            },
+            {
+              "label": "Noel Hogan interview - Guitar World",
+              "url": "https://www.guitarworld.com/artists/guitarists/noel-hogan-cranberries"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1079",
+      "source": "cranberries",
+      "target": "cure",
+      "reasons": [
+        {
+          "id": "r1116",
+          "type": "influence",
+          "text": "Dolores O'Riordan and Noel Hogan cited The Cure as a formative influence that shaped The Cranberries' early guitar and vocal style",
+          "year": "1989",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Cranberries - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Cranberries"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1080",
+      "source": "doloresoriordan",
+      "target": "andyrourke",
+      "reasons": [
+        {
+          "id": "r1117",
+          "type": "collaboration",
+          "text": "Formed the alternative rock trio D.A.R.K. with former Smiths bassist Andy Rourke and Olé Koretsky, releasing Science Agrees in 2016",
+          "year": "2014-2018",
+          "verified": true,
+          "sources": [
+            {
+              "label": "D.A.R.K. (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/D.A.R.K._(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1081",
+      "source": "doloresoriordan",
+      "target": "jahwobble",
+      "reasons": [
+        {
+          "id": "r1118",
+          "type": "collaboration",
+          "text": "Sang lead vocals on \"The Sun Does Rise\" on former Public Image Ltd bassist Jah Wobble's Invaders of the Heart album Take Me to God",
+          "year": "1994",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Take Me to God - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Take_Me_to_God"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1082",
+      "source": "doloresoriordan",
+      "target": "youth",
+      "reasons": [
+        {
+          "id": "r1119",
+          "type": "production",
+          "text": "Killing Joke bassist Youth produced \"Ordinary Day\", the lead single from Dolores O'Riordan's debut solo album Are You Listening?",
+          "year": "2007",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Dolores O'Riordan - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dolores_O%27Riordan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1083",
+      "source": "markhollis",
+      "target": "talktalk",
+      "reasons": [
+        {
+          "id": "r1120",
+          "type": "member",
+          "text": "Co-founded Talk Talk in 1981 and served as lead vocalist and principal songwriter until the band split in 1991",
+          "year": "1981-1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Talk Talk - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Talk_Talk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1084",
+      "source": "paulwebb",
+      "target": "talktalk",
+      "reasons": [
+        {
+          "id": "r1121",
+          "type": "member",
+          "text": "Co-founded Talk Talk in 1981 and played bass across the band's first four studio albums through Spirit of Eden",
+          "year": "1981-1988",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Talk Talk - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Talk_Talk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1085",
+      "source": "talktalk",
+      "target": "verve",
+      "reasons": [
+        {
+          "id": "r1122",
+          "type": "label",
+          "text": "Released their fifth and final studio album Laughing Stock through jazz imprint Verve Records after leaving EMI",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Laughing Stock - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laughing_Stock"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1086",
+      "source": "talktalk",
+      "target": "genesis_band",
+      "reasons": [
+        {
+          "id": "r1123",
+          "type": "touring",
+          "text": "Opened for Genesis and a reunited Peter Gabriel at the Six of the Best concert at Milton Keynes Bowl",
+          "year": "1982",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Six of the Best - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Six_of_the_Best"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1087",
+      "source": "paulwebb",
+      "target": "gibbons",
+      "reasons": [
+        {
+          "id": "r1124",
+          "type": "collaboration",
+          "text": "Recorded and co-wrote the 2002 collaborative album Out of Season with Portishead singer Beth Gibbons under his alias Rustin Man",
+          "year": "2002",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Out of Season (Beth Gibbons and Rustin Man album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Out_of_Season_(Beth_Gibbons_and_Rustin_Man_album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1088",
+      "source": "slowdive",
+      "target": "talktalk",
+      "reasons": [
+        {
+          "id": "r1125",
+          "type": "influence",
+          "text": "Slowdive's ambient post-rock third album Pygmalion was directly inspired by Talk Talk's Spirit of Eden and Laughing Stock",
+          "year": "1995",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pygmalion (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pygmalion_(album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1089",
+      "source": "radiohead",
+      "target": "talktalk",
+      "reasons": [
+        {
+          "id": "r1126",
+          "type": "influence",
+          "text": "Radiohead cited Talk Talk as an influence, with drummer Philip Selway stating in 2018 that 1988's Spirit of Eden \"redefines how you listen to music\"",
+          "year": "1988, 2018",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Talk Talk - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Talk_Talk"
+            },
+            {
+              "label": "Talk Talk's Mark Hollis Dead at 64 - Rolling Stone",
+              "url": "https://www.rollingstone.com/music/music-news/talk-talk-mark-hollis-dead-800033/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1090",
+      "source": "alanwilder",
+      "target": "talktalk",
+      "reasons": [
+        {
+          "id": "r1127",
+          "type": "influence",
+          "text": "Executive-produced the 2012 tribute double album Spirit of Talk Talk and recorded covers of \"Dum Dum Girl\" and \"Inheritance\" for it as Recoil",
+          "year": "2012",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Musicians on Mark Hollis - The Guardian",
+              "url": "https://www.theguardian.com/music/2019/feb/26/musicians-on-mark-hollis-he-found-hooks-in-places-im-still-trying-to-fathom"
+            },
+            {
+              "label": "Spirit of Talk Talk credits - Discogs",
+              "url": "https://www.discogs.com/release/3864889-Various-Spirit-Of-Talk-Talk"
             }
           ]
         }
