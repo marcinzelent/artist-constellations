@@ -6314,6 +6314,71 @@
       "aliases": [
         "Megaforce"
       ]
+    },
+    {
+      "id": "slayer",
+      "name": "Slayer",
+      "kind": "band",
+      "scene": "metal",
+      "note": "California thrash metal band formed in 1981 by Kerry King, Jeff Hanneman, Tom Araya and Dave Lombardo.",
+      "tags": [
+        "thrash-metal",
+        "california"
+      ]
+    },
+    {
+      "id": "judaspriest",
+      "name": "Judas Priest",
+      "kind": "band",
+      "scene": "metal",
+      "note": "English heavy metal band formed in Birmingham in 1969 and fronted by Rob Halford since 1973.",
+      "tags": [
+        "heavy-metal",
+        "birmingham"
+      ],
+      "aliases": [
+        "Priest"
+      ]
+    },
+    {
+      "id": "robhalford",
+      "name": "Rob Halford",
+      "kind": "person",
+      "scene": "metal",
+      "note": "Singer of Judas Priest who also fronted Fight, Two and his own band Halford.",
+      "tags": [
+        "heavy-metal",
+        "vocalist",
+        "birmingham"
+      ],
+      "aliases": [
+        "Robert John Arthur Halford"
+      ]
+    },
+    {
+      "id": "davelombardo",
+      "name": "Dave Lombardo",
+      "kind": "person",
+      "scene": "metal",
+      "note": "Cuban-born drummer and founding member of Slayer who has also played with Fantômas, Testament, Mr. Bungle and Suicidal Tendencies.",
+      "tags": [
+        "thrash-metal",
+        "drummer"
+      ],
+      "aliases": [
+        "David Lombardo"
+      ]
+    },
+    {
+      "id": "paulbostaph",
+      "name": "Paul Bostaph",
+      "kind": "person",
+      "scene": "metal",
+      "note": "Thrash metal drummer who has played in Forbidden, Slayer, Exodus and Testament.",
+      "tags": [
+        "thrash-metal",
+        "drummer"
+      ]
     }
   ],
   "links": [
@@ -26853,6 +26918,291 @@
             {
               "label": "Angel Witch - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Angel_Witch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l941",
+      "source": "slayer",
+      "target": "judaspriest",
+      "reasons": [
+        {
+          "id": "r975",
+          "type": "influence",
+          "text": "Covered Judas Priest's \"Dissident Aggressor\" on South of Heaven, a favourite of Jeff Hanneman and Kerry King and Slayer's first cover on a studio album.",
+          "directed": true,
+          "year": "1988",
+          "verified": true,
+          "sources": [
+            {
+              "label": "South of Heaven - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/South_of_Heaven"
+            },
+            {
+              "label": "Slayer's 'South of Heaven': 8 Facts Only Superfans Would Know - Loudwire",
+              "url": "https://loudwire.com/slayer-south-of-heaven-facts/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l942",
+      "source": "slayer",
+      "target": "davelombardo",
+      "reasons": [
+        {
+          "id": "r976",
+          "type": "member",
+          "text": "Founding drummer of Slayer, in the band from 1981 to 1986, 1987 to 1992 and 2001 to 2013.",
+          "year": "1981-1986, 1987-1992, 2001-2013",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Slayer - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Slayer"
+            },
+            {
+              "label": "Dave Lombardo - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dave_Lombardo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l943",
+      "source": "slayer",
+      "target": "paulbostaph",
+      "reasons": [
+        {
+          "id": "r977",
+          "type": "member",
+          "text": "Replaced Dave Lombardo in 1992 and played drums on four albums, returning in 2013 after Lombardo's second departure.",
+          "year": "1992-1996, 1997-2001, 2013-2019, 2024-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Slayer - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Slayer"
+            },
+            {
+              "label": "Paul Bostaph - Simple English Wikipedia",
+              "url": "https://simple.wikipedia.org/wiki/Paul_Bostaph"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l944",
+      "source": "testament",
+      "target": "davelombardo",
+      "reasons": [
+        {
+          "id": "r978",
+          "type": "member",
+          "text": "Played drums on The Gathering, left before its tour, and rejoined Testament for a spell in 2022 as Gene Hoglan's replacement.",
+          "year": "1998-1999, 2022-2023",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Dave Lombardo - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dave_Lombardo"
+            },
+            {
+              "label": "Testament Officially Announce Dave Lombardo Is Their New Drummer - Loudwire",
+              "url": "https://loudwire.com/testament-dave-lombardo-new-drummer/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l945",
+      "source": "testament",
+      "target": "paulbostaph",
+      "reasons": [
+        {
+          "id": "r979",
+          "type": "member",
+          "text": "Briefly replaced Louie Clemente on drums as Bostaph's Slayer career began, playing on the live EP Return to the Apocalyptic City.",
+          "year": "1993",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Testament (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Testament_(band)"
+            },
+            {
+              "label": "Paul Bostaph - Simple English Wikipedia",
+              "url": "https://simple.wikipedia.org/wiki/Paul_Bostaph"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l946",
+      "source": "slayer",
+      "target": "angelwitch",
+      "reasons": [
+        {
+          "id": "r980",
+          "type": "influence",
+          "text": "Named among the thrash bands who have cited Angel Witch as an influence.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Angel Witch - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Angel_Witch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l947",
+      "source": "robhalford",
+      "target": "judaspriest",
+      "reasons": [
+        {
+          "id": "r981",
+          "type": "member",
+          "text": "Singer of Judas Priest from 1973 to 1992 and again from 2003 onwards.",
+          "year": "1973-1992, 2003-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Judas Priest - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Judas_Priest"
+            },
+            {
+              "label": "Rob Halford - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Rob_Halford"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l948",
+      "source": "robhalford",
+      "target": "blacksabbath",
+      "reasons": [
+        {
+          "id": "r982",
+          "type": "touring",
+          "text": "Fronted Black Sabbath at the final shows of Ozzy Osbourne's 1992 No More Tours when Ronnie James Dio refused to open, and again in 2004 when bronchitis kept Ozzy from singing Black Sabbath's Ozzfest headline set.",
+          "year": "1992, 2004",
+          "verified": true,
+          "sources": [
+            {
+              "label": "What happened when Rob Halford briefly became Black Sabbath's frontman - Louder",
+              "url": "https://www.loudersound.com/features/what-happened-when-rob-halford-briefly-became-black-sabbaths-frontman"
+            },
+            {
+              "label": "Flashback: Rob Halford Fronts Black Sabbath in 1992 - Rolling Stone",
+              "url": "https://www.rollingstone.com/music/music-news/flashback-rob-halford-fronts-black-sabbath-in-1992-49735/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l949",
+      "source": "robhalford",
+      "target": "reznor",
+      "reasons": [
+        {
+          "id": "r983",
+          "type": "production",
+          "text": "Trent Reznor was executive producer of Voyeurs, the only album by Halford's industrial project Two.",
+          "year": "1998",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Voyeurs (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Voyeurs_(album)"
+            },
+            {
+              "label": "Two - Voyeurs - Discogs",
+              "url": "https://www.discogs.com/release/311251-Two-Voyeurs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l950",
+      "source": "robhalford",
+      "target": "nothingrecords",
+      "reasons": [
+        {
+          "id": "r984",
+          "type": "label",
+          "text": "Released Voyeurs, by Two (Halford and guitarist John 5), on Nothing Records.",
+          "year": "1998",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Voyeurs (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Voyeurs_(album)"
+            },
+            {
+              "label": "Two - Voyeurs - Discogs",
+              "url": "https://www.discogs.com/release/311251-Two-Voyeurs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l951",
+      "source": "robhalford",
+      "target": "daveogilvie",
+      "reasons": [
+        {
+          "id": "r985",
+          "type": "production",
+          "text": "Dave Ogilvie of Skinny Puppy co-produced and mixed Voyeurs by Halford's project Two.",
+          "year": "1998",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Voyeurs (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Voyeurs_(album)"
+            },
+            {
+              "label": "Two - Voyeurs - Discogs",
+              "url": "https://www.discogs.com/release/311251-Two-Voyeurs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l952",
+      "source": "judaspriest",
+      "target": "columbiarecords",
+      "reasons": [
+        {
+          "id": "r986",
+          "type": "label",
+          "text": "Released British Steel (1980) and Screaming for Vengeance (1982) in the US on Columbia Records.",
+          "year": "1980-1982",
+          "verified": true,
+          "sources": [
+            {
+              "label": "British Steel (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/British_Steel_(album)"
+            },
+            {
+              "label": "Screaming for Vengeance - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Screaming_for_Vengeance"
             }
           ]
         }
