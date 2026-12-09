@@ -78,6 +78,10 @@
       [
         "beastieboys",
         "slayer"
+      ],
+      [
+        "madonna",
+        "ministry"
       ]
     ]
   },
@@ -7029,6 +7033,38 @@
       "aliases": [
         "Gary Webb",
         "Tubeway Army"
+      ]
+    },
+    {
+      "id": "michaeljackson",
+      "name": "Michael Jackson",
+      "kind": "person",
+      "note": "American singer, songwriter and dancer (1958-2009) whose Epic solo albums from Off the Wall and Thriller onward reshaped global pop music and video.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "pop",
+        "r-and-b",
+        "dance"
+      ],
+      "aliases": [
+        "King of Pop",
+        "MJ"
+      ]
+    },
+    {
+      "id": "madonna",
+      "name": "Madonna",
+      "kind": "person",
+      "note": "American singer, songwriter and producer who rose out of the early-1980s New York club scene on Sire Records to continually reinvent pop and dance music.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "pop",
+        "dance-pop",
+        "electronic"
+      ],
+      "aliases": [
+        "Madonna Louise Ciccone",
+        "Queen of Pop"
       ]
     }
   ],
@@ -31411,6 +31447,389 @@
             {
               "label": "Obsolete (album) - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Obsolete_(album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1118",
+      "source": "michaeljackson",
+      "target": "epicrecords",
+      "reasons": [
+        {
+          "id": "r1156",
+          "type": "label",
+          "text": "Released his adult solo albums from Off the Wall (1979) and Thriller (1982) through Invincible (2001) on Epic Records",
+          "year": "1979-2001",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Thriller (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Thriller_(album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1119",
+      "source": "michaeljackson",
+      "target": "paulmccartney",
+      "reasons": [
+        {
+          "id": "r1157",
+          "type": "collaboration",
+          "text": "Recorded two hit duets together: \"The Girl Is Mine\" on Thriller (1982) and the US number-one single \"Say Say Say\" on McCartney's Pipes of Peace (1983)",
+          "year": "1982-1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Girl Is Mine - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Girl_Is_Mine"
+            },
+            {
+              "label": "Say Say Say - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Say_Say_Say"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1120",
+      "source": "michaeljackson",
+      "target": "mickjagger",
+      "reasons": [
+        {
+          "id": "r1158",
+          "type": "collaboration",
+          "text": "Sang lead vocals together on the 1984 top-three single \"State of Shock\" from The Jacksons' Victory album",
+          "year": "1984",
+          "verified": true,
+          "sources": [
+            {
+              "label": "State of Shock (song) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/State_of_Shock_(song)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1121",
+      "source": "michaeljackson",
+      "target": "andywarhol",
+      "reasons": [
+        {
+          "id": "r1159",
+          "type": "collaboration",
+          "text": "Andy Warhol painted the 1984 silkscreen portrait of Michael Jackson commissioned for the cover of Time magazine",
+          "year": "1984",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Michael Jackson (Warhol) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Michael_Jackson_(Warhol)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1122",
+      "source": "michaeljackson",
+      "target": "lynch",
+      "reasons": [
+        {
+          "id": "r1160",
+          "type": "collaboration",
+          "text": "David Lynch conceived and directed the surreal 30-second theatrical teaser short film promoting Michael Jackson's album Dangerous",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Dangerous commercial directed by David Lynch - Los Angeles Times",
+              "url": "https://www.latimes.com/archives/la-xpm-1991-11-10-ca-1819-story.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1123",
+      "source": "moby",
+      "target": "michaeljackson",
+      "reasons": [
+        {
+          "id": "r1161",
+          "type": "production",
+          "text": "Remixed Michael Jackson's \"Who Is It\" (1991) and \"Beat It\" (\"Moby's Sub Mix\", 1992)",
+          "year": "1991-1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Beat It - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Beat_It"
+            },
+            {
+              "label": "Moby discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Moby_discography"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1124",
+      "source": "chriscornell",
+      "target": "michaeljackson",
+      "reasons": [
+        {
+          "id": "r1162",
+          "type": "influence",
+          "text": "Recorded a slow, acoustic blues-rock rearrangement of Michael Jackson's \"Billie Jean\" on his 2007 solo album Carry On",
+          "year": "2007",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Carry On (Chris Cornell album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Carry_On_(Chris_Cornell_album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1125",
+      "source": "madonna",
+      "target": "michaeljackson",
+      "reasons": [
+        {
+          "id": "r1163",
+          "type": "personal",
+          "text": "Attended the 63rd Academy Awards together as dates in March 1991 and worked briefly on ideas for \"In the Closet\" before parting ways on the duet",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Sooner or Later (Madonna song) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sooner_or_Later_(Madonna_song)"
+            },
+            {
+              "label": "In the Closet - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/In_the_Closet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1126",
+      "source": "madonna",
+      "target": "sire",
+      "reasons": [
+        {
+          "id": "r1164",
+          "type": "label",
+          "text": "Signed to Sire Records in 1982 and released her 1980s albums from Madonna (1983) through Like a Prayer (1989) on the label",
+          "year": "1982-1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Madonna (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Madonna_(album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1127",
+      "source": "madonna",
+      "target": "warnerbros",
+      "reasons": [
+        {
+          "id": "r1165",
+          "type": "label",
+          "text": "Released her studio albums through Warner Bros. Records and its subsidiaries from her 1983 debut until Hard Candy (2008)",
+          "year": "1983-2009",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Madonna albums discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Madonna_albums_discography"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1128",
+      "source": "madonna",
+      "target": "interscope",
+      "reasons": [
+        {
+          "id": "r1166",
+          "type": "label",
+          "text": "Signed a three-album deal with Interscope Records, releasing MDNA (2012), Rebel Heart (2015) and Madame X (2019)",
+          "year": "2011-2019",
+          "verified": true,
+          "sources": [
+            {
+              "label": "MDNA (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/MDNA_(album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1129",
+      "source": "madonna",
+      "target": "beastieboys",
+      "reasons": [
+        {
+          "id": "r1167",
+          "type": "touring",
+          "text": "Beastie Boys were the opening act across Madonna's first North American concert tour, The Virgin Tour",
+          "year": "1985",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Virgin Tour - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Virgin_Tour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1130",
+      "source": "hooper",
+      "target": "madonna",
+      "reasons": [
+        {
+          "id": "r1168",
+          "type": "production",
+          "text": "Co-produced Madonna's 1994 album Bedtime Stories and co-wrote its single \"Bedtime Story\" with Björk",
+          "year": "1994",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bedtime Story (Madonna song) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bedtime_Story_(Madonna_song)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1131",
+      "source": "massive",
+      "target": "madonna",
+      "reasons": [
+        {
+          "id": "r1169",
+          "type": "collaboration",
+          "text": "Recorded a trip-hop cover of Marvin Gaye's \"I Want You\" together for the 1995 tribute album Inner City Blues, also included on Madonna's Something to Remember",
+          "year": "1995",
+          "verified": true,
+          "sources": [
+            {
+              "label": "I Want You (Marvin Gaye song) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/I_Want_You_(Marvin_Gaye_song)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1132",
+      "source": "iggypop",
+      "target": "madonna",
+      "reasons": [
+        {
+          "id": "r1170",
+          "type": "collaboration",
+          "text": "Handpicked by Madonna to perform \"Burning Up\" and \"Ray of Light\" with The Stooges at her 2008 Rock and Roll Hall of Fame induction after opening her 2004 Dublin concert",
+          "year": "2004, 2008",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Burning Up (Madonna song) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Burning_Up_(Madonna_song)"
+            },
+            {
+              "label": "Iggy Pop - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Iggy_Pop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1133",
+      "source": "montepittman",
+      "target": "madonna",
+      "reasons": [
+        {
+          "id": "r1171",
+          "type": "collaboration",
+          "text": "Taught Madonna guitar in 2000 and served as guitarist in her live touring band from the Drowned World Tour (2001) through the Madame X Tour (2020)",
+          "year": "2000-2020",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Monte Pittman - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Monte_Pittman"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1134",
+      "source": "sonicyouth",
+      "target": "madonna",
+      "reasons": [
+        {
+          "id": "r1172",
+          "type": "influence",
+          "text": "Named their side project Ciccone Youth after Madonna Louise Ciccone and covered \"Into the Groove\" as \"Into the Groove(y)\" (1986) on The Whitey Album",
+          "year": "1986-1989",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Sonic Youth - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sonic_Youth"
+            },
+            {
+              "label": "The Whitey Album - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Whitey_Album"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1135",
+      "source": "mikewatt",
+      "target": "madonna",
+      "reasons": [
+        {
+          "id": "r1173",
+          "type": "influence",
+          "text": "Recorded a cover of Madonna's \"Burning Up\" for the 1986 Ciccone Youth single with Sonic Youth and The Whitey Album",
+          "year": "1986-1989",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Whitey Album - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Whitey_Album"
             }
           ]
         }
