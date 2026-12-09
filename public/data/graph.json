@@ -70,6 +70,10 @@
       [
         "slowdive",
         "4ad"
+      ],
+      [
+        "slayer",
+        "reznor"
       ]
     ]
   },
@@ -6480,6 +6484,34 @@
       ],
       "aliases": [
         "Michael Andrew Bordin"
+      ]
+    },
+    {
+      "id": "godflesh",
+      "name": "Godflesh",
+      "kind": "band",
+      "scene": "uk-industrial",
+      "note": "Birmingham industrial metal duo formed in 1988 by Justin Broadrick and G. C. Green, built around a drum machine and down-tuned guitar.",
+      "tags": [
+        "industrial-metal",
+        "post-metal",
+        "birmingham"
+      ]
+    },
+    {
+      "id": "justinbroadrick",
+      "name": "Justin Broadrick",
+      "kind": "person",
+      "scene": "uk-industrial",
+      "note": "Guitarist, singer and programmer behind Godflesh and Jesu who earlier played in Napalm Death and Head of David.",
+      "tags": [
+        "industrial-metal",
+        "post-metal",
+        "birmingham"
+      ],
+      "aliases": [
+        "Justin K. Broadrick",
+        "JK Flesh"
       ]
     }
   ],
@@ -27708,6 +27740,166 @@
             {
               "label": "Fantômas (band) - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Fant%C3%B4mas_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l970",
+      "source": "godflesh",
+      "target": "justinbroadrick",
+      "reasons": [
+        {
+          "id": "r1005",
+          "type": "member",
+          "text": "Formed Godflesh with bassist G. C. Green in 1988 and has been its guitarist, singer and programmer.",
+          "year": "1988",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Godflesh - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Godflesh"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l971",
+      "source": "godflesh",
+      "target": "killingjoke",
+      "reasons": [
+        {
+          "id": "r1006",
+          "type": "influence",
+          "text": "Broadrick and Green regard Godflesh as a continuation of post-punk, furthering Killing Joke's sound, and Broadrick has cited Jaz Coleman as a vocal influence.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Godflesh - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Godflesh"
+            },
+            {
+              "label": "Godflesh: The Power of Positive Paradoxes - Alternative Press (March 1991)",
+              "url": "https://godflesh.com/articles/article13.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l972",
+      "source": "godflesh",
+      "target": "swans",
+      "reasons": [
+        {
+          "id": "r1007",
+          "type": "influence",
+          "text": "Broadrick introduced Swans records to his bandmates in Fall of Because and has cited Michael Gira's early Swans work as a vocal influence on Godflesh.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Godflesh - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Godflesh"
+            },
+            {
+              "label": "Godflesh: The Power of Positive Paradoxes - Alternative Press (March 1991)",
+              "url": "https://godflesh.com/articles/article13.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l973",
+      "source": "godflesh",
+      "target": "tg",
+      "reasons": [
+        {
+          "id": "r1008",
+          "type": "influence",
+          "text": "Broadrick has said Godflesh were influenced as much by Throbbing Gristle as by Black Sabbath.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Godflesh - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Godflesh"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l974",
+      "source": "godflesh",
+      "target": "blacksabbath",
+      "reasons": [
+        {
+          "id": "r1009",
+          "type": "influence",
+          "text": "Broadrick has said Godflesh were influenced as much by Black Sabbath as by Throbbing Gristle.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Godflesh - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Godflesh"
+            },
+            {
+              "label": "Godflesh: The Power of Positive Paradoxes - Alternative Press (March 1991)",
+              "url": "https://godflesh.com/articles/article13.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l975",
+      "source": "godflesh",
+      "target": "skinnypuppy",
+      "reasons": [
+        {
+          "id": "r1010",
+          "type": "touring",
+          "text": "Opened for Skinny Puppy on their Last Rights US tour, though several dates were cancelled over visa problems.",
+          "year": "1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Godflesh - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Godflesh"
+            },
+            {
+              "label": "Godflesh-centric timeline - godflesh.com",
+              "url": "https://godflesh.com/timeline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l976",
+      "source": "justinbroadrick",
+      "target": "albini",
+      "reasons": [
+        {
+          "id": "r1011",
+          "type": "production",
+          "text": "Played drums on Head of David's Dustbowl, which Steve Albini produced.",
+          "year": "1987-1988",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Head Of David - Dustbowl - Discogs",
+              "url": "https://www.discogs.com/release/368700-Head-Of-David-Dustbowl"
+            },
+            {
+              "label": "Head of David - AllMusic",
+              "url": "https://allmusic.com/artist/head-of-david-mn0000669325/biography"
             }
           ]
         }
