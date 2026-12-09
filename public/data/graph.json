@@ -7307,6 +7307,77 @@
         "washington"
       ],
       "aliases": []
+    },
+    {
+      "id": "thismortalcoil",
+      "name": "This Mortal Coil",
+      "kind": "band",
+      "scene": "dream-pop",
+      "note": "4AD collective led by label founder Ivo Watts-Russell, drawing on the label's artists (1983-1991).",
+      "tags": [
+        "dream-pop",
+        "ethereal-wave",
+        "4ad"
+      ],
+      "aliases": [
+        "TMC"
+      ]
+    },
+    {
+      "id": "ivowattsrussell",
+      "name": "Ivo Watts-Russell",
+      "kind": "person",
+      "scene": "dream-pop",
+      "note": "Founder of 4AD and leader of the This Mortal Coil collective.",
+      "tags": [
+        "4ad",
+        "label-founder"
+      ],
+      "aliases": [
+        "Ivo"
+      ]
+    },
+    {
+      "id": "pattismith",
+      "name": "Patti Smith",
+      "kind": "person",
+      "scene": "post-punk-wave",
+      "note": "New York poet and singer whose 1975 debut Horses bridged beat poetry and punk.",
+      "tags": [
+        "punk",
+        "poetry",
+        "nyc"
+      ],
+      "aliases": [
+        "Patti Smith Group"
+      ]
+    },
+    {
+      "id": "richardpatrick",
+      "name": "Richard Patrick",
+      "kind": "person",
+      "scene": "us-alt",
+      "note": "American singer and guitarist, founder and frontman of Filter.",
+      "tags": [
+        "industrial-rock",
+        "alternative-rock"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "ballard",
+      "name": "J. G. Ballard",
+      "kind": "person",
+      "scene": "lit-film",
+      "note": "English novelist of Crash and The Atrocity Exhibition (1930-2009).",
+      "tags": [
+        "novelist",
+        "science-fiction"
+      ],
+      "aliases": [
+        "James Graham Ballard",
+        "JG Ballard"
+      ]
     }
   ],
   "links": [
@@ -32690,6 +32761,490 @@
             {
               "label": "Johnny Marr - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Johnny_Marr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1165",
+      "source": "coct",
+      "target": "4ad",
+      "reasons": [
+        {
+          "id": "r1204",
+          "type": "label",
+          "text": "Signed to 4AD in 1982, which released their albums from Garlands to Heaven or Las Vegas",
+          "year": "1982-1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Cocteau Twins - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Cocteau_Twins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1166",
+      "source": "thismortalcoil",
+      "target": "4ad",
+      "reasons": [
+        {
+          "id": "r1205",
+          "type": "label",
+          "text": "This Mortal Coil's records were released by 4AD, whose founder led the collective",
+          "year": "1983-1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "This Mortal Coil - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/This_Mortal_Coil"
+            },
+            {
+              "label": "This Mortal Coil - 4AD",
+              "url": "http://www.4ad.com/artists/thismortalcoil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1167",
+      "source": "ivowattsrussell",
+      "target": "4ad",
+      "reasons": [
+        {
+          "id": "r1206",
+          "type": "label",
+          "text": "Founded the 4AD record label",
+          "year": "1980",
+          "verified": true,
+          "sources": [
+            {
+              "label": "This Mortal Coil - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/This_Mortal_Coil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1168",
+      "source": "ivowattsrussell",
+      "target": "thismortalcoil",
+      "reasons": [
+        {
+          "id": "r1207",
+          "type": "member",
+          "text": "Founded and led This Mortal Coil, a collective of 4AD musicians",
+          "year": "1983-1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "This Mortal Coil - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/This_Mortal_Coil"
+            },
+            {
+              "label": "The story of Kangaroo by This Mortal Coil - Louder",
+              "url": "https://www.loudersound.com/features/the-story-of-Kangaroo-by-this-mortal-coil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1169",
+      "source": "elizabethfraser",
+      "target": "thismortalcoil",
+      "reasons": [
+        {
+          "id": "r1208",
+          "type": "collaboration",
+          "text": "Sang This Mortal Coil's cover of Tim Buckley's \"Song to the Siren\", recorded with Robin Guthrie",
+          "year": "1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "This Mortal Coil - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/This_Mortal_Coil"
+            },
+            {
+              "label": "The story of Kangaroo by This Mortal Coil - Louder",
+              "url": "https://www.loudersound.com/features/the-story-of-Kangaroo-by-this-mortal-coil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1170",
+      "source": "robinguthrie",
+      "target": "thismortalcoil",
+      "reasons": [
+        {
+          "id": "r1209",
+          "type": "collaboration",
+          "text": "Recorded \"Song to the Siren\" with Elizabeth Fraser for This Mortal Coil's first EP",
+          "year": "1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "This Mortal Coil - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/This_Mortal_Coil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1171",
+      "source": "simonraymonde",
+      "target": "thismortalcoil",
+      "reasons": [
+        {
+          "id": "r1210",
+          "type": "collaboration",
+          "text": "Worked on This Mortal Coil's second album",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Cocteau Twins - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Cocteau_Twins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1172",
+      "source": "dcd",
+      "target": "thismortalcoil",
+      "reasons": [
+        {
+          "id": "r1211",
+          "type": "collaboration",
+          "text": "Members of Dead Can Dance took part in the This Mortal Coil collective",
+          "verified": true,
+          "sources": [
+            {
+              "label": "This Mortal Coil - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/This_Mortal_Coil"
+            },
+            {
+              "label": "The story of Kangaroo by This Mortal Coil - Louder",
+              "url": "https://www.loudersound.com/features/the-story-of-Kangaroo-by-this-mortal-coil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1173",
+      "source": "deftones",
+      "target": "cure",
+      "reasons": [
+        {
+          "id": "r1212",
+          "type": "influence",
+          "text": "Covered The Cure's \"If Only Tonight We Could Sleep\" at MTV Icon: The Cure",
+          "year": "2004",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "B-Sides & Rarities (Deftones album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/B-Sides_%26_Rarities_(Deftones_album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1174",
+      "source": "deftones",
+      "target": "thesmiths",
+      "reasons": [
+        {
+          "id": "r1213",
+          "type": "influence",
+          "text": "Covered The Smiths' \"Please, Please, Please Let Me Get What I Want\", released on B-Sides & Rarities",
+          "year": "2005",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "B-Sides & Rarities (Deftones album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/B-Sides_%26_Rarities_(Deftones_album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1175",
+      "source": "blixabargeld",
+      "target": "cave",
+      "reasons": [
+        {
+          "id": "r1214",
+          "type": "member",
+          "text": "Founding member of Nick Cave and the Bad Seeds, on guitar and backing vocals",
+          "year": "1983-2003",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Blixa Bargeld - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Blixa_Bargeld"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1176",
+      "source": "gailanndorsey",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r1215",
+          "type": "member",
+          "text": "Bassist and vocalist in Bowie's band from the 1995 Outside tour to his last tour, and on Earthling, Heathen and Reality",
+          "year": "1995-2004",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Gail Ann Dorsey - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Gail_Ann_Dorsey"
+            },
+            {
+              "label": "Gail Ann Dorsey: Bowie's Bottom End - JamBase",
+              "url": "https://www.jambase.com/article/gail-ann-dorsey-bowies-bottom-end"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1177",
+      "source": "gangoffour",
+      "target": "warnerbros",
+      "reasons": [
+        {
+          "id": "r1216",
+          "type": "label",
+          "text": "Warner Bros. released their debut album Entertainment! in North America",
+          "year": "1979",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Entertainment! - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Entertainment!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1178",
+      "source": "modestmouse",
+      "target": "epicrecords",
+      "reasons": [
+        {
+          "id": "r1217",
+          "type": "label",
+          "text": "Signed to Epic, which released The Moon & Antarctica and Good News for People Who Love Bad News",
+          "year": "2000",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Moon & Antarctica - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Moon_%26_Antarctica"
+            },
+            {
+              "label": "Good News for People Who Love Bad News - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Good_News_for_People_Who_Love_Bad_News"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1179",
+      "source": "johncale",
+      "target": "pattismith",
+      "reasons": [
+        {
+          "id": "r1218",
+          "type": "production",
+          "text": "Produced Patti Smith's debut album Horses",
+          "year": "1975",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Horses (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Horses_(album)"
+            },
+            {
+              "label": "Patti Smith - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Patti_Smith"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1180",
+      "source": "tomverlaine",
+      "target": "pattismith",
+      "reasons": [
+        {
+          "id": "r1219",
+          "type": "collaboration",
+          "text": "Played guitar on Patti Smith's debut single \"Hey Joe\" and on \"Break It Up\" from Horses",
+          "year": "1974-1975",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Tom Verlaine - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tom_Verlaine"
+            }
+          ]
+        },
+        {
+          "id": "r1220",
+          "type": "personal",
+          "text": "Dated Patti Smith in 1974",
+          "year": "1974",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Tom Verlaine - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tom_Verlaine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1181",
+      "source": "richardpatrick",
+      "target": "nin",
+      "reasons": [
+        {
+          "id": "r1221",
+          "type": "touring",
+          "text": "Touring guitarist in Nine Inch Nails' live band",
+          "year": "1989-1993",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Richard Patrick - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Richard_Patrick"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1182",
+      "source": "richardpatrick",
+      "target": "robertdeleo",
+      "reasons": [
+        {
+          "id": "r1222",
+          "type": "member",
+          "text": "Formed the band Army of Anyone with Robert and Dean DeLeo of Stone Temple Pilots",
+          "year": "2005",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Richard Patrick - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Richard_Patrick"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1183",
+      "source": "richardpatrick",
+      "target": "deandeleo",
+      "reasons": [
+        {
+          "id": "r1223",
+          "type": "member",
+          "text": "Formed the band Army of Anyone with Dean and Robert DeLeo of Stone Temple Pilots",
+          "year": "2005",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Richard Patrick - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Richard_Patrick"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1184",
+      "source": "jd",
+      "target": "ballard",
+      "reasons": [
+        {
+          "id": "r1224",
+          "type": "influence",
+          "text": "Their song \"Atrocity Exhibition\" on Closer was inspired by Ballard's novel of the same name",
+          "year": "1980",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "The Atrocity Exhibition - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Atrocity_Exhibition"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1185",
+      "source": "garynuman",
+      "target": "ballard",
+      "reasons": [
+        {
+          "id": "r1225",
+          "type": "influence",
+          "text": "Two tracks on his album Sacrifice refer to Ballard's The Atrocity Exhibition",
+          "year": "1994",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "The Atrocity Exhibition - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Atrocity_Exhibition"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1186",
+      "source": "iggypop",
+      "target": "jimmorrison",
+      "reasons": [
+        {
+          "id": "r1226",
+          "type": "influence",
+          "text": "Seeing Jim Morrison's stage antics at a Doors show at the University of Michigan shaped his own stage persona",
+          "year": "1967",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Iggy Pop - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Iggy_Pop"
             }
           ]
         }
