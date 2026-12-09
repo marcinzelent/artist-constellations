@@ -6723,6 +6723,45 @@
         "prog",
         "production"
       ]
+    },
+    {
+      "id": "whitezombie",
+      "name": "White Zombie",
+      "kind": "band",
+      "note": "Rob Zombie's New York band, which grew from noise rock into 1990s groove and industrial metal.",
+      "scene": "metal",
+      "tags": [
+        "industrial-metal",
+        "groove-metal",
+        "nyc"
+      ]
+    },
+    {
+      "id": "robzombie",
+      "name": "Rob Zombie",
+      "kind": "person",
+      "note": "White Zombie's co-founder and frontman, later a solo heavy metal artist and horror film director.",
+      "scene": "metal",
+      "tags": [
+        "vocals",
+        "industrial-metal",
+        "horror"
+      ],
+      "aliases": [
+        "Robert Bartleh Cummings"
+      ]
+    },
+    {
+      "id": "johntempesta",
+      "name": "John Tempesta",
+      "kind": "person",
+      "note": "Drummer for Exodus, Testament, White Zombie and Rob Zombie's solo band, and later The Cult.",
+      "scene": "metal",
+      "tags": [
+        "drums",
+        "thrash",
+        "metal"
+      ]
     }
   ],
   "links": [
@@ -29137,6 +29176,154 @@
             {
               "label": "Robert Fripp discography - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Robert_Fripp_discography"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1025",
+      "source": "whitezombie",
+      "target": "robzombie",
+      "reasons": [
+        {
+          "id": "r1061",
+          "type": "member",
+          "text": "Co-founded White Zombie in 1985 and was its lead vocalist until 1998",
+          "year": "1985-1998",
+          "verified": true,
+          "sources": [
+            {
+              "label": "White Zombie (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/White_Zombie_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1026",
+      "source": "whitezombie",
+      "target": "johntempesta",
+      "reasons": [
+        {
+          "id": "r1062",
+          "type": "member",
+          "text": "Joined on drums in 1994 and played on Astro-Creep: 2000",
+          "year": "1994-1998",
+          "verified": true,
+          "sources": [
+            {
+              "label": "White Zombie (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/White_Zombie_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1027",
+      "source": "johntempesta",
+      "target": "testament",
+      "reasons": [
+        {
+          "id": "r1063",
+          "type": "member",
+          "text": "Was Testament's drummer when they recorded Low in 1994, leaving to join White Zombie",
+          "year": "1994",
+          "verified": true,
+          "sources": [
+            {
+              "label": "John Tempesta on a White Zombie classic - MusicRadar",
+              "url": "https://www.musicradar.com/news/drums/john-tempesta-on-a-white-zombie-classic-627576"
+            },
+            {
+              "label": "White Zombie (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/White_Zombie_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1028",
+      "source": "robzombie",
+      "target": "johntempesta",
+      "reasons": [
+        {
+          "id": "r1064",
+          "type": "member",
+          "text": "Drummed for Rob Zombie's solo band on Hellbilly Deluxe and The Sinister Urge",
+          "year": "1998-2001",
+          "verified": true,
+          "sources": [
+            {
+              "label": "White Zombie (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/White_Zombie_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1029",
+      "source": "whitezombie",
+      "target": "testament",
+      "reasons": [
+        {
+          "id": "r1065",
+          "type": "touring",
+          "text": "Toured with Testament among others on the two-and-a-half-year La Sexorcisto tour",
+          "year": "1992-1994",
+          "verified": true,
+          "sources": [
+            {
+              "label": "White Zombie (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/White_Zombie_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1030",
+      "source": "whitezombie",
+      "target": "kyuss",
+      "reasons": [
+        {
+          "id": "r1066",
+          "type": "touring",
+          "text": "Toured with Kyuss among others on the La Sexorcisto tour",
+          "year": "1992-1994",
+          "verified": true,
+          "sources": [
+            {
+              "label": "White Zombie (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/White_Zombie_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1031",
+      "source": "robzombie",
+      "target": "alicecooper",
+      "reasons": [
+        {
+          "id": "r1067",
+          "type": "touring",
+          "text": "Co-headlined the Gruesome Twosome Tour and Halloween Hootenanny with Alice Cooper in 2010",
+          "year": "2010",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Hellbilly Deluxe 2 World Tour - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Hellbilly_Deluxe_2_World_Tour"
+            },
+            {
+              "label": "Rob Zombie, Alice Cooper: 'The Gruesome Twosome Tour' dates announced - Blabbermouth",
+              "url": "https://blabbermouth.net/news/rob-zombie-alice-cooper-the-gruesome-twosome-tour-dates-announced"
             }
           ]
         }
