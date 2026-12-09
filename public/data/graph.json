@@ -6849,6 +6849,48 @@
       "aliases": [
         "Keef"
       ]
+    },
+    {
+      "id": "dio",
+      "name": "Dio",
+      "kind": "band",
+      "note": "Heavy metal band formed in 1982 by vocalist Ronnie James Dio and drummer Vinny Appice after leaving Black Sabbath, active until Dio's death in 2010.",
+      "scene": "metal",
+      "tags": [
+        "heavy-metal",
+        "los-angeles"
+      ]
+    },
+    {
+      "id": "motorhead",
+      "name": "Motörhead",
+      "kind": "band",
+      "note": "London rock and heavy metal band (1975-2015) led by Lemmy whose high-speed attack bridged punk rock and thrash metal.",
+      "scene": "metal",
+      "tags": [
+        "heavy-metal",
+        "speed-metal",
+        "london"
+      ],
+      "aliases": [
+        "Motorhead"
+      ]
+    },
+    {
+      "id": "lemmy",
+      "name": "Lemmy",
+      "kind": "person",
+      "note": "Founder, bassist, lead vocalist and sole constant member of Motörhead from 1975 until his death in 2015.",
+      "scene": "metal",
+      "tags": [
+        "bass",
+        "vocals",
+        "heavy-metal"
+      ],
+      "aliases": [
+        "Lemmy Kilmister",
+        "Ian Fraser Kilmister"
+      ]
     }
   ],
   "links": [
@@ -29848,6 +29890,416 @@
             {
               "label": "Sympathy for the Devil (album) - Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Sympathy_for_the_Devil_(EP)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1053",
+      "source": "ronniejamesdio",
+      "target": "dio",
+      "reasons": [
+        {
+          "id": "r1089",
+          "type": "member",
+          "text": "Founded Dio in October 1982 after leaving Black Sabbath and fronted the band until his death in 2010",
+          "year": "1982-2010",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Dio (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dio_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1054",
+      "source": "vinnyappice",
+      "target": "dio",
+      "reasons": [
+        {
+          "id": "r1090",
+          "type": "member",
+          "text": "Co-founded Dio with Ronnie James Dio after departing Black Sabbath, playing drums from 1982 to 1989 and again from 1993 to 1998",
+          "year": "1982-1989, 1993-1998",
+          "verified": true,
+          "sources": [
+            {
+              "label": "List of Dio band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Dio_band_members"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1055",
+      "source": "bobdaisley",
+      "target": "dio",
+      "reasons": [
+        {
+          "id": "r1091",
+          "type": "member",
+          "text": "Filled in on bass for Dio's Scandinavian tour dates in late 1998 after bassist Larry Dennison left the tour early",
+          "year": "1998",
+          "verified": true,
+          "sources": [
+            {
+              "label": "List of Dio band members - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_Dio_band_members"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1056",
+      "source": "dio",
+      "target": "warnerbros",
+      "reasons": [
+        {
+          "id": "r1092",
+          "type": "label",
+          "text": "Released their double-platinum debut album Holy Diver in North America on Warner Bros. Records",
+          "year": "1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Holy Diver - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Holy_Diver"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1057",
+      "source": "dio",
+      "target": "vertigo",
+      "reasons": [
+        {
+          "id": "r1093",
+          "type": "label",
+          "text": "Released Holy Diver and its singles in Europe through Vertigo Records",
+          "year": "1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Rainbow in the Dark - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Rainbow_in_the_Dark"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1058",
+      "source": "dio",
+      "target": "anthrax",
+      "reasons": [
+        {
+          "id": "r1094",
+          "type": "touring",
+          "text": "Anthrax opened for Dio on the 2004 North American tour supporting Master of the Moon",
+          "year": "2004",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Master of the Moon - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Master_of_the_Moon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1059",
+      "source": "sepultura",
+      "target": "dio",
+      "reasons": [
+        {
+          "id": "r1095",
+          "type": "influence",
+          "text": "Sepultura cited Dio among the heavy metal bands that shaped their sound",
+          "year": "1984",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Sepultura - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sepultura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1060",
+      "source": "lemmy",
+      "target": "motorhead",
+      "reasons": [
+        {
+          "id": "r1096",
+          "type": "member",
+          "text": "Founded Motörhead in 1975 as bassist, lead vocalist and primary songwriter, remaining its sole constant member until 2015",
+          "year": "1975-2015",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Motörhead - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mot%C3%B6rhead"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1061",
+      "source": "motorhead",
+      "target": "dio",
+      "reasons": [
+        {
+          "id": "r1097",
+          "type": "touring",
+          "text": "Toured Europe together on the November 1999 Monsters of the Millennium tour and toured the United States together with Iron Maiden in summer 2003",
+          "year": "1999, 2003",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Motörhead - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mot%C3%B6rhead"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1062",
+      "source": "motorhead",
+      "target": "metallica",
+      "reasons": [
+        {
+          "id": "r1098",
+          "type": "influence",
+          "text": "Recorded a Grammy-winning cover of Metallica's \"Whiplash\" (2004) after earlier covering \"Enter Sandman\" (1998)",
+          "year": "1998, 2004",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Whiplash (Metallica song) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Whiplash_(Metallica_song)"
+            },
+            {
+              "label": "Enter Sandman - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Enter_Sandman"
+            }
+          ]
+        },
+        {
+          "id": "r1099",
+          "type": "collaboration",
+          "text": "Metallica performed in costume as \"The Lemmys\" for Lemmy's 50th birthday in 1995 and released four Motörhead covers on Garage Inc. (1998)",
+          "year": "1995, 1998",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Garage Inc. - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Garage_Inc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1063",
+      "source": "motorhead",
+      "target": "judaspriest",
+      "reasons": [
+        {
+          "id": "r1100",
+          "type": "touring",
+          "text": "Toured North America together on the 1991 Operation Rock & Roll tour and again on the 2008 Metal Masters Tour",
+          "year": "1991, 2008",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Operation Rock & Roll - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Operation_Rock_&_Roll"
+            },
+            {
+              "label": "Metal Masters Tour - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Metal_Masters_Tour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1064",
+      "source": "motorhead",
+      "target": "alicecooper",
+      "reasons": [
+        {
+          "id": "r1101",
+          "type": "touring",
+          "text": "Toured the United States and Canada alongside Alice Cooper and Judas Priest on the 1991 Operation Rock & Roll tour",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Operation Rock & Roll - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Operation_Rock_&_Roll"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1065",
+      "source": "motorhead",
+      "target": "testament",
+      "reasons": [
+        {
+          "id": "r1102",
+          "type": "touring",
+          "text": "Shared the arena tour across North America on the 2008 Metal Masters Tour alongside Judas Priest and Heaven & Hell",
+          "year": "2008",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Metal Masters Tour - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Metal_Masters_Tour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1066",
+      "source": "sepultura",
+      "target": "motorhead",
+      "reasons": [
+        {
+          "id": "r1103",
+          "type": "influence",
+          "text": "Max and Igor Cavalera named Sepultura after translating Motörhead's \"Dancing on Your Grave\" (1984) and covered \"Orgasmatron\" as an Arise bonus track (1991)",
+          "year": "1984, 1991",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Sepultura - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sepultura"
+            },
+            {
+              "label": "Arise (Sepultura album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Arise_(Sepultura_album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1067",
+      "source": "motorhead",
+      "target": "laswell",
+      "reasons": [
+        {
+          "id": "r1104",
+          "type": "production",
+          "text": "Bill Laswell co-produced and engineered Motörhead's seventh studio album Orgasmatron",
+          "year": "1986",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Orgasmatron (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Orgasmatron_(album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1068",
+      "source": "lemmy",
+      "target": "ozzyosbourne",
+      "reasons": [
+        {
+          "id": "r1105",
+          "type": "collaboration",
+          "text": "Co-wrote four songs on Ozzy Osbourne's 1991 album No More Tears, including \"Mama, I'm Coming Home\" and \"Hellraiser\"",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "No More Tears - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/No_More_Tears"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1069",
+      "source": "lemmy",
+      "target": "grohl",
+      "reasons": [
+        {
+          "id": "r1106",
+          "type": "collaboration",
+          "text": "Co-wrote, sang and played bass on \"Shake Your Blood\" for Dave Grohl's 2004 heavy metal side project Probot",
+          "year": "2004",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Probot - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Probot"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1070",
+      "source": "motorhead",
+      "target": "rollingstones",
+      "reasons": [
+        {
+          "id": "r1107",
+          "type": "influence",
+          "text": "Closed their final studio album Bad Magic with a cover of The Rolling Stones' \"Sympathy for the Devil\"",
+          "year": "2015",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bad Magic - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bad_Magic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1071",
+      "source": "motorhead",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r1108",
+          "type": "influence",
+          "text": "Recorded a cover of David Bowie's \"Heroes\" during the 2015 Bad Magic sessions, released posthumously on Under Cöver in 2017",
+          "year": "2015-2017",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Under Cöver - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Under_C%C3%B6ver"
             }
           ]
         }
