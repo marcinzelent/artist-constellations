@@ -7,9 +7,10 @@ An interactive map of how musicians, writers and filmmakers connect.
 Artists, bands and labels are nodes. The lines between them carry one or more
 reasons (band membership, collaboration, production, record label, touring,
 influence and so on). More reasons, and stronger ones, draw a thicker line.
-The bundled dataset has 838 nodes and 1,222 connections across scenes from NYC no
-wave and UK industrial to Bristol trip-hop, Seattle grunge, Palm Desert stoner
-rock, prog and art rock, literature and cinema.
+The bundled dataset has 960 nodes and 1,387 connections across scenes from NYC no
+wave and UK industrial to riot grrrl and Olympia, Sheffield synth-pop, Bristol
+trip-hop, Seattle grunge, Palm Desert stoner rock, prog and art rock, the 2000s
+New York revival, literature and cinema.
 
 ## Features
 

@@ -120,11 +120,11 @@ describe("decluttered layout and label placement on public/data/graph.json", () 
   for (let i = 0; i < 105; i++) sim.tick();
   const positions = new Map(simNodes.map((n) => [n.id, n]));
 
-  it("prevents node-shape overlaps across Ministry's 43-neighbor hub", () => {
+  it("prevents node-shape overlaps across Ministry's 44-neighbor hub", () => {
     const minNeighbors = graph.links
       .filter((l) => l.source === "ministry" || l.target === "ministry")
       .map((l) => (l.source === "ministry" ? l.target : l.source));
-    expect(minNeighbors.length).toBe(43);
+    expect(minNeighbors.length).toBe(44);
 
     let shapeOverlaps = 0;
     for (let i = 0; i < minNeighbors.length; i++) {
@@ -205,7 +205,7 @@ describe("decluttered layout and label placement on public/data/graph.json", () 
       });
 
       if (zoomScale < 1.85) {
-        // Hub with 43 links suppresses mass link-pill spam at normal zoom
+        // Hub with 44 links suppresses mass link-pill spam at normal zoom
         expect(linkLabels.size).toBe(0);
       }
       const linkBoxes = [...linkLabels.values()].map((ll) => ll.box);
@@ -222,8 +222,8 @@ describe("decluttered layout and label placement on public/data/graph.json", () 
 
   it("keeps isolated Ministry and The Fall constellation labels collision-free", () => {
     for (const [hubId, expectedPositionCount, expectedLabelCount] of [
-      // Ministry's 43 neighbors plus the hub produce 44 positions; one neighbor label cannot be placed without overlap.
-      ["ministry", 44, 43],
+      // Ministry's 44 neighbors plus the hub produce 45 positions, all of which can be labelled.
+      ["ministry", 45, 45],
       ["thefall", 48, 48],
     ] as const) {
       const isoPos = computeIsolatedRadialPositions(hubId, graph.nodes, graph.links, stats, reasonMap);

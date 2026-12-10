@@ -118,6 +118,26 @@
       [
         "warrenellis",
         "burroughs"
+      ],
+      [
+        "tonylevin",
+        "cobain"
+      ],
+      [
+        "jameschance",
+        "bowie"
+      ],
+      [
+        "howardshore",
+        "ballard"
+      ],
+      [
+        "tobivail",
+        "lydia"
+      ],
+      [
+        "davevanian",
+        "siouxsie"
       ]
     ]
   },
@@ -7675,6 +7695,1468 @@
         "idm",
         "electronic",
         "scotland"
+      ]
+    },
+    {
+      "id": "sisters",
+      "name": "The Sisters of Mercy",
+      "kind": "band",
+      "note": "Leeds gothic rock band formed in 1980 by Andrew Eldritch and Gary Marx, built around a drum machine and Eldritch's baritone.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "gothic-rock",
+        "post-punk",
+        "leeds"
+      ]
+    },
+    {
+      "id": "eldritch",
+      "name": "Andrew Eldritch",
+      "kind": "person",
+      "note": "Singer, songwriter and only constant member of the Sisters of Mercy; also recorded as the Sisterhood.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "gothic-rock",
+        "post-punk",
+        "leeds"
+      ]
+    },
+    {
+      "id": "garymarx",
+      "name": "Gary Marx",
+      "kind": "person",
+      "note": "Guitarist who co-founded the Sisters of Mercy with Andrew Eldritch in 1980 and left in 1985.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "gothic-rock",
+        "post-punk",
+        "leeds"
+      ]
+    },
+    {
+      "id": "waynehussey",
+      "name": "Wayne Hussey",
+      "kind": "person",
+      "note": "Guitarist and songwriter of the Sisters of Mercy from 1983 to 1985 who went on to found the Mission.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "gothic-rock",
+        "post-punk",
+        "leeds"
+      ]
+    },
+    {
+      "id": "craigadams",
+      "name": "Craig Adams",
+      "kind": "person",
+      "note": "Bassist of the Sisters of Mercy from 1981 to 1985 and a co-founder of the Mission.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "gothic-rock",
+        "post-punk",
+        "leeds"
+      ]
+    },
+    {
+      "id": "patriciamorrison",
+      "name": "Patricia Morrison",
+      "kind": "person",
+      "note": "American bassist of the Bags and the Gun Club who later played in the Sisters of Mercy and the Damned.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "gothic-rock",
+        "punk",
+        "los-angeles"
+      ]
+    },
+    {
+      "id": "mission",
+      "name": "The Mission",
+      "kind": "band",
+      "note": "Gothic rock band formed in 1986 by former Sisters of Mercy members Wayne Hussey and Craig Adams.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "gothic-rock",
+        "post-punk",
+        "leeds"
+      ]
+    },
+    {
+      "id": "simonhinkler",
+      "name": "Simon Hinkler",
+      "kind": "person",
+      "note": "Guitarist in the Mission's classic 1980s line-up.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "gothic-rock",
+        "post-punk",
+        "leeds"
+      ]
+    },
+    {
+      "id": "mickbrown",
+      "name": "Mick Brown",
+      "kind": "person",
+      "note": "Drummer of the Mission from their formation in 1986.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "gothic-rock",
+        "post-punk",
+        "leeds"
+      ]
+    },
+    {
+      "id": "damned",
+      "name": "The Damned",
+      "kind": "band",
+      "note": "London punk band formed in 1976 that released the first UK punk single, \"New Rose\", and the first UK punk album.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "punk",
+        "gothic-rock",
+        "london"
+      ]
+    },
+    {
+      "id": "davevanian",
+      "name": "Dave Vanian",
+      "kind": "person",
+      "note": "Lead singer of the Damned since their formation in 1976.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "punk",
+        "gothic-rock",
+        "london"
+      ]
+    },
+    {
+      "id": "captainsensible",
+      "name": "Captain Sensible",
+      "kind": "person",
+      "note": "Bassist and guitarist of the Damned who later had solo hits.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "punk",
+        "gothic-rock",
+        "london"
+      ]
+    },
+    {
+      "id": "ratscabies",
+      "name": "Rat Scabies",
+      "kind": "person",
+      "note": "Drummer and co-founder of the Damned.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "punk",
+        "gothic-rock",
+        "london"
+      ]
+    },
+    {
+      "id": "brianjames",
+      "name": "Brian James",
+      "kind": "person",
+      "note": "Guitarist and principal songwriter of the Damned, who wrote \"New Rose\".",
+      "scene": "post-punk-wave",
+      "tags": [
+        "punk",
+        "gothic-rock",
+        "london"
+      ]
+    },
+    {
+      "id": "stiff",
+      "name": "Stiff Records",
+      "kind": "label",
+      "note": "London independent label founded in 1976 whose first single was the Damned's \"New Rose\".",
+      "scene": "post-punk-wave",
+      "tags": [
+        "label",
+        "punk",
+        "london"
+      ]
+    },
+    {
+      "id": "danielmiller",
+      "name": "Daniel Miller",
+      "kind": "person",
+      "note": "Founder of Mute Records, recording as the Normal and producing Depeche Mode and Fad Gadget.",
+      "scene": "uk-industrial",
+      "tags": [
+        "synth-pop",
+        "electronic",
+        "mute"
+      ]
+    },
+    {
+      "id": "thenormal",
+      "name": "The Normal",
+      "kind": "band",
+      "note": "Daniel Miller's one-off electronic project, whose 1978 single \"Warm Leatherette\" was Mute's first release.",
+      "scene": "uk-industrial",
+      "tags": [
+        "synth-pop",
+        "electronic",
+        "mute"
+      ]
+    },
+    {
+      "id": "fadgadget",
+      "name": "Fad Gadget",
+      "kind": "person",
+      "note": "Frank Tovey's confrontational electronic project and an early Mute Records signing.",
+      "scene": "uk-industrial",
+      "tags": [
+        "synth-pop",
+        "electronic",
+        "mute"
+      ],
+      "aliases": [
+        "Frank Tovey"
+      ]
+    },
+    {
+      "id": "humanleague",
+      "name": "The Human League",
+      "kind": "band",
+      "note": "Sheffield synth-pop group formed in 1977 by Martyn Ware, Ian Craig Marsh and Philip Oakey.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "synth-pop",
+        "electronic",
+        "sheffield"
+      ]
+    },
+    {
+      "id": "martynware",
+      "name": "Martyn Ware",
+      "kind": "person",
+      "note": "Synthesizer player who co-founded the Human League and left in 1980 to form Heaven 17.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "synth-pop",
+        "electronic",
+        "sheffield"
+      ]
+    },
+    {
+      "id": "iancraigmarsh",
+      "name": "Ian Craig Marsh",
+      "kind": "person",
+      "note": "Synthesizer player who co-founded the Human League and left in 1980 to form Heaven 17.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "synth-pop",
+        "electronic",
+        "sheffield"
+      ]
+    },
+    {
+      "id": "philipoakey",
+      "name": "Philip Oakey",
+      "kind": "person",
+      "note": "Singer and co-founder of the Human League, who kept the name after Ware and Marsh left.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "synth-pop",
+        "electronic",
+        "sheffield"
+      ]
+    },
+    {
+      "id": "heaven17",
+      "name": "Heaven 17",
+      "kind": "band",
+      "note": "Sheffield synth-pop trio formed in 1980 by former Human League members Martyn Ware and Ian Craig Marsh with Glenn Gregory.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "synth-pop",
+        "electronic",
+        "sheffield"
+      ]
+    },
+    {
+      "id": "glenngregory",
+      "name": "Glenn Gregory",
+      "kind": "person",
+      "note": "Lead singer of Heaven 17.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "synth-pop",
+        "electronic",
+        "sheffield"
+      ]
+    },
+    {
+      "id": "yazoo",
+      "name": "Yazoo",
+      "kind": "band",
+      "note": "Short-lived synth-pop duo of Vince Clarke and Alison Moyet, formed in 1982.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "synth-pop",
+        "electronic",
+        "mute"
+      ]
+    },
+    {
+      "id": "alisonmoyet",
+      "name": "Alison Moyet",
+      "kind": "person",
+      "note": "Singer who teamed with Vince Clarke in Yazoo before a long solo career.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "synth-pop",
+        "electronic",
+        "mute"
+      ]
+    },
+    {
+      "id": "erasure",
+      "name": "Erasure",
+      "kind": "band",
+      "note": "Synth-pop duo formed in 1985 by Vince Clarke with singer Andy Bell.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "synth-pop",
+        "electronic",
+        "mute"
+      ]
+    },
+    {
+      "id": "andybellerasure",
+      "name": "Andy Bell (Erasure)",
+      "kind": "person",
+      "note": "Singer of Erasure.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "synth-pop",
+        "electronic",
+        "mute"
+      ]
+    },
+    {
+      "id": "omd",
+      "name": "Orchestral Manoeuvres in the Dark",
+      "kind": "band",
+      "note": "Liverpool electronic duo whose debut single \"Electricity\" appeared on Factory Records.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "synth-pop",
+        "electronic",
+        "liverpool"
+      ]
+    },
+    {
+      "id": "andymccluskey",
+      "name": "Andy McCluskey",
+      "kind": "person",
+      "note": "Singer and bassist who co-founded Orchestral Manoeuvres in the Dark.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "synth-pop",
+        "electronic",
+        "liverpool"
+      ]
+    },
+    {
+      "id": "paulhumphreys",
+      "name": "Paul Humphreys",
+      "kind": "person",
+      "note": "Keyboardist and co-founder of Orchestral Manoeuvres in the Dark.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "synth-pop",
+        "electronic",
+        "liverpool"
+      ]
+    },
+    {
+      "id": "bikinikill",
+      "name": "Bikini Kill",
+      "kind": "band",
+      "note": "Olympia punk band formed in 1990 that became the focal point of riot grrrl.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "punk",
+        "olympia"
+      ]
+    },
+    {
+      "id": "kathleenhanna",
+      "name": "Kathleen Hanna",
+      "kind": "person",
+      "note": "Singer and co-founder of Bikini Kill, later of Le Tigre.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "punk",
+        "olympia"
+      ]
+    },
+    {
+      "id": "tobivail",
+      "name": "Tobi Vail",
+      "kind": "person",
+      "note": "Drummer and co-founder of Bikini Kill who coined the \"grrrl\" spelling and published the zine Jigsaw.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "punk",
+        "olympia"
+      ]
+    },
+    {
+      "id": "kathiwilcox",
+      "name": "Kathi Wilcox",
+      "kind": "person",
+      "note": "Bassist and co-founder of Bikini Kill.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "punk",
+        "olympia"
+      ]
+    },
+    {
+      "id": "billykarren",
+      "name": "Billy Karren",
+      "kind": "person",
+      "note": "Guitarist of Bikini Kill.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "punk",
+        "olympia"
+      ]
+    },
+    {
+      "id": "bratmobile",
+      "name": "Bratmobile",
+      "kind": "band",
+      "note": "Olympia riot grrrl band formed in 1991 by Allison Wolfe and Molly Neuman.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "punk",
+        "olympia"
+      ]
+    },
+    {
+      "id": "allisonwolfe",
+      "name": "Allison Wolfe",
+      "kind": "person",
+      "note": "Singer and co-founder of Bratmobile, and co-founder of the zine Girl Germs.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "punk",
+        "olympia"
+      ]
+    },
+    {
+      "id": "mollyneuman",
+      "name": "Molly Neuman",
+      "kind": "person",
+      "note": "Drummer and co-founder of Bratmobile.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "punk",
+        "olympia"
+      ]
+    },
+    {
+      "id": "heavenstobetsy",
+      "name": "Heavens to Betsy",
+      "kind": "band",
+      "note": "Olympia duo of Corin Tucker and Tracy Sawyer, one of the first riot grrrl bands.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "punk",
+        "olympia"
+      ]
+    },
+    {
+      "id": "corintucker",
+      "name": "Corin Tucker",
+      "kind": "person",
+      "note": "Singer and guitarist of Heavens to Betsy who co-founded Sleater-Kinney.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "punk",
+        "olympia"
+      ]
+    },
+    {
+      "id": "sleaterkinney",
+      "name": "Sleater-Kinney",
+      "kind": "band",
+      "note": "Olympia band formed in 1994 by Corin Tucker and Carrie Brownstein.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "punk",
+        "olympia"
+      ]
+    },
+    {
+      "id": "carriebrownstein",
+      "name": "Carrie Brownstein",
+      "kind": "person",
+      "note": "Guitarist and co-founder of Sleater-Kinney, later an actor and writer.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "punk",
+        "olympia"
+      ]
+    },
+    {
+      "id": "janetweiss",
+      "name": "Janet Weiss",
+      "kind": "person",
+      "note": "Drummer of Sleater-Kinney from 1996 to 2019.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "punk",
+        "olympia"
+      ]
+    },
+    {
+      "id": "hole",
+      "name": "Hole",
+      "kind": "band",
+      "note": "Los Angeles band formed in 1989 by Courtney Love and Eric Erlandson.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "grunge",
+        "los-angeles"
+      ]
+    },
+    {
+      "id": "courtneylove",
+      "name": "Courtney Love",
+      "kind": "person",
+      "note": "Singer and lyricist of Hole, married to Kurt Cobain from 1992.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "grunge",
+        "los-angeles"
+      ]
+    },
+    {
+      "id": "ericerlandson",
+      "name": "Eric Erlandson",
+      "kind": "person",
+      "note": "Guitarist and co-founder of Hole.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "grunge",
+        "los-angeles"
+      ]
+    },
+    {
+      "id": "l7",
+      "name": "L7",
+      "kind": "band",
+      "note": "Los Angeles punk-metal band formed in 1985 and known for \"Pretend We're Dead\".",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "grunge",
+        "los-angeles"
+      ]
+    },
+    {
+      "id": "donitasparks",
+      "name": "Donita Sparks",
+      "kind": "person",
+      "note": "Singer and guitarist of L7.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "grunge",
+        "los-angeles"
+      ]
+    },
+    {
+      "id": "suzigardner",
+      "name": "Suzi Gardner",
+      "kind": "person",
+      "note": "Guitarist and singer of L7.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "grunge",
+        "los-angeles"
+      ]
+    },
+    {
+      "id": "jenniferfinch",
+      "name": "Jennifer Finch",
+      "kind": "person",
+      "note": "Bassist of L7 who earlier played with Courtney Love and Kat Bjelland in Sugar Babydoll.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "grunge",
+        "los-angeles"
+      ]
+    },
+    {
+      "id": "babesintoyland",
+      "name": "Babes in Toyland",
+      "kind": "band",
+      "note": "Minneapolis punk band led by Kat Bjelland, a fixture of the 1990s riot grrrl circuit.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "punk",
+        "minneapolis"
+      ]
+    },
+    {
+      "id": "katbjelland",
+      "name": "Kat Bjelland",
+      "kind": "person",
+      "note": "Singer and guitarist of Babes in Toyland who played with Courtney Love in Sugar Babydoll.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "punk",
+        "minneapolis"
+      ]
+    },
+    {
+      "id": "loribarbero",
+      "name": "Lori Barbero",
+      "kind": "person",
+      "note": "Drummer of Babes in Toyland.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "punk",
+        "minneapolis"
+      ]
+    },
+    {
+      "id": "huggybear",
+      "name": "Huggy Bear",
+      "kind": "band",
+      "note": "British riot grrrl band formed in 1991 and based in Brighton.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "riot-grrrl",
+        "punk",
+        "brighton"
+      ]
+    },
+    {
+      "id": "killrockstars",
+      "name": "Kill Rock Stars",
+      "kind": "label",
+      "note": "Olympia independent label founded in 1991, home to Bikini Kill, Bratmobile and Sleater-Kinney.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "label",
+        "riot-grrrl",
+        "olympia"
+      ]
+    },
+    {
+      "id": "krecords",
+      "name": "K Records",
+      "kind": "label",
+      "note": "Olympia independent label founded by Calvin Johnson in 1982.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "label",
+        "indie",
+        "olympia"
+      ]
+    },
+    {
+      "id": "calvinjohnson",
+      "name": "Calvin Johnson",
+      "kind": "person",
+      "note": "Founder of K Records and singer-guitarist of Beat Happening.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "indie",
+        "olympia"
+      ]
+    },
+    {
+      "id": "beathappening",
+      "name": "Beat Happening",
+      "kind": "band",
+      "note": "Olympia trio of Calvin Johnson, Heather Lewis and Bret Lunsford, central to the K Records sound.",
+      "scene": "riot-grrrl",
+      "tags": [
+        "indie",
+        "lo-fi",
+        "olympia"
+      ]
+    },
+    {
+      "id": "dna",
+      "name": "DNA",
+      "kind": "band",
+      "note": "New York no wave band formed in 1977 by Arto Lindsay and Robin Crutchfield, with Ikue Mori on drums.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "experimental",
+        "nyc"
+      ]
+    },
+    {
+      "id": "artolindsay",
+      "name": "Arto Lindsay",
+      "kind": "person",
+      "note": "Guitarist and singer of DNA who later worked as a producer of Brazilian music.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "experimental",
+        "nyc"
+      ]
+    },
+    {
+      "id": "robincrutchfield",
+      "name": "Robin Crutchfield",
+      "kind": "person",
+      "note": "Keyboardist of DNA.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "experimental",
+        "nyc"
+      ]
+    },
+    {
+      "id": "ikuemori",
+      "name": "Ikue Mori",
+      "kind": "person",
+      "note": "Drummer of DNA who later became an electronic improviser.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "experimental",
+        "nyc"
+      ]
+    },
+    {
+      "id": "mars",
+      "name": "Mars",
+      "kind": "band",
+      "note": "New York no wave band of the late 1970s formed by Sumner Crane, Mark Cunningham and China Burg.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "experimental",
+        "nyc"
+      ]
+    },
+    {
+      "id": "sumnercrane",
+      "name": "Sumner Crane",
+      "kind": "person",
+      "note": "Singer of Mars.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "experimental",
+        "nyc"
+      ]
+    },
+    {
+      "id": "markcunningham",
+      "name": "Mark Cunningham",
+      "kind": "person",
+      "note": "Bassist of Mars.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "experimental",
+        "nyc"
+      ]
+    },
+    {
+      "id": "chinaburg",
+      "name": "China Burg",
+      "kind": "person",
+      "note": "Guitarist of Mars whose slide technique was taken up by other no wave players.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "experimental",
+        "nyc"
+      ]
+    },
+    {
+      "id": "contortions",
+      "name": "The Contortions",
+      "kind": "band",
+      "note": "James Chance's no wave punk-funk band, heard on the 1978 No New York compilation.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "punk-funk",
+        "nyc"
+      ]
+    },
+    {
+      "id": "jameschance",
+      "name": "James Chance",
+      "kind": "person",
+      "note": "Saxophonist and singer of the Contortions, later recording as James White and the Blacks.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "punk-funk",
+        "nyc"
+      ]
+    },
+    {
+      "id": "patplace",
+      "name": "Pat Place",
+      "kind": "person",
+      "note": "Guitarist of the Contortions who went on to found the Bush Tetras.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "post-punk",
+        "nyc"
+      ]
+    },
+    {
+      "id": "jodyharris",
+      "name": "Jody Harris",
+      "kind": "person",
+      "note": "Guitarist of the Contortions, later of the Raybeats.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "post-punk",
+        "nyc"
+      ]
+    },
+    {
+      "id": "bushtetras",
+      "name": "Bush Tetras",
+      "kind": "band",
+      "note": "New York post-punk band formed in 1979 and known for \"Too Many Creeps\".",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "post-punk",
+        "nyc"
+      ]
+    },
+    {
+      "id": "cynthiasley",
+      "name": "Cynthia Sley",
+      "kind": "person",
+      "note": "Singer of the Bush Tetras.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "post-punk",
+        "nyc"
+      ]
+    },
+    {
+      "id": "laurakennedy",
+      "name": "Laura Kennedy",
+      "kind": "person",
+      "note": "Bassist of the Bush Tetras.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "post-punk",
+        "nyc"
+      ]
+    },
+    {
+      "id": "deepop",
+      "name": "Dee Pop",
+      "kind": "person",
+      "note": "Drummer of the Bush Tetras.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "post-punk",
+        "nyc"
+      ]
+    },
+    {
+      "id": "esg",
+      "name": "ESG",
+      "kind": "band",
+      "note": "Bronx band of the Scroggins sisters whose 1981 EP became a post-punk and house staple.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "post-punk",
+        "bronx"
+      ]
+    },
+    {
+      "id": "reneescroggins",
+      "name": "Renee Scroggins",
+      "kind": "person",
+      "note": "Singer and guitarist of ESG.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "post-punk",
+        "bronx"
+      ]
+    },
+    {
+      "id": "valeriescroggins",
+      "name": "Valerie Scroggins",
+      "kind": "person",
+      "note": "Drummer of ESG.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "post-punk",
+        "bronx"
+      ]
+    },
+    {
+      "id": "eighteyedspy",
+      "name": "8 Eyed Spy",
+      "kind": "band",
+      "note": "Lydia Lunch's band after Teenage Jesus and the Jerks, active from 1979 to 1980.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "post-punk",
+        "nyc"
+      ]
+    },
+    {
+      "id": "jimsclavunos",
+      "name": "Jim Sclavunos",
+      "kind": "person",
+      "note": "Drummer of 8 Eyed Spy, previously bassist of Teenage Jesus and the Jerks.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "post-punk",
+        "nyc"
+      ]
+    },
+    {
+      "id": "georgescott",
+      "name": "George Scott III",
+      "kind": "person",
+      "note": "Bassist of the Contortions and 8 Eyed Spy, who died in 1980.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "post-punk",
+        "nyc"
+      ]
+    },
+    {
+      "id": "zerecords",
+      "name": "ZE Records",
+      "kind": "label",
+      "note": "New York label founded in 1978 that released no wave and mutant disco records.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "label",
+        "no-wave",
+        "nyc"
+      ]
+    },
+    {
+      "id": "ninetyninerecords",
+      "name": "99 Records",
+      "kind": "label",
+      "note": "New York label run by Ed Bahlman that released ESG, Bush Tetras and Glenn Branca.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "label",
+        "no-wave",
+        "nyc"
+      ]
+    },
+    {
+      "id": "raincoats",
+      "name": "The Raincoats",
+      "kind": "band",
+      "note": "London post-punk band formed in 1977 by Ana da Silva and Gina Birch.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "art-punk",
+        "london"
+      ]
+    },
+    {
+      "id": "anadasilva",
+      "name": "Ana da Silva",
+      "kind": "person",
+      "note": "Co-founder, singer and guitarist of the Raincoats.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "art-punk",
+        "london"
+      ]
+    },
+    {
+      "id": "ginabirch",
+      "name": "Gina Birch",
+      "kind": "person",
+      "note": "Co-founder, singer and bassist of the Raincoats.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "art-punk",
+        "london"
+      ]
+    },
+    {
+      "id": "vickyaspinall",
+      "name": "Vicky Aspinall",
+      "kind": "person",
+      "note": "Violinist of the Raincoats.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "art-punk",
+        "london"
+      ]
+    },
+    {
+      "id": "youngmarblegiants",
+      "name": "Young Marble Giants",
+      "kind": "band",
+      "note": "Cardiff trio whose 1980 album Colossal Youth defined minimalist post-punk.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "minimal",
+        "cardiff"
+      ]
+    },
+    {
+      "id": "alisonstatton",
+      "name": "Alison Statton",
+      "kind": "person",
+      "note": "Singer of Young Marble Giants.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "minimal",
+        "cardiff"
+      ]
+    },
+    {
+      "id": "stuartmoxham",
+      "name": "Stuart Moxham",
+      "kind": "person",
+      "note": "Guitarist and songwriter of Young Marble Giants.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "minimal",
+        "cardiff"
+      ]
+    },
+    {
+      "id": "delta5",
+      "name": "Delta 5",
+      "kind": "band",
+      "note": "Leeds post-punk band formed in 1979 and known for \"Mind Your Own Business\".",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "art-punk",
+        "leeds"
+      ]
+    },
+    {
+      "id": "julzsale",
+      "name": "Julz Sale",
+      "kind": "person",
+      "note": "Singer and guitarist of Delta 5.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "art-punk",
+        "leeds"
+      ]
+    },
+    {
+      "id": "rosallen",
+      "name": "Ros Allen",
+      "kind": "person",
+      "note": "Bassist and singer of Delta 5.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "art-punk",
+        "leeds"
+      ]
+    },
+    {
+      "id": "bethanpeters",
+      "name": "Bethan Peters",
+      "kind": "person",
+      "note": "Bassist and singer of Delta 5.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "art-punk",
+        "leeds"
+      ]
+    },
+    {
+      "id": "popgroup",
+      "name": "The Pop Group",
+      "kind": "band",
+      "note": "Bristol post-punk band formed in 1977 around singer Mark Stewart.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "dub",
+        "bristol"
+      ]
+    },
+    {
+      "id": "markstewart",
+      "name": "Mark Stewart",
+      "kind": "person",
+      "note": "Singer of the Pop Group who later recorded with Adrian Sherwood's On-U Sound.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "dub",
+        "bristol"
+      ]
+    },
+    {
+      "id": "garethsager",
+      "name": "Gareth Sager",
+      "kind": "person",
+      "note": "Guitarist of the Pop Group.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "dub",
+        "bristol"
+      ]
+    },
+    {
+      "id": "onusound",
+      "name": "On-U Sound",
+      "kind": "label",
+      "note": "London label and production house founded by Adrian Sherwood, known for dub-driven post-punk and industrial records.",
+      "scene": "uk-industrial",
+      "tags": [
+        "label",
+        "dub",
+        "london"
+      ]
+    },
+    {
+      "id": "adriansherwood",
+      "name": "Adrian Sherwood",
+      "kind": "person",
+      "note": "Producer and founder of On-U Sound, known for his work with Mark Stewart and Ministry.",
+      "scene": "uk-industrial",
+      "tags": [
+        "dub",
+        "industrial",
+        "london"
+      ]
+    },
+    {
+      "id": "adrianbelew",
+      "name": "Adrian Belew",
+      "kind": "person",
+      "note": "Guitarist and singer of King Crimson, and a sideman for David Bowie, Talking Heads and Nine Inch Nails.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "prog",
+        "art-rock",
+        "guitar"
+      ]
+    },
+    {
+      "id": "tonylevin",
+      "name": "Tony Levin",
+      "kind": "person",
+      "note": "Bassist and Chapman Stick player in Peter Gabriel's band and King Crimson, who played on John Lennon's Double Fantasy.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "prog",
+        "art-rock",
+        "bass"
+      ]
+    },
+    {
+      "id": "billbruford",
+      "name": "Bill Bruford",
+      "kind": "person",
+      "note": "Drummer of Yes and King Crimson who toured with Genesis in 1976.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "prog",
+        "art-rock",
+        "drums"
+      ]
+    },
+    {
+      "id": "yes",
+      "name": "Yes",
+      "kind": "band",
+      "note": "English progressive rock band formed in 1968.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "prog",
+        "art-rock",
+        "london"
+      ]
+    },
+    {
+      "id": "jonanderson",
+      "name": "Jon Anderson",
+      "kind": "person",
+      "note": "Singer and co-founder of Yes.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "prog",
+        "art-rock"
+      ]
+    },
+    {
+      "id": "chrissquire",
+      "name": "Chris Squire",
+      "kind": "person",
+      "note": "Bassist and co-founder of Yes.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "prog",
+        "art-rock"
+      ]
+    },
+    {
+      "id": "rickwakeman",
+      "name": "Rick Wakeman",
+      "kind": "person",
+      "note": "Keyboardist of Yes.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "prog",
+        "art-rock"
+      ]
+    },
+    {
+      "id": "stevehowe",
+      "name": "Steve Howe",
+      "kind": "person",
+      "note": "Guitarist of Yes.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "prog",
+        "art-rock"
+      ]
+    },
+    {
+      "id": "badalamenti",
+      "name": "Angelo Badalamenti",
+      "kind": "person",
+      "note": "Composer of the scores for Blue Velvet and Twin Peaks.",
+      "scene": "lit-film",
+      "tags": [
+        "film",
+        "composer",
+        "soundtrack"
+      ]
+    },
+    {
+      "id": "howardshore",
+      "name": "Howard Shore",
+      "kind": "person",
+      "note": "Composer who has scored David Cronenberg's films since The Brood and later The Lord of the Rings.",
+      "scene": "lit-film",
+      "tags": [
+        "film",
+        "composer",
+        "soundtrack"
+      ]
+    },
+    {
+      "id": "strokes",
+      "name": "The Strokes",
+      "kind": "band",
+      "note": "New York band formed in 1998 whose debut Is This It set off the 2000s post-punk revival.",
+      "scene": "post-punk-revival",
+      "tags": [
+        "post-punk-revival",
+        "indie",
+        "nyc"
+      ]
+    },
+    {
+      "id": "juliancasablancas",
+      "name": "Julian Casablancas",
+      "kind": "person",
+      "note": "Singer and songwriter of the Strokes.",
+      "scene": "post-punk-revival",
+      "tags": [
+        "post-punk-revival",
+        "indie",
+        "nyc"
+      ]
+    },
+    {
+      "id": "alberthammondjr",
+      "name": "Albert Hammond Jr.",
+      "kind": "person",
+      "note": "Guitarist of the Strokes.",
+      "scene": "post-punk-revival",
+      "tags": [
+        "post-punk-revival",
+        "indie",
+        "nyc"
+      ]
+    },
+    {
+      "id": "nickvalensi",
+      "name": "Nick Valensi",
+      "kind": "person",
+      "note": "Guitarist of the Strokes.",
+      "scene": "post-punk-revival",
+      "tags": [
+        "post-punk-revival",
+        "indie",
+        "nyc"
+      ]
+    },
+    {
+      "id": "nikolaifraiture",
+      "name": "Nikolai Fraiture",
+      "kind": "person",
+      "note": "Bassist of the Strokes.",
+      "scene": "post-punk-revival",
+      "tags": [
+        "post-punk-revival",
+        "indie",
+        "nyc"
+      ]
+    },
+    {
+      "id": "fabriziomoretti",
+      "name": "Fabrizio Moretti",
+      "kind": "person",
+      "note": "Drummer of the Strokes.",
+      "scene": "post-punk-revival",
+      "tags": [
+        "post-punk-revival",
+        "indie",
+        "nyc"
+      ]
+    },
+    {
+      "id": "lcdsoundsystem",
+      "name": "LCD Soundsystem",
+      "kind": "band",
+      "note": "James Murphy's dance-punk project, released on DFA Records.",
+      "scene": "post-punk-revival",
+      "tags": [
+        "post-punk-revival",
+        "dance-punk",
+        "nyc"
+      ]
+    },
+    {
+      "id": "jamesmurphy",
+      "name": "James Murphy",
+      "kind": "person",
+      "note": "Founder of DFA Records and leader of LCD Soundsystem.",
+      "scene": "post-punk-revival",
+      "tags": [
+        "post-punk-revival",
+        "dance-punk",
+        "nyc"
+      ]
+    },
+    {
+      "id": "dfarecords",
+      "name": "DFA Records",
+      "kind": "label",
+      "note": "New York label founded in 2001 by James Murphy and Tim Goldsworthy.",
+      "scene": "post-punk-revival",
+      "tags": [
+        "label",
+        "dance-punk",
+        "nyc"
+      ]
+    },
+    {
+      "id": "therapture",
+      "name": "The Rapture",
+      "kind": "band",
+      "note": "New York dance-punk band whose early records were produced by DFA.",
+      "scene": "post-punk-revival",
+      "tags": [
+        "post-punk-revival",
+        "dance-punk",
+        "nyc"
+      ]
+    },
+    {
+      "id": "lukejenner",
+      "name": "Luke Jenner",
+      "kind": "person",
+      "note": "Singer and guitarist of the Rapture.",
+      "scene": "post-punk-revival",
+      "tags": [
+        "post-punk-revival",
+        "dance-punk",
+        "nyc"
+      ]
+    },
+    {
+      "id": "mattsafer",
+      "name": "Mattie Safer",
+      "kind": "person",
+      "note": "Bassist and co-vocalist of the Rapture from 1999 to 2009.",
+      "scene": "post-punk-revival",
+      "tags": [
+        "post-punk-revival",
+        "dance-punk",
+        "nyc"
+      ]
+    },
+    {
+      "id": "vitoroccoforte",
+      "name": "Vito Roccoforte",
+      "kind": "person",
+      "note": "Drummer of the Rapture.",
+      "scene": "post-punk-revival",
+      "tags": [
+        "post-punk-revival",
+        "dance-punk",
+        "nyc"
       ]
     }
   ],
@@ -34744,6 +36226,3852 @@
           ]
         }
       ]
+    },
+    {
+      "id": "l1246",
+      "source": "eldritch",
+      "target": "sisters",
+      "reasons": [
+        {
+          "id": "r1289",
+          "type": "member",
+          "text": "Co-founded the Sisters of Mercy with Gary Marx and has been their singer and only constant member",
+          "year": "1980-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Sisters of Mercy - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Sisters_of_Mercy"
+            },
+            {
+              "label": "Andrew Eldritch - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Andrew_Eldritch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1247",
+      "source": "garymarx",
+      "target": "sisters",
+      "reasons": [
+        {
+          "id": "r1290",
+          "type": "member",
+          "text": "Co-founded the Sisters of Mercy in 1980 and played guitar until leaving in 1985",
+          "year": "1980-1985",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Sisters of Mercy - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Sisters_of_Mercy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1248",
+      "source": "waynehussey",
+      "target": "sisters",
+      "reasons": [
+        {
+          "id": "r1291",
+          "type": "member",
+          "text": "Played guitar and wrote songs for the Sisters of Mercy",
+          "year": "1983-1985",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Sisters of Mercy - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Sisters_of_Mercy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1249",
+      "source": "craigadams",
+      "target": "sisters",
+      "reasons": [
+        {
+          "id": "r1292",
+          "type": "member",
+          "text": "Played bass in the Sisters of Mercy",
+          "year": "1981-1985",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Sisters of Mercy - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Sisters_of_Mercy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1250",
+      "source": "patriciamorrison",
+      "target": "sisters",
+      "reasons": [
+        {
+          "id": "r1293",
+          "type": "member",
+          "text": "Joined the Sisters of Mercy as bassist for the Floodland era, though she did not play on the album",
+          "year": "1987-1989",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Patricia Morrison - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Patricia_Morrison"
+            },
+            {
+              "label": "The Sisters of Mercy - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Sisters_of_Mercy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1251",
+      "source": "waynehussey",
+      "target": "mission",
+      "reasons": [
+        {
+          "id": "r1294",
+          "type": "member",
+          "text": "Co-founded the Mission after leaving the Sisters of Mercy in 1985",
+          "year": "1986-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Mission (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Mission_(band)"
+            },
+            {
+              "label": "Wayne Hussey - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Wayne_Hussey"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1252",
+      "source": "craigadams",
+      "target": "mission",
+      "reasons": [
+        {
+          "id": "r1295",
+          "type": "member",
+          "text": "Co-founded the Mission with Wayne Hussey after leaving the Sisters of Mercy",
+          "year": "1986-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Mission (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Mission_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1253",
+      "source": "simonhinkler",
+      "target": "mission",
+      "reasons": [
+        {
+          "id": "r1296",
+          "type": "member",
+          "text": "Played guitar in the Mission's 1980s line-up",
+          "year": "1986-1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Mission (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Mission_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1254",
+      "source": "mickbrown",
+      "target": "mission",
+      "reasons": [
+        {
+          "id": "r1297",
+          "type": "member",
+          "text": "Played drums in the Mission from their formation",
+          "year": "1986-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Mission (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Mission_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1255",
+      "source": "patriciamorrison",
+      "target": "damned",
+      "reasons": [
+        {
+          "id": "r1298",
+          "type": "member",
+          "text": "Joined the Damned on Captain Sensible's invitation and played bass with them",
+          "year": "1996-2005",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Patricia Morrison - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Patricia_Morrison"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1256",
+      "source": "davevanian",
+      "target": "damned",
+      "reasons": [
+        {
+          "id": "r1299",
+          "type": "member",
+          "text": "Has been the Damned's lead singer since the band formed",
+          "year": "1976-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Damned (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Damned_(band)"
+            },
+            {
+              "label": "Dave Vanian - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dave_Vanian"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1257",
+      "source": "captainsensible",
+      "target": "damned",
+      "reasons": [
+        {
+          "id": "r1300",
+          "type": "member",
+          "text": "Played bass and guitar in the Damned and co-founded the band",
+          "year": "1976-1984, 1996-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Damned (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Damned_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1258",
+      "source": "ratscabies",
+      "target": "damned",
+      "reasons": [
+        {
+          "id": "r1301",
+          "type": "member",
+          "text": "Co-founded the Damned and played drums",
+          "year": "1976-1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Damned (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Damned_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1259",
+      "source": "brianjames",
+      "target": "damned",
+      "reasons": [
+        {
+          "id": "r1302",
+          "type": "member",
+          "text": "Co-founded the Damned and wrote its early songs, including \"New Rose\"",
+          "year": "1976-1978",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Damned (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Damned_(band)"
+            },
+            {
+              "label": "New Rose - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/New_Rose"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1260",
+      "source": "davevanian",
+      "target": "patriciamorrison",
+      "reasons": [
+        {
+          "id": "r1303",
+          "type": "personal",
+          "text": "Married in Las Vegas in 1996",
+          "year": "1996-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Patricia Morrison - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Patricia_Morrison"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1261",
+      "source": "damned",
+      "target": "stiff",
+      "reasons": [
+        {
+          "id": "r1304",
+          "type": "label",
+          "text": "Stiff released \"New Rose\" as its first single and the album Damned Damned Damned",
+          "year": "1976-1977",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Damned (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Damned_(band)"
+            },
+            {
+              "label": "New Rose - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/New_Rose"
+            },
+            {
+              "label": "Stiff Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Stiff_Records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1262",
+      "source": "damned",
+      "target": "sexpistols",
+      "reasons": [
+        {
+          "id": "r1305",
+          "type": "touring",
+          "text": "Opened for the Sex Pistols at the 100 Club in July 1976 and joined the Anarchy Tour that December",
+          "year": "1976",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Damned (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Damned_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1263",
+      "source": "damned",
+      "target": "beatles",
+      "reasons": [
+        {
+          "id": "r1306",
+          "type": "influence",
+          "text": "Put a sped-up cover of the Beatles' \"Help!\" on the B-side of \"New Rose\"",
+          "year": "1976",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "New Rose - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/New_Rose"
+            },
+            {
+              "label": "The Damned (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Damned_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1264",
+      "source": "sisters",
+      "target": "elektra",
+      "reasons": [
+        {
+          "id": "r1307",
+          "type": "label",
+          "text": "Elektra handled the Sisters of Mercy's American releases",
+          "year": "1985-1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Sisters of Mercy - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Sisters_of_Mercy"
+            },
+            {
+              "label": "Elektra Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Elektra_Records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1265",
+      "source": "danielmiller",
+      "target": "mute",
+      "reasons": [
+        {
+          "id": "r1308",
+          "type": "label",
+          "text": "Founded Mute Records in 1978 and has run it since",
+          "year": "1978-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Daniel Miller (music producer) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Daniel_Miller_(music_producer)"
+            },
+            {
+              "label": "Mute Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mute_Records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1266",
+      "source": "danielmiller",
+      "target": "thenormal",
+      "reasons": [
+        {
+          "id": "r1309",
+          "type": "member",
+          "text": "Recorded \"Warm Leatherette\" and \"TVOD\" as the Normal",
+          "year": "1978",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Normal - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Normal"
+            },
+            {
+              "label": "Daniel Miller (music producer) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Daniel_Miller_(music_producer)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1267",
+      "source": "thenormal",
+      "target": "mute",
+      "reasons": [
+        {
+          "id": "r1310",
+          "type": "label",
+          "text": "The Normal's \"Warm Leatherette\" was the first record released by Mute",
+          "year": "1978",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Normal - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Normal"
+            },
+            {
+              "label": "Mute Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mute_Records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1268",
+      "source": "danielmiller",
+      "target": "depechemode",
+      "reasons": [
+        {
+          "id": "r1311",
+          "type": "production",
+          "text": "Produced Depeche Mode's debut album Speak & Spell and their first singles",
+          "year": "1981",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Daniel Miller (music producer) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Daniel_Miller_(music_producer)"
+            },
+            {
+              "label": "Speak & Spell (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Speak_&_Spell_(album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1269",
+      "source": "danielmiller",
+      "target": "fadgadget",
+      "reasons": [
+        {
+          "id": "r1312",
+          "type": "production",
+          "text": "Signed Frank Tovey to Mute and produced his Fad Gadget albums",
+          "year": "1979-1984",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Fad Gadget - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fad_Gadget"
+            },
+            {
+              "label": "Daniel Miller (music producer) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Daniel_Miller_(music_producer)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1270",
+      "source": "fadgadget",
+      "target": "mute",
+      "reasons": [
+        {
+          "id": "r1313",
+          "type": "label",
+          "text": "Released his Fad Gadget albums on Mute",
+          "year": "1979-1984",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Fad Gadget - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fad_Gadget"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1271",
+      "source": "fadgadget",
+      "target": "depechemode",
+      "reasons": [
+        {
+          "id": "r1314",
+          "type": "touring",
+          "text": "Depeche Mode supported Fad Gadget in 1980-81, and Tovey later opened for them on the 2001 Exciter Tour",
+          "year": "1980-1981, 2001",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Fad Gadget - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fad_Gadget"
+            },
+            {
+              "label": "Depeche Mode - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Depeche_Mode"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1272",
+      "source": "humanleague",
+      "target": "siouxsie",
+      "reasons": [
+        {
+          "id": "r1315",
+          "type": "touring",
+          "text": "Supported Siouxsie and the Banshees on UK dates",
+          "year": "1978-1979",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Human League - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Human_League"
+            },
+            {
+              "label": "Siouxsie and the Banshees - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Siouxsie_and_the_Banshees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1273",
+      "source": "humanleague",
+      "target": "iggypop",
+      "reasons": [
+        {
+          "id": "r1316",
+          "type": "touring",
+          "text": "Supported Iggy Pop on his 1979 European tour",
+          "year": "1979",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Human League - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Human_League"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1274",
+      "source": "humanleague",
+      "target": "martynware",
+      "reasons": [
+        {
+          "id": "r1317",
+          "type": "member",
+          "text": "Co-founded the Human League and played synthesizer",
+          "year": "1977-1980",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Human League - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Human_League"
+            },
+            {
+              "label": "Martyn Ware - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Martyn_Ware"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1275",
+      "source": "humanleague",
+      "target": "iancraigmarsh",
+      "reasons": [
+        {
+          "id": "r1318",
+          "type": "member",
+          "text": "Co-founded the Human League and played synthesizer",
+          "year": "1977-1980",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Human League - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Human_League"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1276",
+      "source": "humanleague",
+      "target": "philipoakey",
+      "reasons": [
+        {
+          "id": "r1319",
+          "type": "member",
+          "text": "Co-founded the Human League and sang lead; kept the name after Ware and Marsh left",
+          "year": "1977-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Human League - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Human_League"
+            },
+            {
+              "label": "Philip Oakey - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Philip_Oakey"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1277",
+      "source": "humanleague",
+      "target": "virgin",
+      "reasons": [
+        {
+          "id": "r1320",
+          "type": "label",
+          "text": "Signed to Virgin in 1979 and released Reproduction, Travelogue and Dare",
+          "year": "1979-1984",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Human League - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Human_League"
+            },
+            {
+              "label": "Virgin Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Virgin_Records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1278",
+      "source": "heaven17",
+      "target": "martynware",
+      "reasons": [
+        {
+          "id": "r1321",
+          "type": "member",
+          "text": "Co-founded Heaven 17 after leaving the Human League",
+          "year": "1980-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Heaven 17 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Heaven_17"
+            },
+            {
+              "label": "Martyn Ware - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Martyn_Ware"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1279",
+      "source": "heaven17",
+      "target": "iancraigmarsh",
+      "reasons": [
+        {
+          "id": "r1322",
+          "type": "member",
+          "text": "Co-founded Heaven 17 after leaving the Human League",
+          "year": "1980-2007",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Heaven 17 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Heaven_17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1280",
+      "source": "heaven17",
+      "target": "glenngregory",
+      "reasons": [
+        {
+          "id": "r1323",
+          "type": "member",
+          "text": "Sang lead vocals in Heaven 17",
+          "year": "1980-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Heaven 17 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Heaven_17"
+            },
+            {
+              "label": "Glenn Gregory - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Glenn_Gregory"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1281",
+      "source": "heaven17",
+      "target": "virgin",
+      "reasons": [
+        {
+          "id": "r1324",
+          "type": "label",
+          "text": "Virgin released Penthouse and Pavement and the band's 1980s albums",
+          "year": "1981-1988",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Heaven 17 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Heaven_17"
+            },
+            {
+              "label": "Penthouse and Pavement - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Penthouse_and_Pavement"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1282",
+      "source": "yazoo",
+      "target": "vinceclarke",
+      "reasons": [
+        {
+          "id": "r1325",
+          "type": "member",
+          "text": "Formed Yazoo with Alison Moyet after leaving Depeche Mode",
+          "year": "1982-1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Yazoo (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Yazoo_(band)"
+            },
+            {
+              "label": "Vince Clarke - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Vince_Clarke"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1283",
+      "source": "yazoo",
+      "target": "alisonmoyet",
+      "reasons": [
+        {
+          "id": "r1326",
+          "type": "member",
+          "text": "Sang with Vince Clarke in Yazoo",
+          "year": "1982-1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Yazoo (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Yazoo_(band)"
+            },
+            {
+              "label": "Alison Moyet - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Alison_Moyet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1284",
+      "source": "yazoo",
+      "target": "mute",
+      "reasons": [
+        {
+          "id": "r1327",
+          "type": "label",
+          "text": "Released \"Only You\" and Upstairs at Eric's on Mute",
+          "year": "1982-1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Yazoo (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Yazoo_(band)"
+            },
+            {
+              "label": "Mute Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mute_Records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1285",
+      "source": "erasure",
+      "target": "vinceclarke",
+      "reasons": [
+        {
+          "id": "r1328",
+          "type": "member",
+          "text": "Formed Erasure with Andy Bell",
+          "year": "1985-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Erasure (duo) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Erasure_(duo)"
+            },
+            {
+              "label": "Vince Clarke - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Vince_Clarke"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1286",
+      "source": "erasure",
+      "target": "andybellerasure",
+      "reasons": [
+        {
+          "id": "r1329",
+          "type": "member",
+          "text": "Became Erasure's singer when the duo formed",
+          "year": "1985-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Erasure (duo) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Erasure_(duo)"
+            },
+            {
+              "label": "Andy Bell (singer) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Andy_Bell_(singer)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1287",
+      "source": "erasure",
+      "target": "mute",
+      "reasons": [
+        {
+          "id": "r1330",
+          "type": "label",
+          "text": "Released Erasure's records on Mute",
+          "year": "1985-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Erasure (duo) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Erasure_(duo)"
+            },
+            {
+              "label": "Mute Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mute_Records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1288",
+      "source": "omd",
+      "target": "factory",
+      "reasons": [
+        {
+          "id": "r1331",
+          "type": "label",
+          "text": "Factory released the debut single \"Electricity\" as FAC 6",
+          "year": "1979",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Orchestral Manoeuvres in the Dark - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Orchestral_Manoeuvres_in_the_Dark"
+            },
+            {
+              "label": "Electricity (Orchestral Manoeuvres in the Dark song) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Electricity_(Orchestral_Manoeuvres_in_the_Dark_song)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1289",
+      "source": "omd",
+      "target": "hannett",
+      "reasons": [
+        {
+          "id": "r1332",
+          "type": "production",
+          "text": "Martin Hannett, credited as Martin Zero, produced \"Almost\", the B-side of the Factory single \"Electricity\"",
+          "year": "1979",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Electricity (Orchestral Manoeuvres in the Dark song) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Electricity_(Orchestral_Manoeuvres_in_the_Dark_song)"
+            },
+            {
+              "label": "Martin Hannett - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Martin_Hannett"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1290",
+      "source": "omd",
+      "target": "virgin",
+      "reasons": [
+        {
+          "id": "r1333",
+          "type": "label",
+          "text": "Signed to Virgin's DinDisc imprint and released \"Enola Gay\" and Architecture & Morality",
+          "year": "1979-1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Orchestral Manoeuvres in the Dark - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Orchestral_Manoeuvres_in_the_Dark"
+            },
+            {
+              "label": "Virgin Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Virgin_Records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1291",
+      "source": "omd",
+      "target": "andymccluskey",
+      "reasons": [
+        {
+          "id": "r1334",
+          "type": "member",
+          "text": "Co-founded the band and sings and plays bass",
+          "year": "1978-1996, 2006-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Orchestral Manoeuvres in the Dark - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Orchestral_Manoeuvres_in_the_Dark"
+            },
+            {
+              "label": "Andy McCluskey - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Andy_McCluskey"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1292",
+      "source": "omd",
+      "target": "paulhumphreys",
+      "reasons": [
+        {
+          "id": "r1335",
+          "type": "member",
+          "text": "Co-founded the band and played keyboards",
+          "year": "1978-1989, 2006-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Orchestral Manoeuvres in the Dark - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Orchestral_Manoeuvres_in_the_Dark"
+            },
+            {
+              "label": "Paul Humphreys - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Paul_Humphreys"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1293",
+      "source": "omd",
+      "target": "garynuman",
+      "reasons": [
+        {
+          "id": "r1336",
+          "type": "touring",
+          "text": "Toured with Gary Numan in 1979",
+          "year": "1979",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Orchestral Manoeuvres in the Dark - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Orchestral_Manoeuvres_in_the_Dark"
+            },
+            {
+              "label": "Electricity (Orchestral Manoeuvres in the Dark song) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Electricity_(Orchestral_Manoeuvres_in_the_Dark_song)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1294",
+      "source": "bikinikill",
+      "target": "kathleenhanna",
+      "reasons": [
+        {
+          "id": "r1337",
+          "type": "member",
+          "text": "Co-founded Bikini Kill and sang in it",
+          "year": "1990-1997",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bikini Kill - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bikini_Kill"
+            },
+            {
+              "label": "Kathleen Hanna - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kathleen_Hanna"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1295",
+      "source": "bikinikill",
+      "target": "tobivail",
+      "reasons": [
+        {
+          "id": "r1338",
+          "type": "member",
+          "text": "Co-founded Bikini Kill and played drums",
+          "year": "1990-1997",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bikini Kill - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bikini_Kill"
+            },
+            {
+              "label": "Tobi Vail - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tobi_Vail"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1296",
+      "source": "bikinikill",
+      "target": "kathiwilcox",
+      "reasons": [
+        {
+          "id": "r1339",
+          "type": "member",
+          "text": "Co-founded Bikini Kill and played bass",
+          "year": "1990-1997",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bikini Kill - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bikini_Kill"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1297",
+      "source": "bikinikill",
+      "target": "billykarren",
+      "reasons": [
+        {
+          "id": "r1340",
+          "type": "member",
+          "text": "Played guitar in Bikini Kill",
+          "year": "1990-1997",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bikini Kill - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bikini_Kill"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1298",
+      "source": "bratmobile",
+      "target": "allisonwolfe",
+      "reasons": [
+        {
+          "id": "r1341",
+          "type": "member",
+          "text": "Co-founded Bratmobile and sang in it",
+          "year": "1991-1994, 1998-2003",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bratmobile - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bratmobile"
+            },
+            {
+              "label": "Allison Wolfe - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Allison_Wolfe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1299",
+      "source": "bratmobile",
+      "target": "mollyneuman",
+      "reasons": [
+        {
+          "id": "r1342",
+          "type": "member",
+          "text": "Co-founded Bratmobile and played drums",
+          "year": "1991-1994, 1998-2003",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bratmobile - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bratmobile"
+            },
+            {
+              "label": "Molly Neuman - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Molly_Neuman"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1300",
+      "source": "heavenstobetsy",
+      "target": "corintucker",
+      "reasons": [
+        {
+          "id": "r1343",
+          "type": "member",
+          "text": "Sang and played guitar in Heavens to Betsy",
+          "year": "1991-1994",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Heavens to Betsy - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Heavens_to_Betsy"
+            },
+            {
+              "label": "Corin Tucker - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Corin_Tucker"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1301",
+      "source": "sleaterkinney",
+      "target": "corintucker",
+      "reasons": [
+        {
+          "id": "r1344",
+          "type": "member",
+          "text": "Co-founded Sleater-Kinney with Carrie Brownstein",
+          "year": "1994-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Sleater-Kinney - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sleater-Kinney"
+            },
+            {
+              "label": "Corin Tucker - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Corin_Tucker"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1302",
+      "source": "sleaterkinney",
+      "target": "carriebrownstein",
+      "reasons": [
+        {
+          "id": "r1345",
+          "type": "member",
+          "text": "Co-founded Sleater-Kinney with Corin Tucker",
+          "year": "1994-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Sleater-Kinney - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sleater-Kinney"
+            },
+            {
+              "label": "Carrie Brownstein - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Carrie_Brownstein"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1303",
+      "source": "sleaterkinney",
+      "target": "janetweiss",
+      "reasons": [
+        {
+          "id": "r1346",
+          "type": "member",
+          "text": "Played drums in Sleater-Kinney",
+          "year": "1996-2019",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Sleater-Kinney - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sleater-Kinney"
+            },
+            {
+              "label": "Janet Weiss - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Janet_Weiss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1304",
+      "source": "hole",
+      "target": "courtneylove",
+      "reasons": [
+        {
+          "id": "r1347",
+          "type": "member",
+          "text": "Co-founded Hole and wrote its songs",
+          "year": "1989-2002, 2010-2012",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Hole (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Hole_(band)"
+            },
+            {
+              "label": "Courtney Love - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Courtney_Love"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1305",
+      "source": "hole",
+      "target": "ericerlandson",
+      "reasons": [
+        {
+          "id": "r1348",
+          "type": "member",
+          "text": "Co-founded Hole after answering Courtney Love's advertisement",
+          "year": "1989-2002, 2012",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Hole (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Hole_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1306",
+      "source": "l7",
+      "target": "donitasparks",
+      "reasons": [
+        {
+          "id": "r1349",
+          "type": "member",
+          "text": "Sings and plays guitar in L7",
+          "year": "1985-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "L7 (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/L7_(band)"
+            },
+            {
+              "label": "Donita Sparks - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Donita_Sparks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1307",
+      "source": "l7",
+      "target": "suzigardner",
+      "reasons": [
+        {
+          "id": "r1350",
+          "type": "member",
+          "text": "Plays guitar and sings in L7",
+          "year": "1985-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "L7 (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/L7_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1308",
+      "source": "l7",
+      "target": "jenniferfinch",
+      "reasons": [
+        {
+          "id": "r1351",
+          "type": "member",
+          "text": "Played bass in L7",
+          "year": "1987-1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "L7 (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/L7_(band)"
+            },
+            {
+              "label": "Jennifer Finch - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Jennifer_Finch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1309",
+      "source": "babesintoyland",
+      "target": "katbjelland",
+      "reasons": [
+        {
+          "id": "r1352",
+          "type": "member",
+          "text": "Sings and plays guitar in Babes in Toyland",
+          "year": "1987-2001",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Babes in Toyland - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Babes_in_Toyland"
+            },
+            {
+              "label": "Kat Bjelland - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kat_Bjelland"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1310",
+      "source": "babesintoyland",
+      "target": "loribarbero",
+      "reasons": [
+        {
+          "id": "r1353",
+          "type": "member",
+          "text": "Plays drums in Babes in Toyland",
+          "year": "1987-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Babes in Toyland - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Babes_in_Toyland"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1311",
+      "source": "beathappening",
+      "target": "calvinjohnson",
+      "reasons": [
+        {
+          "id": "r1354",
+          "type": "member",
+          "text": "Co-founded Beat Happening and sings and plays guitar",
+          "year": "1982-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Beat Happening - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Beat_Happening"
+            },
+            {
+              "label": "Calvin Johnson (musician) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Calvin_Johnson_(musician)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1312",
+      "source": "calvinjohnson",
+      "target": "krecords",
+      "reasons": [
+        {
+          "id": "r1355",
+          "type": "label",
+          "text": "Founded K Records in 1982 and has run it since",
+          "year": "1982-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Calvin Johnson (musician) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Calvin_Johnson_(musician)"
+            },
+            {
+              "label": "K Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/K_Records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1313",
+      "source": "krecords",
+      "target": "beathappening",
+      "reasons": [
+        {
+          "id": "r1356",
+          "type": "label",
+          "text": "K Records released Beat Happening's albums, including Jamboree",
+          "year": "1985-1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "K Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/K_Records"
+            },
+            {
+              "label": "Beat Happening - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Beat_Happening"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1314",
+      "source": "killrockstars",
+      "target": "bikinikill",
+      "reasons": [
+        {
+          "id": "r1357",
+          "type": "label",
+          "text": "Released the Bikini Kill EP, Pussy Whipped and Reject All American",
+          "year": "1992-1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Kill Rock Stars - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kill_Rock_Stars"
+            },
+            {
+              "label": "Bikini Kill - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bikini_Kill"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1315",
+      "source": "killrockstars",
+      "target": "bratmobile",
+      "reasons": [
+        {
+          "id": "r1358",
+          "type": "label",
+          "text": "Released Bratmobile's album Pottymouth",
+          "year": "1993",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Kill Rock Stars - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kill_Rock_Stars"
+            },
+            {
+              "label": "Bratmobile - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bratmobile"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1316",
+      "source": "killrockstars",
+      "target": "heavenstobetsy",
+      "reasons": [
+        {
+          "id": "r1359",
+          "type": "label",
+          "text": "Released Heavens to Betsy's album Calculated",
+          "year": "1994",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Kill Rock Stars - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kill_Rock_Stars"
+            },
+            {
+              "label": "Heavens to Betsy - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Heavens_to_Betsy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1317",
+      "source": "killrockstars",
+      "target": "sleaterkinney",
+      "reasons": [
+        {
+          "id": "r1360",
+          "type": "label",
+          "text": "Released Sleater-Kinney's albums from Dig Me Out to One Beat",
+          "year": "1997-2002",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Kill Rock Stars - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kill_Rock_Stars"
+            },
+            {
+              "label": "Sleater-Kinney - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sleater-Kinney"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1318",
+      "source": "killrockstars",
+      "target": "huggybear",
+      "reasons": [
+        {
+          "id": "r1361",
+          "type": "label",
+          "text": "Co-released Huggy Bear's 1993 split album with Bikini Kill, Our Troubled Youth / Yeah Yeah Yeah Yeah",
+          "year": "1993",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Kill Rock Stars - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kill_Rock_Stars"
+            },
+            {
+              "label": "Huggy Bear (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Huggy_Bear_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1319",
+      "source": "bikinikill",
+      "target": "huggybear",
+      "reasons": [
+        {
+          "id": "r1362",
+          "type": "collaboration",
+          "text": "Released the split album Yeah Yeah Yeah Yeah with Huggy Bear's Our Troubled Youth",
+          "year": "1993",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bikini Kill - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bikini_Kill"
+            },
+            {
+              "label": "Huggy Bear (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Huggy_Bear_(band)"
+            },
+            {
+              "label": "Our Troubled Youth - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Our_Troubled_Youth"
+            }
+          ]
+        },
+        {
+          "id": "r1363",
+          "type": "touring",
+          "text": "Co-headlined a UK tour together",
+          "year": "1993",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bikini Kill - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bikini_Kill"
+            },
+            {
+              "label": "Huggy Bear (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Huggy_Bear_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1321",
+      "source": "kathleenhanna",
+      "target": "cobain",
+      "reasons": [
+        {
+          "id": "r1365",
+          "type": "personal",
+          "text": "Friends in the Olympia scene; Hanna's \"Kurt smells like Teen Spirit\" graffiti gave Nirvana a song title",
+          "year": "1991-1994",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Kathleen Hanna - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kathleen_Hanna"
+            },
+            {
+              "label": "Kurt Cobain - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kurt_Cobain"
+            },
+            {
+              "label": "Smells Like Teen Spirit - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Smells_Like_Teen_Spirit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1322",
+      "source": "tobivail",
+      "target": "cobain",
+      "reasons": [
+        {
+          "id": "r1366",
+          "type": "personal",
+          "text": "Dated Cobain while playing drums in Bikini Kill",
+          "year": "1990-1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Tobi Vail - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tobi_Vail"
+            },
+            {
+              "label": "Kurt Cobain - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kurt_Cobain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1323",
+      "source": "courtneylove",
+      "target": "cobain",
+      "reasons": [
+        {
+          "id": "r1367",
+          "type": "personal",
+          "text": "Married Kurt Cobain in 1992",
+          "year": "1992-1994",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Courtney Love - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Courtney_Love"
+            },
+            {
+              "label": "Kurt Cobain - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kurt_Cobain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1324",
+      "source": "hole",
+      "target": "kim",
+      "reasons": [
+        {
+          "id": "r1368",
+          "type": "production",
+          "text": "Kim Gordon produced Hole's debut album Pretty on the Inside",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Pretty on the Inside - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pretty_on_the_Inside"
+            },
+            {
+              "label": "Kim Gordon - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kim_Gordon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1325",
+      "source": "courtneylove",
+      "target": "katbjelland",
+      "reasons": [
+        {
+          "id": "r1369",
+          "type": "collaboration",
+          "text": "Played together in Sugar Babydoll and Pagan Babies before forming Hole and Babes in Toyland",
+          "year": "1984-1986",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Courtney Love - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Courtney_Love"
+            },
+            {
+              "label": "Kat Bjelland - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kat_Bjelland"
+            },
+            {
+              "label": "Babes in Toyland - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Babes_in_Toyland"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1326",
+      "source": "jenniferfinch",
+      "target": "courtneylove",
+      "reasons": [
+        {
+          "id": "r1370",
+          "type": "collaboration",
+          "text": "Played bass in Sugar Babydoll with Courtney Love and Kat Bjelland",
+          "year": "1984-1986",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Jennifer Finch - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Jennifer_Finch"
+            },
+            {
+              "label": "Babes in Toyland - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Babes_in_Toyland"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1327",
+      "source": "l7",
+      "target": "subpop",
+      "reasons": [
+        {
+          "id": "r1371",
+          "type": "label",
+          "text": "Sub Pop released the album Smell the Magic",
+          "year": "1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "L7 (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/L7_(band)"
+            },
+            {
+              "label": "Smell the Magic - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Smell_the_Magic"
+            },
+            {
+              "label": "Sub Pop - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sub_Pop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1328",
+      "source": "cobain",
+      "target": "krecords",
+      "reasons": [
+        {
+          "id": "r1372",
+          "type": "influence",
+          "text": "Had the K Records logo tattooed on his arm and cited Beat Happening's Jamboree as a favourite",
+          "year": "1991-1994",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Kurt Cobain - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kurt_Cobain"
+            },
+            {
+              "label": "Calvin Johnson (musician) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Calvin_Johnson_(musician)"
+            },
+            {
+              "label": "Beat Happening - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Beat_Happening"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1329",
+      "source": "dna",
+      "target": "artolindsay",
+      "reasons": [
+        {
+          "id": "r1373",
+          "type": "member",
+          "text": "Played guitar and sang in DNA",
+          "year": "1977-1982",
+          "verified": true,
+          "sources": [
+            {
+              "label": "DNA (American band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/DNA_(American_band)"
+            },
+            {
+              "label": "Arto Lindsay - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Arto_Lindsay"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1330",
+      "source": "dna",
+      "target": "robincrutchfield",
+      "reasons": [
+        {
+          "id": "r1374",
+          "type": "member",
+          "text": "Played keyboards in DNA",
+          "year": "1977-1980",
+          "verified": true,
+          "sources": [
+            {
+              "label": "DNA (American band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/DNA_(American_band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1331",
+      "source": "dna",
+      "target": "ikuemori",
+      "reasons": [
+        {
+          "id": "r1375",
+          "type": "member",
+          "text": "Played drums in DNA",
+          "year": "1978-1982",
+          "verified": true,
+          "sources": [
+            {
+              "label": "DNA (American band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/DNA_(American_band)"
+            },
+            {
+              "label": "Ikue Mori - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Ikue_Mori"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1332",
+      "source": "mars",
+      "target": "sumnercrane",
+      "reasons": [
+        {
+          "id": "r1376",
+          "type": "member",
+          "text": "Sang in Mars",
+          "year": "1977-1978",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mars (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mars_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1333",
+      "source": "mars",
+      "target": "markcunningham",
+      "reasons": [
+        {
+          "id": "r1377",
+          "type": "member",
+          "text": "Played bass in Mars",
+          "year": "1977-1978",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mars (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mars_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1334",
+      "source": "mars",
+      "target": "chinaburg",
+      "reasons": [
+        {
+          "id": "r1378",
+          "type": "member",
+          "text": "Played guitar in Mars",
+          "year": "1977-1978",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mars (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mars_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1335",
+      "source": "contortions",
+      "target": "jameschance",
+      "reasons": [
+        {
+          "id": "r1379",
+          "type": "member",
+          "text": "Led the Contortions as singer and saxophonist",
+          "year": "1977-1979",
+          "verified": true,
+          "sources": [
+            {
+              "label": "James Chance and the Contortions - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/James_Chance_and_the_Contortions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1336",
+      "source": "contortions",
+      "target": "patplace",
+      "reasons": [
+        {
+          "id": "r1380",
+          "type": "member",
+          "text": "Played guitar in the Contortions",
+          "year": "1977-1979",
+          "verified": true,
+          "sources": [
+            {
+              "label": "James Chance and the Contortions - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/James_Chance_and_the_Contortions"
+            },
+            {
+              "label": "Pat Place - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pat_Place"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1337",
+      "source": "contortions",
+      "target": "jodyharris",
+      "reasons": [
+        {
+          "id": "r1381",
+          "type": "member",
+          "text": "Played guitar in the Contortions",
+          "year": "1977-1979",
+          "verified": true,
+          "sources": [
+            {
+              "label": "James Chance and the Contortions - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/James_Chance_and_the_Contortions"
+            },
+            {
+              "label": "Jody Harris - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Jody_Harris"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1338",
+      "source": "bushtetras",
+      "target": "patplace",
+      "reasons": [
+        {
+          "id": "r1382",
+          "type": "member",
+          "text": "Founded the Bush Tetras after leaving the Contortions",
+          "year": "1979-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bush Tetras - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bush_Tetras"
+            },
+            {
+              "label": "Pat Place - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pat_Place"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1339",
+      "source": "bushtetras",
+      "target": "cynthiasley",
+      "reasons": [
+        {
+          "id": "r1383",
+          "type": "member",
+          "text": "Sings in the Bush Tetras",
+          "year": "1979-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bush Tetras - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bush_Tetras"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1340",
+      "source": "bushtetras",
+      "target": "laurakennedy",
+      "reasons": [
+        {
+          "id": "r1384",
+          "type": "member",
+          "text": "Played bass in the Bush Tetras' original line-up",
+          "year": "1979",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bush Tetras - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bush_Tetras"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1341",
+      "source": "bushtetras",
+      "target": "deepop",
+      "reasons": [
+        {
+          "id": "r1385",
+          "type": "member",
+          "text": "Played drums in the Bush Tetras' original line-up",
+          "year": "1979",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bush Tetras - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bush_Tetras"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1342",
+      "source": "esg",
+      "target": "reneescroggins",
+      "reasons": [
+        {
+          "id": "r1386",
+          "type": "member",
+          "text": "Sings and plays guitar in ESG",
+          "year": "1977-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "ESG (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/ESG_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1343",
+      "source": "esg",
+      "target": "valeriescroggins",
+      "reasons": [
+        {
+          "id": "r1387",
+          "type": "member",
+          "text": "Plays drums in ESG",
+          "year": "1977-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "ESG (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/ESG_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1344",
+      "source": "eighteyedspy",
+      "target": "lydia",
+      "reasons": [
+        {
+          "id": "r1388",
+          "type": "member",
+          "text": "Sang in 8 Eyed Spy after Teenage Jesus and the Jerks",
+          "year": "1979-1980",
+          "verified": true,
+          "sources": [
+            {
+              "label": "8 Eyed Spy - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/8_Eyed_Spy"
+            },
+            {
+              "label": "Lydia Lunch - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Lydia_Lunch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1345",
+      "source": "eighteyedspy",
+      "target": "jimsclavunos",
+      "reasons": [
+        {
+          "id": "r1389",
+          "type": "member",
+          "text": "Played drums in 8 Eyed Spy",
+          "year": "1979-1980",
+          "verified": true,
+          "sources": [
+            {
+              "label": "8 Eyed Spy - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/8_Eyed_Spy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1346",
+      "source": "eighteyedspy",
+      "target": "georgescott",
+      "reasons": [
+        {
+          "id": "r1390",
+          "type": "member",
+          "text": "Played bass in 8 Eyed Spy",
+          "year": "1979-1980",
+          "verified": true,
+          "sources": [
+            {
+              "label": "8 Eyed Spy - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/8_Eyed_Spy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1347",
+      "source": "georgescott",
+      "target": "contortions",
+      "reasons": [
+        {
+          "id": "r1391",
+          "type": "member",
+          "text": "Played bass in the Contortions before joining 8 Eyed Spy",
+          "year": "1977-1979",
+          "verified": true,
+          "sources": [
+            {
+              "label": "8 Eyed Spy - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/8_Eyed_Spy"
+            },
+            {
+              "label": "James Chance and the Contortions - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/James_Chance_and_the_Contortions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1348",
+      "source": "jimsclavunos",
+      "target": "tjj",
+      "reasons": [
+        {
+          "id": "r1392",
+          "type": "member",
+          "text": "Played bass in Teenage Jesus and the Jerks before switching to drums",
+          "year": "1978-1979",
+          "verified": true,
+          "sources": [
+            {
+              "label": "8 Eyed Spy - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/8_Eyed_Spy"
+            },
+            {
+              "label": "Teenage Jesus and the Jerks - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Teenage_Jesus_and_the_Jerks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1349",
+      "source": "brianeno",
+      "target": "dna",
+      "reasons": [
+        {
+          "id": "r1393",
+          "type": "production",
+          "text": "Compiled and produced No New York, the 1978 compilation that featured DNA",
+          "year": "1978",
+          "verified": true,
+          "sources": [
+            {
+              "label": "No New York - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/No_New_York"
+            },
+            {
+              "label": "Brian Eno - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Brian_Eno"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1350",
+      "source": "brianeno",
+      "target": "mars",
+      "reasons": [
+        {
+          "id": "r1394",
+          "type": "production",
+          "text": "Compiled and produced No New York, the 1978 compilation that featured Mars",
+          "year": "1978",
+          "verified": true,
+          "sources": [
+            {
+              "label": "No New York - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/No_New_York"
+            },
+            {
+              "label": "Brian Eno - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Brian_Eno"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1351",
+      "source": "brianeno",
+      "target": "contortions",
+      "reasons": [
+        {
+          "id": "r1395",
+          "type": "production",
+          "text": "Compiled and produced No New York, the 1978 compilation that featured The Contortions",
+          "year": "1978",
+          "verified": true,
+          "sources": [
+            {
+              "label": "No New York - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/No_New_York"
+            },
+            {
+              "label": "Brian Eno - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Brian_Eno"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1352",
+      "source": "brianeno",
+      "target": "tjj",
+      "reasons": [
+        {
+          "id": "r1396",
+          "type": "production",
+          "text": "Compiled and produced No New York, the 1978 compilation that featured Teenage Jesus and the Jerks",
+          "year": "1978",
+          "verified": true,
+          "sources": [
+            {
+              "label": "No New York - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/No_New_York"
+            },
+            {
+              "label": "Brian Eno - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Brian_Eno"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1353",
+      "source": "contortions",
+      "target": "zerecords",
+      "reasons": [
+        {
+          "id": "r1397",
+          "type": "label",
+          "text": "ZE Records released the Contortions' album Buy",
+          "year": "1979",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Buy (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Buy_(album)"
+            },
+            {
+              "label": "ZE Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/ZE_Records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1354",
+      "source": "bushtetras",
+      "target": "ninetyninerecords",
+      "reasons": [
+        {
+          "id": "r1398",
+          "type": "label",
+          "text": "99 Records released the Bush Tetras' debut single \"Too Many Creeps\"",
+          "year": "1980",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bush Tetras - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bush_Tetras"
+            },
+            {
+              "label": "99 Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/99_Records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1355",
+      "source": "esg",
+      "target": "ninetyninerecords",
+      "reasons": [
+        {
+          "id": "r1399",
+          "type": "label",
+          "text": "99 Records released ESG's debut EP",
+          "year": "1981",
+          "verified": true,
+          "sources": [
+            {
+              "label": "ESG (EP) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/ESG_(EP)"
+            },
+            {
+              "label": "99 Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/99_Records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1356",
+      "source": "esg",
+      "target": "factory",
+      "reasons": [
+        {
+          "id": "r1400",
+          "type": "label",
+          "text": "Factory Records released the UK edition of ESG's debut EP",
+          "year": "1981",
+          "verified": true,
+          "sources": [
+            {
+              "label": "ESG (EP) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/ESG_(EP)"
+            },
+            {
+              "label": "Factory Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Factory_Records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1357",
+      "source": "esg",
+      "target": "hannett",
+      "reasons": [
+        {
+          "id": "r1401",
+          "type": "production",
+          "text": "Martin Hannett recorded ESG's debut EP",
+          "year": "1981",
+          "verified": true,
+          "sources": [
+            {
+              "label": "ESG (EP) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/ESG_(EP)"
+            },
+            {
+              "label": "Martin Hannett - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Martin_Hannett"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1358",
+      "source": "jameschance",
+      "target": "lydia",
+      "reasons": [
+        {
+          "id": "r1402",
+          "type": "personal",
+          "text": "Were romantically linked in the late 1970s; Lunch sang on Chance's Off White",
+          "year": "1979",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Lydia Lunch - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Lydia_Lunch"
+            },
+            {
+              "label": "James Chance and the Contortions - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/James_Chance_and_the_Contortions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1359",
+      "source": "raincoats",
+      "target": "anadasilva",
+      "reasons": [
+        {
+          "id": "r1403",
+          "type": "member",
+          "text": "Co-founded the Raincoats and sings and plays guitar",
+          "year": "1977-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Raincoats - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Raincoats"
+            },
+            {
+              "label": "Ana da Silva - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Ana_da_Silva"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1360",
+      "source": "raincoats",
+      "target": "ginabirch",
+      "reasons": [
+        {
+          "id": "r1404",
+          "type": "member",
+          "text": "Co-founded the Raincoats and sings and plays bass",
+          "year": "1977-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Raincoats - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Raincoats"
+            },
+            {
+              "label": "Gina Birch - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Gina_Birch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1361",
+      "source": "raincoats",
+      "target": "vickyaspinall",
+      "reasons": [
+        {
+          "id": "r1405",
+          "type": "member",
+          "text": "Played violin in the Raincoats",
+          "year": "1979-1984",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Raincoats - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Raincoats"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1362",
+      "source": "raincoats",
+      "target": "palmolive",
+      "reasons": [
+        {
+          "id": "r1406",
+          "type": "member",
+          "text": "Played drums in the Raincoats after leaving the Slits",
+          "year": "1979",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Raincoats - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Raincoats"
+            },
+            {
+              "label": "Palmolive (musician) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Palmolive_(musician)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1363",
+      "source": "raincoats",
+      "target": "roughtrade",
+      "reasons": [
+        {
+          "id": "r1407",
+          "type": "label",
+          "text": "Rough Trade released the Raincoats' debut album",
+          "year": "1979",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Raincoats - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Raincoats"
+            },
+            {
+              "label": "Rough Trade Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Rough_Trade_Records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1364",
+      "source": "cobain",
+      "target": "raincoats",
+      "reasons": [
+        {
+          "id": "r1408",
+          "type": "influence",
+          "text": "Cobain championed the Raincoats, wrote liner notes for their reissues and asked them to tour with Nirvana",
+          "year": "1992-1993",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "The Raincoats - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Raincoats"
+            },
+            {
+              "label": "Kurt Cobain - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kurt_Cobain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1365",
+      "source": "youngmarblegiants",
+      "target": "alisonstatton",
+      "reasons": [
+        {
+          "id": "r1409",
+          "type": "member",
+          "text": "Sang in Young Marble Giants",
+          "year": "1978-1981",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Young Marble Giants - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Young_Marble_Giants"
+            },
+            {
+              "label": "Alison Statton - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Alison_Statton"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1366",
+      "source": "youngmarblegiants",
+      "target": "stuartmoxham",
+      "reasons": [
+        {
+          "id": "r1410",
+          "type": "member",
+          "text": "Played guitar and wrote the band's songs",
+          "year": "1978-1981",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Young Marble Giants - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Young_Marble_Giants"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1367",
+      "source": "youngmarblegiants",
+      "target": "roughtrade",
+      "reasons": [
+        {
+          "id": "r1411",
+          "type": "label",
+          "text": "Rough Trade released Colossal Youth",
+          "year": "1980",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Colossal Youth - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Colossal_Youth"
+            },
+            {
+              "label": "Rough Trade Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Rough_Trade_Records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1368",
+      "source": "cobain",
+      "target": "youngmarblegiants",
+      "reasons": [
+        {
+          "id": "r1412",
+          "type": "influence",
+          "text": "Cobain named Colossal Youth one of the ten most influential records he had heard",
+          "year": "1992",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Colossal Youth - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Colossal_Youth"
+            },
+            {
+              "label": "Kurt Cobain - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kurt_Cobain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1369",
+      "source": "delta5",
+      "target": "julzsale",
+      "reasons": [
+        {
+          "id": "r1413",
+          "type": "member",
+          "text": "Sang and played guitar in Delta 5",
+          "year": "1979-1981",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Delta 5 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Delta_5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1370",
+      "source": "delta5",
+      "target": "rosallen",
+      "reasons": [
+        {
+          "id": "r1414",
+          "type": "member",
+          "text": "Played bass and sang in Delta 5",
+          "year": "1979-1981",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Delta 5 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Delta_5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1371",
+      "source": "delta5",
+      "target": "bethanpeters",
+      "reasons": [
+        {
+          "id": "r1415",
+          "type": "member",
+          "text": "Played bass and sang in Delta 5",
+          "year": "1979-1981",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Delta 5 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Delta_5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1372",
+      "source": "delta5",
+      "target": "roughtrade",
+      "reasons": [
+        {
+          "id": "r1416",
+          "type": "label",
+          "text": "Rough Trade released the single \"Mind Your Own Business\"",
+          "year": "1979",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Delta 5 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Delta_5"
+            },
+            {
+              "label": "Rough Trade Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Rough_Trade_Records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1373",
+      "source": "popgroup",
+      "target": "markstewart",
+      "reasons": [
+        {
+          "id": "r1417",
+          "type": "member",
+          "text": "Sang in the Pop Group",
+          "year": "1977-1981",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Pop Group - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Pop_Group"
+            },
+            {
+              "label": "Mark Stewart (English musician) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mark_Stewart_(English_musician)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1374",
+      "source": "popgroup",
+      "target": "garethsager",
+      "reasons": [
+        {
+          "id": "r1418",
+          "type": "member",
+          "text": "Played guitar in the Pop Group",
+          "year": "1977-1981",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Pop Group - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Pop_Group"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1375",
+      "source": "popgroup",
+      "target": "brucesmith",
+      "reasons": [
+        {
+          "id": "r1419",
+          "type": "member",
+          "text": "Played drums in the Pop Group",
+          "year": "1977-1981",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Pop Group - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Pop_Group"
+            },
+            {
+              "label": "Bruce Smith (musician) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bruce_Smith_(musician)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1376",
+      "source": "markstewart",
+      "target": "onusound",
+      "reasons": [
+        {
+          "id": "r1420",
+          "type": "label",
+          "text": "On-U Sound released his debut album Learning to Cope with Cowardice",
+          "year": "1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Learning to Cope with Cowardice - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Learning_to_Cope_with_Cowardice"
+            },
+            {
+              "label": "On-U Sound Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/On-U_Sound_Records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1377",
+      "source": "markstewart",
+      "target": "adriansherwood",
+      "reasons": [
+        {
+          "id": "r1421",
+          "type": "production",
+          "text": "Co-produced Learning to Cope with Cowardice with Stewart",
+          "year": "1983",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Learning to Cope with Cowardice - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Learning_to_Cope_with_Cowardice"
+            },
+            {
+              "label": "Adrian Sherwood - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Adrian_Sherwood"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1378",
+      "source": "onusound",
+      "target": "adriansherwood",
+      "reasons": [
+        {
+          "id": "r1422",
+          "type": "label",
+          "text": "Founded the label in 1979 and has produced much of its catalogue",
+          "year": "1979-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "On-U Sound Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/On-U_Sound_Records"
+            },
+            {
+              "label": "Adrian Sherwood - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Adrian_Sherwood"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1379",
+      "source": "adriansherwood",
+      "target": "ministry",
+      "reasons": [
+        {
+          "id": "r1423",
+          "type": "production",
+          "text": "Produced Ministry's album Twitch",
+          "year": "1986",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Twitch (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Twitch_(album)"
+            },
+            {
+              "label": "Adrian Sherwood - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Adrian_Sherwood"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1380",
+      "source": "adrianbelew",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r1424",
+          "type": "touring",
+          "text": "Played guitar in Bowie's band on the 1978 Isolar II tour and on Lodger",
+          "year": "1978-1979",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Adrian Belew - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Adrian_Belew"
+            },
+            {
+              "label": "David Bowie - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/David_Bowie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1381",
+      "source": "adrianbelew",
+      "target": "talkingheads",
+      "reasons": [
+        {
+          "id": "r1425",
+          "type": "collaboration",
+          "text": "Played guitar on Remain in Light and its 1980-81 tour",
+          "year": "1980-1981",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Adrian Belew - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Adrian_Belew"
+            },
+            {
+              "label": "Remain in Light - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Remain_in_Light"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1382",
+      "source": "adrianbelew",
+      "target": "kingcrimson",
+      "reasons": [
+        {
+          "id": "r1426",
+          "type": "member",
+          "text": "Played guitar and sang in King Crimson",
+          "year": "1981-1984, 1994-2009",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Adrian Belew - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Adrian_Belew"
+            },
+            {
+              "label": "King Crimson - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/King_Crimson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1383",
+      "source": "adrianbelew",
+      "target": "nin",
+      "reasons": [
+        {
+          "id": "r1427",
+          "type": "collaboration",
+          "text": "Played guitar on The Downward Spiral, The Fragile, Ghosts I-IV and Hesitation Marks",
+          "year": "1994-2013",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Adrian Belew - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Adrian_Belew"
+            },
+            {
+              "label": "Nine Inch Nails - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nine_Inch_Nails"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1384",
+      "source": "tonylevin",
+      "target": "peter",
+      "reasons": [
+        {
+          "id": "r1428",
+          "type": "member",
+          "text": "Has played bass in Peter Gabriel's band since his first solo album",
+          "year": "1977-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Tony Levin - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tony_Levin"
+            },
+            {
+              "label": "Peter Gabriel - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Peter_Gabriel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1385",
+      "source": "tonylevin",
+      "target": "kingcrimson",
+      "reasons": [
+        {
+          "id": "r1429",
+          "type": "member",
+          "text": "Played bass and Chapman Stick in King Crimson",
+          "year": "1981-1984, 1994-1998, 2008, 2011, 2014-2021",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Tony Levin - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tony_Levin"
+            },
+            {
+              "label": "King Crimson - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/King_Crimson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1386",
+      "source": "tonylevin",
+      "target": "johnlennon",
+      "reasons": [
+        {
+          "id": "r1430",
+          "type": "collaboration",
+          "text": "Played bass on John Lennon's Double Fantasy",
+          "year": "1980",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Tony Levin - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tony_Levin"
+            },
+            {
+              "label": "Double Fantasy - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Double_Fantasy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1387",
+      "source": "billbruford",
+      "target": "kingcrimson",
+      "reasons": [
+        {
+          "id": "r1431",
+          "type": "member",
+          "text": "Played drums in King Crimson",
+          "year": "1972-1974, 1981-1984, 1994-1997",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bill Bruford - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bill_Bruford"
+            },
+            {
+              "label": "King Crimson - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/King_Crimson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1388",
+      "source": "billbruford",
+      "target": "genesis",
+      "reasons": [
+        {
+          "id": "r1432",
+          "type": "touring",
+          "text": "Toured as Genesis' drummer on the 1976 A Trick of the Tail tour while Phil Collins sang",
+          "year": "1976",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bill Bruford - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bill_Bruford"
+            },
+            {
+              "label": "A Trick of the Tail - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/A_Trick_of_the_Tail"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1389",
+      "source": "billbruford",
+      "target": "yes",
+      "reasons": [
+        {
+          "id": "r1433",
+          "type": "member",
+          "text": "Played drums in Yes from 1968 to 1972",
+          "year": "1968-1972",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bill Bruford - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bill_Bruford"
+            },
+            {
+              "label": "Yes (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Yes_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1390",
+      "source": "yes",
+      "target": "jonanderson",
+      "reasons": [
+        {
+          "id": "r1434",
+          "type": "member",
+          "text": "Co-founded Yes and sang lead",
+          "year": "1968-1980, 1983-1988, 1990-2008",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Yes (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Yes_(band)"
+            },
+            {
+              "label": "Jon Anderson - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Jon_Anderson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1391",
+      "source": "yes",
+      "target": "chrissquire",
+      "reasons": [
+        {
+          "id": "r1435",
+          "type": "member",
+          "text": "Co-founded Yes and played bass",
+          "year": "1968-2015",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Yes (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Yes_(band)"
+            },
+            {
+              "label": "Chris Squire - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Chris_Squire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1392",
+      "source": "yes",
+      "target": "rickwakeman",
+      "reasons": [
+        {
+          "id": "r1436",
+          "type": "member",
+          "text": "Played keyboards in Yes",
+          "year": "1971-1974, 1976-1980, 1990-1992, 2002-2004",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Yes (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Yes_(band)"
+            },
+            {
+              "label": "Rick Wakeman - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Rick_Wakeman"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1393",
+      "source": "yes",
+      "target": "stevehowe",
+      "reasons": [
+        {
+          "id": "r1437",
+          "type": "member",
+          "text": "Played guitar in Yes",
+          "year": "1970-1981, 1990-1992, 1995-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Yes (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Yes_(band)"
+            },
+            {
+              "label": "Steve Howe - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Steve_Howe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1394",
+      "source": "badalamenti",
+      "target": "lynch",
+      "reasons": [
+        {
+          "id": "r1438",
+          "type": "collaboration",
+          "text": "Scored Blue Velvet, Twin Peaks and Mulholland Drive for David Lynch",
+          "year": "1986-2001",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Angelo Badalamenti - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Angelo_Badalamenti"
+            },
+            {
+              "label": "David Lynch - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/David_Lynch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1395",
+      "source": "badalamenti",
+      "target": "juleecruise",
+      "reasons": [
+        {
+          "id": "r1439",
+          "type": "collaboration",
+          "text": "Wrote and produced Floating into the Night with David Lynch",
+          "year": "1989",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Floating into the Night - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Floating_into_the_Night"
+            },
+            {
+              "label": "Angelo Badalamenti - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Angelo_Badalamenti"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1396",
+      "source": "howardshore",
+      "target": "davidcronenberg",
+      "reasons": [
+        {
+          "id": "r1440",
+          "type": "collaboration",
+          "text": "Has scored all but one of David Cronenberg's films since The Brood",
+          "year": "1979-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Howard Shore - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Howard_Shore"
+            },
+            {
+              "label": "The Brood - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Brood"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1397",
+      "source": "strokes",
+      "target": "juliancasablancas",
+      "reasons": [
+        {
+          "id": "r1441",
+          "type": "member",
+          "text": "Sings and writes the band's songs",
+          "year": "1998-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Strokes - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Strokes"
+            },
+            {
+              "label": "Julian Casablancas - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Julian_Casablancas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1398",
+      "source": "strokes",
+      "target": "alberthammondjr",
+      "reasons": [
+        {
+          "id": "r1442",
+          "type": "member",
+          "text": "Plays guitar in the Strokes",
+          "year": "1998-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Strokes - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Strokes"
+            },
+            {
+              "label": "Albert Hammond Jr. - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Albert_Hammond_Jr."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1399",
+      "source": "strokes",
+      "target": "nickvalensi",
+      "reasons": [
+        {
+          "id": "r1443",
+          "type": "member",
+          "text": "Plays guitar in the Strokes",
+          "year": "1998-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Strokes - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Strokes"
+            },
+            {
+              "label": "Nick Valensi - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nick_Valensi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1400",
+      "source": "strokes",
+      "target": "nikolaifraiture",
+      "reasons": [
+        {
+          "id": "r1444",
+          "type": "member",
+          "text": "Plays bass in the Strokes",
+          "year": "1998-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Strokes - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Strokes"
+            },
+            {
+              "label": "Nikolai Fraiture - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nikolai_Fraiture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1401",
+      "source": "strokes",
+      "target": "fabriziomoretti",
+      "reasons": [
+        {
+          "id": "r1445",
+          "type": "member",
+          "text": "Plays drums in the Strokes",
+          "year": "1998-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Strokes - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Strokes"
+            },
+            {
+              "label": "Fabrizio Moretti - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fabrizio_Moretti"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1402",
+      "source": "strokes",
+      "target": "thevelvetunderground",
+      "reasons": [
+        {
+          "id": "r1446",
+          "type": "influence",
+          "text": "Julian Casablancas has said the Strokes drew from the Velvet Underground's sound",
+          "year": "2001",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "The Strokes - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Strokes"
+            },
+            {
+              "label": "Julian Casablancas - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Julian_Casablancas"
+            },
+            {
+              "label": "The Velvet Underground - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Velvet_Underground"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1403",
+      "source": "lcdsoundsystem",
+      "target": "jamesmurphy",
+      "reasons": [
+        {
+          "id": "r1447",
+          "type": "member",
+          "text": "Founded and leads LCD Soundsystem",
+          "year": "2002-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "LCD Soundsystem - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/LCD_Soundsystem"
+            },
+            {
+              "label": "James Murphy (electronic musician) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/James_Murphy_(electronic_musician)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1404",
+      "source": "jamesmurphy",
+      "target": "dfarecords",
+      "reasons": [
+        {
+          "id": "r1448",
+          "type": "label",
+          "text": "Co-founded DFA Records with Tim Goldsworthy",
+          "year": "2001-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "DFA Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/DFA_Records"
+            },
+            {
+              "label": "James Murphy (electronic musician) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/James_Murphy_(electronic_musician)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1405",
+      "source": "lcdsoundsystem",
+      "target": "dfarecords",
+      "reasons": [
+        {
+          "id": "r1449",
+          "type": "label",
+          "text": "DFA released LCD Soundsystem's records",
+          "year": "2002-2010",
+          "verified": true,
+          "sources": [
+            {
+              "label": "LCD Soundsystem - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/LCD_Soundsystem"
+            },
+            {
+              "label": "DFA Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/DFA_Records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1406",
+      "source": "therapture",
+      "target": "dfarecords",
+      "reasons": [
+        {
+          "id": "r1450",
+          "type": "label",
+          "text": "DFA released \"House of Jealous Lovers\" and Echoes",
+          "year": "2002-2003",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Rapture (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Rapture_(band)"
+            },
+            {
+              "label": "DFA Records - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/DFA_Records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1407",
+      "source": "therapture",
+      "target": "jamesmurphy",
+      "reasons": [
+        {
+          "id": "r1451",
+          "type": "production",
+          "text": "Murphy and DFA produced the band's early singles and Echoes",
+          "year": "2002-2003",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Rapture (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Rapture_(band)"
+            },
+            {
+              "label": "James Murphy (electronic musician) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/James_Murphy_(electronic_musician)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1408",
+      "source": "therapture",
+      "target": "lukejenner",
+      "reasons": [
+        {
+          "id": "r1452",
+          "type": "member",
+          "text": "Sings and plays guitar in the Rapture",
+          "year": "1998-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Rapture (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Rapture_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1409",
+      "source": "therapture",
+      "target": "mattsafer",
+      "reasons": [
+        {
+          "id": "r1453",
+          "type": "member",
+          "text": "Played bass and shared vocals in the Rapture",
+          "year": "1999-2009",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Rapture (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Rapture_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1410",
+      "source": "therapture",
+      "target": "vitoroccoforte",
+      "reasons": [
+        {
+          "id": "r1454",
+          "type": "member",
+          "text": "Plays drums in the Rapture",
+          "year": "1998-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Rapture (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Rapture_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1411",
+      "source": "jamesmurphy",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r1455",
+          "type": "collaboration",
+          "text": "Remixed David Bowie's \"Love Is Lost\" as the DFA in 2013",
+          "year": "2013",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Love Is Lost - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Love_Is_Lost"
+            },
+            {
+              "label": "James Murphy (electronic musician) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/James_Murphy_(electronic_musician)"
+            }
+          ]
+        }
+      ]
     }
   ],
   "scenes": {
@@ -34810,6 +40138,14 @@
     "metal": {
       "label": "Thrash & Heavy Metal",
       "color": "#84cc16"
+    },
+    "riot-grrrl": {
+      "label": "Riot Grrrl & Olympia",
+      "color": "#f472b6"
+    },
+    "post-punk-revival": {
+      "label": "Post-Punk Revival",
+      "color": "#2dd4bf"
     }
   }
 }
