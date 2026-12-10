@@ -138,6 +138,10 @@
       [
         "davevanian",
         "siouxsie"
+      ],
+      [
+        "propaganda",
+        "burroughs"
       ]
     ]
   },
@@ -9157,6 +9161,213 @@
         "post-punk-revival",
         "dance-punk",
         "nyc"
+      ]
+    },
+    {
+      "id": "spacemen3",
+      "name": "Spacemen 3",
+      "kind": "band",
+      "scene": "shoegaze",
+      "note": "Rugby band of Peter Kember and Jason Pierce (1982-1991) whose droning \"trance-like neo-psychedelia\" became a template for shoegaze and space rock.",
+      "tags": [
+        "neo-psychedelia",
+        "space-rock",
+        "drone",
+        "rugby"
+      ],
+      "aliases": [
+        "The Spacemen"
+      ]
+    },
+    {
+      "id": "sonicboom",
+      "name": "Sonic Boom",
+      "kind": "person",
+      "scene": "shoegaze",
+      "note": "Stage name of Peter Kember, Spacemen 3 co-founder and later the producer behind records by MGMT, Panda Bear and Beach House, who also records as Spectrum and E.A.R.",
+      "tags": [
+        "neo-psychedelia",
+        "space-rock",
+        "production",
+        "analogue-synthesizer"
+      ],
+      "aliases": [
+        "Peter Kember",
+        "Spectrum",
+        "E.A.R."
+      ]
+    },
+    {
+      "id": "spiritualized",
+      "name": "Spiritualized",
+      "kind": "band",
+      "scene": "shoegaze",
+      "note": "Jason Pierce's band since 1990, built out of the wreckage of Spacemen 3 and best known for Ladies and Gentlemen We Are Floating in Space.",
+      "tags": [
+        "space-rock",
+        "neo-psychedelia",
+        "gospel",
+        "rugby"
+      ]
+    },
+    {
+      "id": "jasonpierce",
+      "name": "Jason Pierce",
+      "kind": "person",
+      "scene": "shoegaze",
+      "note": "Spacemen 3 co-founder, known as J. Spaceman, who has led Spiritualized since 1990.",
+      "tags": [
+        "neo-psychedelia",
+        "space-rock",
+        "guitar",
+        "rugby"
+      ],
+      "aliases": [
+        "J. Spaceman",
+        "J Spaceman"
+      ]
+    },
+    {
+      "id": "mazzystar",
+      "name": "Mazzy Star",
+      "kind": "band",
+      "scene": "dream-pop",
+      "note": "Santa Monica duo of Hope Sandoval and David Roback, formed from Opal, whose hushed psychedelic folk produced the 1993 hit \"Fade into You\".",
+      "tags": [
+        "dream-pop",
+        "psychedelic-folk",
+        "slowcore",
+        "los-angeles"
+      ]
+    },
+    {
+      "id": "hopesandoval",
+      "name": "Hope Sandoval",
+      "kind": "person",
+      "scene": "dream-pop",
+      "note": "Singer and lyricist of Mazzy Star and Hope Sandoval & the Warm Inventions, whose whispered delivery made her a favourite guest voice of 90s electronic and rock acts.",
+      "tags": [
+        "dream-pop",
+        "psychedelic-folk",
+        "vocalist",
+        "los-angeles"
+      ]
+    },
+    {
+      "id": "stereolab",
+      "name": "Stereolab",
+      "kind": "band",
+      "scene": "uk-experimental",
+      "note": "London band formed in 1990 by Tim Gane and L\u00e6titia Sadier, mixing vintage keyboards and motorik beats with English and French vocals and left-wing theory.",
+      "tags": [
+        "avant-pop",
+        "krautrock",
+        "motorik",
+        "post-rock",
+        "london"
+      ]
+    },
+    {
+      "id": "air",
+      "name": "Air",
+      "kind": "band",
+      "scene": "french-touch",
+      "note": "Versailles duo of Nicolas Godin and Jean-Beno\u00eet Dunckel whose 1998 debut Moon Safari set the loungey, retro-futurist wing of French electronic music.",
+      "tags": [
+        "french-touch",
+        "downtempo",
+        "dream-pop",
+        "soundtrack",
+        "versailles"
+      ]
+    },
+    {
+      "id": "justice",
+      "name": "Justice",
+      "kind": "band",
+      "scene": "french-touch",
+      "note": "Paris duo of Gaspard Aug\u00e9 and Xavier de Rosnay whose distorted, rock-inflected electro defined the late-2000s French Touch revival.",
+      "tags": [
+        "french-touch",
+        "electro-house",
+        "nu-disco",
+        "paris"
+      ]
+    },
+    {
+      "id": "daftpunk",
+      "name": "Daft Punk",
+      "kind": "band",
+      "scene": "french-touch",
+      "note": "Paris duo of Thomas Bangalter and Guy-Manuel de Homem-Christo who took house music to pop scale, first with Homework and later behind robot helmets.",
+      "tags": [
+        "french-touch",
+        "house",
+        "electro",
+        "paris"
+      ]
+    },
+    {
+      "id": "daf",
+      "name": "Deutsch Amerikanische Freundschaft",
+      "kind": "band",
+      "scene": "post-punk-wave",
+      "note": "D\u00fcsseldorf electropunk duo of Gabi Delgado-L\u00f3pez and Robert G\u00f6rl whose sequencer-driven records on Mute and Virgin helped father EBM and techno.",
+      "tags": [
+        "electropunk",
+        "ebm",
+        "neue-deutsche-welle",
+        "dusseldorf"
+      ],
+      "aliases": [
+        "D.A.F.",
+        "DAF"
+      ]
+    },
+    {
+      "id": "propaganda",
+      "name": "Propaganda",
+      "kind": "band",
+      "scene": "post-punk-wave",
+      "note": "D\u00fcsseldorf synth-pop band formed in 1982 and signed to Trevor Horn's ZTT, whose 1985 album A Secret Wish produced the hits \"Dr. Mabuse\" and \"Duel\".",
+      "tags": [
+        "synth-pop",
+        "new-wave",
+        "ztt",
+        "dusseldorf"
+      ],
+      "aliases": [
+        "xPropaganda"
+      ]
+    },
+    {
+      "id": "claudiabrucken",
+      "name": "Claudia Br\u00fccken",
+      "kind": "person",
+      "scene": "post-punk-wave",
+      "note": "German singer, the lead voice of Propaganda, who later recorded with Thomas Leer as Act and with Paul Humphreys as Onetwo.",
+      "tags": [
+        "synth-pop",
+        "new-wave",
+        "ztt",
+        "vocalist"
+      ]
+    },
+    {
+      "id": "connyplank",
+      "name": "Conny Plank",
+      "kind": "person",
+      "scene": "post-punk-wave",
+      "note": "German producer and engineer (1940-1987) behind key Krautrock records by Neu!, Kraftwerk and Cluster who went on to produce new-wave acts such as D.A.F. and Killing Joke.",
+      "tags": [
+        "krautrock",
+        "producer",
+        "engineer",
+        "cologne"
+      ],
+      "aliases": [
+        "Konrad Plank",
+        "Konrad \"Conny\" Plank"
       ]
     }
   ],
@@ -40072,6 +40283,828 @@
           ]
         }
       ]
+    },
+    {
+      "id": "l1412",
+      "source": "spacemen3",
+      "target": "sonicboom",
+      "reasons": [
+        {
+          "id": "r1456",
+          "type": "member",
+          "text": "Founding member, singer, guitarist and keyboardist of Spacemen 3 from 1982 until the band dissolved in 1991",
+          "year": "1982-1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Spacemen 3 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Spacemen_3"
+            },
+            {
+              "label": "Peter Kember - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Peter_Kember"
+            }
+          ]
+        },
+        {
+          "id": "r1457",
+          "type": "collaboration",
+          "text": "Recorded the first Sonic Boom solo album Spectrum in 1989 with the other members of Spacemen 3",
+          "year": "1989",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Peter Kember - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Peter_Kember"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1413",
+      "source": "spacemen3",
+      "target": "jasonpierce",
+      "reasons": [
+        {
+          "id": "r1458",
+          "type": "member",
+          "text": "Co-founder, lead singer and guitarist of Spacemen 3, one of the two songwriters behind every line-up of the band",
+          "year": "1982-1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Spacemen 3 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Spacemen_3"
+            },
+            {
+              "label": "Spiritualized - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Spiritualized"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1414",
+      "source": "spacemen3",
+      "target": "thestooges",
+      "reasons": [
+        {
+          "id": "r1459",
+          "type": "influence",
+          "text": "Spacemen 3 drew on the Stooges for the distorted garage-rock side of their drone sound",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Spacemen 3 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Spacemen_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1415",
+      "source": "spacemen3",
+      "target": "suicide",
+      "reasons": [
+        {
+          "id": "r1460",
+          "type": "influence",
+          "text": "Spacemen 3 named Suicide among the inspirations for their minimal, distorted psychedelia",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Spacemen 3 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Spacemen_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1416",
+      "source": "spiritualized",
+      "target": "spacemen3",
+      "reasons": [
+        {
+          "id": "r1461",
+          "type": "member",
+          "text": "Formed by Jason Pierce with Spacemen 3's Will Carruthers, Jonny Mattock and Mark Refoy after the original band fell apart",
+          "year": "1990",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Spiritualized - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Spiritualized"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1417",
+      "source": "spiritualized",
+      "target": "jasonpierce",
+      "reasons": [
+        {
+          "id": "r1462",
+          "type": "member",
+          "text": "Pierce is the band's singer, guitarist, songwriter and only constant member since he formed it in 1990",
+          "year": "1990-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Spiritualized - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Spiritualized"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1418",
+      "source": "sonicboom",
+      "target": "jasonpierce",
+      "reasons": [
+        {
+          "id": "r1463",
+          "type": "personal",
+          "text": "Kember and Pierce met at Rugby Art College in autumn 1982, both aged 16, and became close friends before forming Spacemen 3",
+          "year": "1982",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Spacemen 3 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Spacemen_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1419",
+      "source": "sonicboom",
+      "target": "kevinshields",
+      "reasons": [
+        {
+          "id": "r1464",
+          "type": "collaboration",
+          "text": "Kember's E.A.R. project recorded Beyond the Pale with My Bloody Valentine's Kevin Shields",
+          "year": "1992-1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Peter Kember - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Peter_Kember"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1420",
+      "source": "spiritualized",
+      "target": "jesusandmarychain",
+      "reasons": [
+        {
+          "id": "r1466",
+          "type": "touring",
+          "text": "Spiritualized toured with The Jesus and Mary Chain after releasing Lazer Guided Melodies",
+          "year": "1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Spiritualized - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Spiritualized"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1421",
+      "source": "mazzystar",
+      "target": "hopesandoval",
+      "reasons": [
+        {
+          "id": "r1467",
+          "type": "member",
+          "text": "Singer and lyricist of Mazzy Star from its formation in 1988, writing the words to Roback's music",
+          "year": "1988-1997, 2011-2020",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mazzy Star - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mazzy_Star"
+            },
+            {
+              "label": "Hope Sandoval - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Hope_Sandoval"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1423",
+      "source": "hopesandoval",
+      "target": "jesusandmarychain",
+      "reasons": [
+        {
+          "id": "r1469",
+          "type": "collaboration",
+          "text": "Sang the female lead on \"Sometimes Always\", the 1994 Jesus and Mary Chain single from Stoned & Dethroned",
+          "year": "1994",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Sometimes Always - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sometimes_Always"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1424",
+      "source": "hopesandoval",
+      "target": "chemical",
+      "reasons": [
+        {
+          "id": "r1470",
+          "type": "collaboration",
+          "text": "Sang and co-wrote \"Asleep from Day\" on The Chemical Brothers' album Surrender",
+          "year": "1999",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Surrender - Discogs release",
+              "url": "https://www.discogs.com/release/136452"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1425",
+      "source": "hopesandoval",
+      "target": "massive",
+      "reasons": [
+        {
+          "id": "r1471",
+          "type": "collaboration",
+          "text": "Sang on \"Paradise Circus\" and later \"The Spoils\", her third collaboration with Massive Attack",
+          "year": "2010-2016",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Hope Sandoval - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Hope_Sandoval"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1426",
+      "source": "hopesandoval",
+      "target": "mbv",
+      "reasons": [
+        {
+          "id": "r1472",
+          "type": "collaboration",
+          "text": "Formed Hope Sandoval & the Warm Inventions with My Bloody Valentine drummer Colm \u00d3 C\u00edos\u00f3ig",
+          "year": "2000-",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Hope Sandoval - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Hope_Sandoval"
+            },
+            {
+              "label": "Mazzy Star - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mazzy_Star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1427",
+      "source": "stereolab",
+      "target": "sonicboom",
+      "reasons": [
+        {
+          "id": "r1473",
+          "type": "collaboration",
+          "text": "Peter Kember has played and collaborated with Stereolab",
+          "verified": false,
+          "sources": [
+            {
+              "label": "Peter Kember - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Peter_Kember"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1428",
+      "source": "stereolab",
+      "target": "davidpajo",
+      "reasons": [
+        {
+          "id": "r1475",
+          "type": "member",
+          "text": "David Pajo played bass and sang backing vocals in Stereolab in 1995",
+          "year": "1995",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Stereolab - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Stereolab"
+            },
+            {
+              "label": "David Pajo - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/David_Pajo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1429",
+      "source": "stereolab",
+      "target": "daftpunk",
+      "reasons": [
+        {
+          "id": "r1476",
+          "type": "label",
+          "text": "Duophonic, Stereolab's own label, released two Darlin' songs on the multi-artist EP Shimmies in Super 8 before Bangalter and de Homem-Christo became Daft Punk",
+          "year": "1993",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Daft Punk - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Daft_Punk"
+            }
+          ]
+        },
+        {
+          "id": "r1477",
+          "type": "touring",
+          "text": "Stereolab invited Darlin to open for them on UK dates",
+          "year": "1993",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Daft Punk - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Daft_Punk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1430",
+      "source": "stereolab",
+      "target": "4ad",
+      "reasons": [
+        {
+          "id": "r1478",
+          "type": "label",
+          "text": "4AD released Stereolab's album Chemical Chords under exclusive licence from Duophonic",
+          "year": "2008",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Chemical Chords - Discogs release",
+              "url": "https://www.discogs.com/release/1431652-Stereolab-Chemical-Chords"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1431",
+      "source": "air",
+      "target": "virgin",
+      "reasons": [
+        {
+          "id": "r1479",
+          "type": "label",
+          "text": "Virgin released Moon Safari and the following Air albums from 1998 onwards",
+          "year": "1998",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Air discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Air_(band)_discography"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1432",
+      "source": "air",
+      "target": "cherry",
+      "reasons": [
+        {
+          "id": "r1480",
+          "type": "collaboration",
+          "text": "Remixed Neneh Cherry's single \"Kootchi\"",
+          "year": "1997",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Air discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Air_(band)_discography"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1433",
+      "source": "air",
+      "target": "depechemode",
+      "reasons": [
+        {
+          "id": "r1481",
+          "type": "collaboration",
+          "text": "Remixed Depeche Mode's \"Home\" as the \"Around the Golf\" mix for the single",
+          "year": "1997",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Air discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Air_(band)_discography"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1434",
+      "source": "air",
+      "target": "bowie",
+      "reasons": [
+        {
+          "id": "r1482",
+          "type": "collaboration",
+          "text": "Remixed David Bowie's \"A Better Future\" for his 2002 album Heathen",
+          "year": "2002",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Air discography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Air_(band)_discography"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1435",
+      "source": "air",
+      "target": "kraftwerk",
+      "reasons": [
+        {
+          "id": "r1483",
+          "type": "influence",
+          "text": "Nicolas Godin described Moon Safari as an attempt to mix Kraftwerk with Ennio Morricone",
+          "directed": true,
+          "year": "1998",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Air, l'interview exclusive (Les Inrocks, 2024)",
+              "url": "https://www.lesinrocks.com/musique/concert/air-linterview-exclusive-on-etait-vraiment-des-amateurs-606329-12-02-2024/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1436",
+      "source": "justice",
+      "target": "daftpunk",
+      "reasons": [
+        {
+          "id": "r1484",
+          "type": "collaboration",
+          "text": "Remixed Daft Punk's \"Human After All\" for the 2005 remix single",
+          "year": "2005",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Human After All - Discogs release",
+              "url": "https://www.discogs.com/release/563855"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1438",
+      "source": "daftpunk",
+      "target": "virgin",
+      "reasons": [
+        {
+          "id": "r1486",
+          "type": "label",
+          "text": "Signed to Virgin Records in September 1996 and released Homework through it",
+          "year": "1996-1997",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Daft Punk - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Daft_Punk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1439",
+      "source": "mazzystar",
+      "target": "mbv",
+      "reasons": [
+        {
+          "id": "r1487",
+          "type": "member",
+          "text": "My Bloody Valentine drummer Colm \u00d3 C\u00edos\u00f3ig joined Mazzy Star on guitar, bass, keyboards and drums from 2011 and played on Seasons of Your Day",
+          "year": "2011-2020",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Mazzy Star - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mazzy_Star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1440",
+      "source": "daf",
+      "target": "connyplank",
+      "reasons": [
+        {
+          "id": "r1488",
+          "type": "production",
+          "text": "Produced D.A.F.'s three Virgin albums, Alles ist gut, Gold und Liebe and F\u00fcr immer",
+          "year": "1981-1982",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Deutsch Amerikanische Freundschaft - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Deutsch_Amerikanische_Freundschaft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1441",
+      "source": "daf",
+      "target": "mute",
+      "reasons": [
+        {
+          "id": "r1489",
+          "type": "label",
+          "text": "Daniel Miller signed D.A.F. to Mute Records, which released Die Kleinen und die B\u00f6sen",
+          "year": "1979-1980",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Deutsch Amerikanische Freundschaft - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Deutsch_Amerikanische_Freundschaft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1442",
+      "source": "daf",
+      "target": "virgin",
+      "reasons": [
+        {
+          "id": "r1490",
+          "type": "label",
+          "text": "Signed to Virgin Records for the Alles ist gut, Gold und Liebe and F\u00fcr immer trilogy",
+          "year": "1981-1982",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Deutsch Amerikanische Freundschaft - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Deutsch_Amerikanische_Freundschaft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1443",
+      "source": "laibach",
+      "target": "daf",
+      "reasons": [
+        {
+          "id": "r1491",
+          "type": "influence",
+          "text": "Laibach remade D.A.F.'s \"Alle Gegen Alle\" for their 1994 album NATO",
+          "directed": true,
+          "year": "1994",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Deutsch Amerikanische Freundschaft - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Deutsch_Amerikanische_Freundschaft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1444",
+      "source": "propaganda",
+      "target": "claudiabrucken",
+      "reasons": [
+        {
+          "id": "r1492",
+          "type": "member",
+          "text": "Joined as lead vocalist in 1983 and sang on A Secret Wish before leaving the band in 1986",
+          "year": "1983-1986",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Claudia Br\u00fccken - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Claudia_Br%C3%BCcken"
+            },
+            {
+              "label": "Propaganda (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Propaganda_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1445",
+      "source": "propaganda",
+      "target": "tg",
+      "reasons": [
+        {
+          "id": "r1493",
+          "type": "influence",
+          "text": "Covered Throbbing Gristle's \"Discipline\" on Channel 4's The Tube, one of the few times the band played it",
+          "year": "1984",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Propaganda (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Propaganda_(band)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1446",
+      "source": "claudiabrucken",
+      "target": "paulhumphreys",
+      "reasons": [
+        {
+          "id": "r1494",
+          "type": "collaboration",
+          "text": "Began working with OMD co-founder Paul Humphreys in 1996 and recorded with him as Onetwo from 2004",
+          "year": "1996-2013",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Claudia Br\u00fccken - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Claudia_Br%C3%BCcken"
+            }
+          ]
+        },
+        {
+          "id": "r1499",
+          "type": "personal",
+          "text": "Br\u00fccken and Humphreys became close in 1996 and lived together until they separated in 2013",
+          "year": "1996-2013",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Claudia Br\u00fccken - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Claudia_Br%C3%BCcken"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1447",
+      "source": "connyplank",
+      "target": "neu",
+      "reasons": [
+        {
+          "id": "r1495",
+          "type": "production",
+          "text": "Produced all three of Neu!'s 1970s albums and was regarded as the group's \"hidden member\"",
+          "year": "1972-1975",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Neu! - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Neu!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1448",
+      "source": "connyplank",
+      "target": "kraftwerk",
+      "reasons": [
+        {
+          "id": "r1496",
+          "type": "production",
+          "text": "Shared the production credit with H\u00fctter and Schneider on Kraftwerk's 1970 debut album",
+          "year": "1970",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Conny Plank - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Conny_Plank"
+            },
+            {
+              "label": "Kraftwerk (album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kraftwerk_(album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1449",
+      "source": "connyplank",
+      "target": "killingjoke",
+      "reasons": [
+        {
+          "id": "r1497",
+          "type": "production",
+          "text": "Produced Killing Joke's 1982 album Revelations in Cologne, their first record not produced by the band themselves",
+          "year": "1982",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Revelations (Killing Joke album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Revelations_(Killing_Joke_album)"
+            }
+          ]
+        },
+        {
+          "id": "r1498",
+          "type": "production",
+          "text": "Recorded the live EP \"Ha\" at Larry's Hideaway in Toronto and produced it with the band",
+          "year": "1982",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Ha (Killing Joke album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Ha_(Killing_Joke_album)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1450",
+      "source": "sonicboom",
+      "target": "mbv",
+      "reasons": [
+        {
+          "id": "r1465",
+          "type": "touring",
+          "text": "Kember's Spectrum provided main support on My Bloody Valentine's 2008 reformation tour",
+          "year": "2008",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Peter Kember - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Peter_Kember"
+            }
+          ]
+        }
+      ]
     }
   ],
   "scenes": {
@@ -40146,6 +41179,10 @@
     "post-punk-revival": {
       "label": "Post-Punk Revival",
       "color": "#2dd4bf"
+    },
+    "french-touch": {
+      "label": "French Touch & Electro",
+      "color": "#d946ef"
     }
   }
 }
