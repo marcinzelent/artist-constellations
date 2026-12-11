@@ -224,7 +224,8 @@ describe("decluttered layout and label placement on public/data/graph.json", () 
     for (const [hubId, expectedPositionCount, expectedLabelCount] of [
       // Ministry's 44 neighbors plus the hub produce 45 positions, all of which can be labelled.
       ["ministry", 45, 45],
-      ["thefall", 48, 48],
+      // The Fall's 47 neighbors plus the hub produce 49 positions (gained Gorillaz guest link).
+      ["thefall", 49, 49],
     ] as const) {
       const isoPos = computeIsolatedRadialPositions(hubId, graph.nodes, graph.links, stats, reasonMap);
       expect(isoPos.size).toBe(expectedPositionCount);

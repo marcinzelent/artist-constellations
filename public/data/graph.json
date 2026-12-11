@@ -9369,6 +9369,806 @@
         "Konrad Plank",
         "Konrad \"Conny\" Plank"
       ]
+    },
+    {
+      "id": "yello",
+      "name": "Yello",
+      "kind": "band",
+      "note": "Swiss electronic duo formed in Zürich in 1979 by Dieter Meier and Boris Blank.",
+      "scene": "uk-electronic",
+      "tags": [
+        "synth-pop",
+        "electronic",
+        "switzerland"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "slint",
+      "name": "Slint",
+      "kind": "band",
+      "note": "Louisville band formed in 1986 whose second album Spiderland became a foundational post-rock record.",
+      "scene": "us-alt",
+      "tags": [
+        "post-rock",
+        "math-rock",
+        "louisville"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "ledzeppelin",
+      "name": "Led Zeppelin",
+      "kind": "band",
+      "note": "English hard-rock quartet formed in 1968 by Jimmy Page, whose heavy blues shape defined hard rock and metal.",
+      "scene": "metal",
+      "tags": [
+        "hard-rock",
+        "heavy-metal",
+        "uk"
+      ],
+      "aliases": [
+        "Zeppelin"
+      ]
+    },
+    {
+      "id": "sade",
+      "name": "Sade",
+      "kind": "band",
+      "note": "London band led by singer Sade Adu, blending soul, jazz and pop since the early 1980s.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "soul",
+        "jazz-pop",
+        "uk"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "electricwizard",
+      "name": "Electric Wizard",
+      "kind": "band",
+      "note": "Dorset doom-metal band led by Jus Oborn, named Electric Wizard in 1993 after two Black Sabbath songs.",
+      "scene": "desert-rock",
+      "tags": [
+        "doom-metal",
+        "stoner-rock",
+        "uk"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "sleep",
+      "name": "Sleep",
+      "kind": "band",
+      "note": "California stoner-metal band formed in 1990 whose slow riffs and cannabis mystique shaped modern doom.",
+      "scene": "desert-rock",
+      "tags": [
+        "stoner-metal",
+        "doom",
+        "california"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "om",
+      "name": "Om",
+      "kind": "band",
+      "note": "San Francisco drone-metal band formed in 2003 by former Sleep members Al Cisneros and Chris Hakius.",
+      "scene": "desert-rock",
+      "tags": [
+        "drone-metal",
+        "stoner-rock",
+        "usa"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "gorillaz",
+      "name": "Gorillaz",
+      "kind": "band",
+      "note": "Cartoon-fronted virtual band formed in 1998 by Damon Albarn and Jamie Hewlett, mixing pop, hip-hop and electronics.",
+      "scene": "uk-electronic",
+      "tags": [
+        "electronic",
+        "hip-hop",
+        "art-pop",
+        "uk"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "boris",
+      "name": "Boris",
+      "kind": "band",
+      "note": "Japanese metal band formed in Tokyo in 1992, named after a Melvins song.",
+      "scene": "metal",
+      "tags": [
+        "sludge-metal",
+        "noise-rock",
+        "japan"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "weyesblood",
+      "name": "Weyes Blood",
+      "kind": "band",
+      "note": "Los Angeles art-pop project of Natalie Mering, known for orchestral, cinematic songwriting.",
+      "scene": "dream-pop",
+      "tags": [
+        "art-pop",
+        "dream-pop",
+        "los-angeles"
+      ],
+      "aliases": [
+        "Weyes Bluhd"
+      ]
+    },
+    {
+      "id": "tool",
+      "name": "Tool",
+      "kind": "band",
+      "note": "Los Angeles band formed in 1990 whose complex, long-form songs define progressive metal.",
+      "scene": "metal",
+      "tags": [
+        "progressive-metal",
+        "alternative-metal",
+        "usa"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "arcadefire",
+      "name": "Arcade Fire",
+      "kind": "band",
+      "note": "Montreal band formed in 2001 whose orchestral indie rock filled arenas through the 2000s.",
+      "scene": "us-alt",
+      "tags": [
+        "indie-rock",
+        "art-rock",
+        "montreal"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "ironmaiden",
+      "name": "Iron Maiden",
+      "kind": "band",
+      "note": "London heavy-metal band formed in 1975 by bassist Steve Harris, icons of the New Wave of British Heavy Metal.",
+      "scene": "metal",
+      "tags": [
+        "heavy-metal",
+        "nwobhm",
+        "uk"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "mingus",
+      "name": "Charles Mingus",
+      "kind": "person",
+      "note": "New York composer and bassist (1922-1979) whose jazz combined ferocity with avant-garde structure.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "jazz",
+        "bass",
+        "composition",
+        "nyc"
+      ],
+      "aliases": [
+        "Charles Mingus Jr."
+      ]
+    },
+    {
+      "id": "orbital",
+      "name": "Orbital",
+      "kind": "band",
+      "note": "English electronic duo of brothers Phil and Paul Hartnoll, named after London's orbital motorway.",
+      "scene": "uk-electronic",
+      "tags": [
+        "techno",
+        "rave",
+        "electronic",
+        "uk"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "theorb",
+      "name": "The Orb",
+      "kind": "band",
+      "note": "British ambient-dub project founded in 1988 by Alex Paterson, pioneers of chill-out dance music.",
+      "scene": "drone-ambient",
+      "tags": [
+        "ambient",
+        "dub",
+        "electronic",
+        "uk"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "floatingpoints",
+      "name": "Floating Points",
+      "kind": "person",
+      "note": "British electronic musician Sam Shepherd, spanning dance music, ambient and jazz-influenced composition.",
+      "scene": "uk-idm",
+      "tags": [
+        "electronic",
+        "ambient",
+        "jazz",
+        "uk"
+      ],
+      "aliases": [
+        "Sam Shepherd"
+      ]
+    },
+    {
+      "id": "nomansno",
+      "name": "NoMeansNo",
+      "kind": "band",
+      "note": "Canadian punk band formed in Victoria in 1979 by brothers Rob and John Wright, blending hardcore with jazz and prog.",
+      "scene": "us-alt",
+      "tags": [
+        "punk",
+        "hardcore",
+        "jazz-punk",
+        "canada"
+      ],
+      "aliases": [
+        "No Means No"
+      ]
+    },
+    {
+      "id": "copshootcop",
+      "name": "Cop Shoot Cop",
+      "kind": "band",
+      "note": "New York noise-rock band formed in 1987 by Tod Ashley, built on two bass guitars and sampling.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "no-wave",
+        "industrial",
+        "nyc"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "rush",
+      "name": "Rush",
+      "kind": "band",
+      "note": "Toronto power trio formed in 1968 whose virtuoso prog and sci-fi themes sold millions worldwide.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "prog-rock",
+        "hard-rock",
+        "canada"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "vangelis",
+      "name": "Vangelis",
+      "kind": "person",
+      "note": "Greek composer and keyboardist (1943-2022) best known for the Blade Runner score.",
+      "scene": "lit-film",
+      "tags": [
+        "soundtrack",
+        "electronic",
+        "synth",
+        "greece"
+      ],
+      "aliases": [
+        "Evangelos Odysseas Papathanassiou"
+      ]
+    },
+    {
+      "id": "tearsforfears",
+      "name": "Tears for Fears",
+      "kind": "band",
+      "note": "Bath duo of Roland Orzabal and Curt Smith whose 1983 debut The Hurting made synth-pop introspective.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "new-wave",
+        "synth-pop",
+        "uk"
+      ],
+      "aliases": [
+        "Tears For Fears"
+      ]
+    },
+    {
+      "id": "beachhouse",
+      "name": "Beach House",
+      "kind": "band",
+      "note": "Baltimore dream-pop duo formed in 2004 by Victoria Legrand and Alex Scally.",
+      "scene": "dream-pop",
+      "tags": [
+        "dream-pop",
+        "indie-rock",
+        "baltimore"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "squid",
+      "name": "Squid",
+      "kind": "band",
+      "note": "Brighton and London five-piece formed in 2015 whose frantic rhythms drove their 2021 debut Bright Green Field.",
+      "scene": "post-punk-revival",
+      "tags": [
+        "post-punk",
+        "math-rock",
+        "uk"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "fontainesdc",
+      "name": "Fontaines D.C.",
+      "kind": "band",
+      "note": "Dublin post-punk band formed in 2014, fronted by poet Grian Chatten.",
+      "scene": "post-punk-revival",
+      "tags": [
+        "post-punk",
+        "indie-rock",
+        "dublin"
+      ],
+      "aliases": [
+        "Fontaines DC"
+      ]
+    },
+    {
+      "id": "stranglers",
+      "name": "The Stranglers",
+      "kind": "band",
+      "note": "Guildford band formed in 1974 whose baritone vocals and dark organ made them punk outsiders.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "post-punk",
+        "new-wave",
+        "uk"
+      ],
+      "aliases": [
+        "Stranglers",
+        "The Guildford Stranglers"
+      ]
+    },
+    {
+      "id": "drivelikejehu",
+      "name": "Drive Like Jehu",
+      "kind": "band",
+      "note": "San Diego post-hardcore band formed in 1990 by Rick Froberg and John Reis.",
+      "scene": "us-alt",
+      "tags": [
+        "post-hardcore",
+        "emo",
+        "san-diego"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "stevereich",
+      "name": "Steve Reich",
+      "kind": "person",
+      "note": "American composer (b. 1936) whose phasing process and tape loops shaped minimalism and electronic music.",
+      "scene": "prog-art-rock",
+      "tags": [
+        "minimalism",
+        "composition",
+        "usa"
+      ],
+      "aliases": [
+        "Stephen Reich"
+      ]
+    },
+    {
+      "id": "gas",
+      "name": "GAS",
+      "kind": "person",
+      "note": "Ambient-techno project of German producer Wolfgang Voigt, layering classical samples over a four-on-the-floor kick.",
+      "scene": "drone-ambient",
+      "tags": [
+        "ambient-techno",
+        "electronic",
+        "germany"
+      ],
+      "aliases": [
+        "Wolfgang Voigt"
+      ]
+    },
+    {
+      "id": "fatboyslim",
+      "name": "Fatboy Slim",
+      "kind": "person",
+      "note": "Norman Cook's big-beat alias, which helped bring sample-heavy dance music to the UK charts in the late 1990s.",
+      "scene": "uk-electronic",
+      "tags": [
+        "big-beat",
+        "electronic",
+        "uk"
+      ],
+      "aliases": [
+        "Norman Cook"
+      ]
+    },
+    {
+      "id": "wipers",
+      "name": "The Wipers",
+      "kind": "band",
+      "note": "Portland punk band formed in 1977 by Greg Sage, whose three-album run became a cult template for underground rock.",
+      "scene": "us-alt",
+      "tags": [
+        "punk",
+        "portland",
+        "usa"
+      ],
+      "aliases": [
+        "Wipers"
+      ]
+    },
+    {
+      "id": "fleetfoxes",
+      "name": "Fleet Foxes",
+      "kind": "band",
+      "note": "Seattle indie-folk band formed in 2006 around Robin Pecknold, known for layered harmonies.",
+      "scene": "seattle-grunge",
+      "tags": [
+        "indie-folk",
+        "harmony",
+        "seattle"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "deeppurple",
+      "name": "Deep Purple",
+      "kind": "band",
+      "note": "English hard-rock band formed in 1968 whose Machine Head helped invent heavy metal.",
+      "scene": "metal",
+      "tags": [
+        "hard-rock",
+        "heavy-metal",
+        "uk"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "candlemass",
+      "name": "Candlemass",
+      "kind": "band",
+      "note": "Stockholm doom-metal band formed in 1984 by Leif Edling, masters of epic doom.",
+      "scene": "metal",
+      "tags": [
+        "doom-metal",
+        "sweden",
+        "epic-metal"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "starsofthelid",
+      "name": "Stars of the Lid",
+      "kind": "band",
+      "note": "American ambient-drone duo formed in Austin in 1992 by Brian McBride and Adam Wiltzie.",
+      "scene": "drone-ambient",
+      "tags": [
+        "ambient",
+        "drone",
+        "usa",
+        "austin"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "jeffbuckley",
+      "name": "Jeff Buckley",
+      "kind": "person",
+      "note": "American singer-songwriter (1966-1997) whose only completed studio album, Grace, became a cult classic.",
+      "scene": "us-alt",
+      "tags": [
+        "singer-songwriter",
+        "alternative",
+        "nyc"
+      ],
+      "aliases": [
+        "Jeffrey Buckley"
+      ]
+    },
+    {
+      "id": "daughters",
+      "name": "Daughters",
+      "kind": "band",
+      "note": "Providence noise-rock band formed in 2002 that evolved from grindcore to abrasive art-rock.",
+      "scene": "us-alt",
+      "tags": [
+        "noise-rock",
+        "industrial",
+        "providence"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "pjharvey",
+      "name": "PJ Harvey",
+      "kind": "person",
+      "note": "English singer-songwriter and multi-instrumentalist whose raw 1990s records redefined rock's confessional edge.",
+      "scene": "post-punk",
+      "tags": [
+        "art-rock",
+        "alternative",
+        "uk"
+      ],
+      "aliases": [
+        "Polly Jean Harvey"
+      ]
+    },
+    {
+      "id": "huskerdu",
+      "name": "Hüsker Dü",
+      "kind": "band",
+      "note": "Minneapolis punk band formed in 1979 by Bob Mould and Grant Hart who pushed hardcore into melodic noise.",
+      "scene": "us-alt",
+      "tags": [
+        "punk",
+        "hardcore",
+        "minneapolis"
+      ],
+      "aliases": [
+        "Husker Du"
+      ]
+    },
+    {
+      "id": "xiuxiu",
+      "name": "Xiu Xiu",
+      "kind": "band",
+      "note": "American experimental band formed in 2002 by Jamie Stewart, known for unflinching, emotionally raw songwriting.",
+      "scene": "us-alt",
+      "tags": [
+        "experimental",
+        "noise-pop",
+        "usa"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "scottwalker",
+      "name": "Scott Walker",
+      "kind": "person",
+      "note": "American singer-songwriter (1943-2019) who moved from 1960s pop stardom to avant-garde art song.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "art-pop",
+        "baritone",
+        "usa"
+      ],
+      "aliases": [
+        "Scott Engel"
+      ]
+    },
+    {
+      "id": "xtc",
+      "name": "XTC",
+      "kind": "band",
+      "note": "Swindon new-wave band led by Andy Partridge and Colin Moulding, who stopped touring in 1982 and carried on as a studio band.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "new-wave",
+        "art-pop",
+        "uk"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "annavonhausswolff",
+      "name": "Anna von Hausswolff",
+      "kind": "person",
+      "note": "Swedish singer and organist (b. 1986) whose pipe-organ concerts and gothic art-pop fill churches.",
+      "scene": "post-punk",
+      "tags": [
+        "art-pop",
+        "neoclassical",
+        "gothic",
+        "sweden"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "haveanicelife",
+      "name": "Have a Nice Life",
+      "kind": "band",
+      "note": "Connecticut duo formed in 2000 by Dan Barrett and Tim Macuga whose Deathconsciousness became an internet cult classic.",
+      "scene": "shoegaze",
+      "tags": [
+        "shoegaze",
+        "post-punk",
+        "doom",
+        "usa"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "queen",
+      "name": "Queen",
+      "kind": "band",
+      "note": "London band formed in 1970 around Freddie Mercury whose operatic rock made them one of the biggest acts ever.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "rock",
+        "glam",
+        "uk"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "sadeadu",
+      "name": "Sade Adu",
+      "kind": "person",
+      "note": "Nigerian-British singer and saxophonist who fronts the band Sade.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "soul",
+        "vocals",
+        "uk"
+      ],
+      "aliases": [
+        "Helen Folasade Adu"
+      ]
+    },
+    {
+      "id": "brianwilson",
+      "name": "Brian Wilson",
+      "kind": "person",
+      "note": "Beach Boys founder and songwriter (1942-2025), architect of Pet Sounds and pop's most influential studio auteur.",
+      "scene": "glam-art-rock",
+      "tags": [
+        "pop",
+        "songwriter",
+        "usa"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "jellobiafra",
+      "name": "Jello Biafra",
+      "kind": "person",
+      "note": "Vocalist of Dead Kennedys and spoken-word punk agitator (b. 1958).",
+      "scene": "us-alt",
+      "tags": [
+        "punk",
+        "hardcore",
+        "vocals"
+      ],
+      "aliases": [
+        "Eric Boucher"
+      ]
+    },
+    {
+      "id": "sunn",
+      "name": "Sunn O)))",
+      "kind": "band",
+      "note": "American drone-metal duo formed in 1998 by Greg Anderson and Stephen O'Malley, named after a Sunn amplifier.",
+      "scene": "metal",
+      "tags": [
+        "drone-metal",
+        "doom",
+        "usa"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "alttentacles",
+      "name": "Alternative Tentacles",
+      "kind": "label",
+      "note": "Punk label founded by Jello Biafra in 1979, home of the Dead Kennedys and much of US underground punk.",
+      "scene": "us-alt",
+      "tags": [
+        "label",
+        "punk",
+        "san-francisco"
+      ],
+      "aliases": [
+        "Alternative Tentacles Records"
+      ]
+    },
+    {
+      "id": "bigcat",
+      "name": "Big Cat",
+      "kind": "label",
+      "note": "British independent label launched around 1990, with a New York office, that specialised in industrial and noise-rock releases.",
+      "scene": "nyc-nowave",
+      "tags": [
+        "label",
+        "nyc",
+        "independent"
+      ],
+      "aliases": [
+        "Big Cat Records"
+      ]
+    },
+    {
+      "id": "unitedartists",
+      "name": "United Artists",
+      "kind": "label",
+      "note": "Film and record company whose label issued the Stranglers' first albums in the late 1970s.",
+      "scene": "post-punk-wave",
+      "tags": [
+        "label",
+        "major",
+        "uk"
+      ],
+      "aliases": [
+        "United Artists Records"
+      ]
+    },
+    {
+      "id": "ipecac",
+      "name": "Ipecac Recordings",
+      "kind": "label",
+      "note": "American independent label founded in 1999 by Mike Patton and Greg Werckman.",
+      "scene": "us-alt",
+      "tags": [
+        "label",
+        "experimental",
+        "usa"
+      ],
+      "aliases": [
+        "Ipecac"
+      ]
+    },
+    {
+      "id": "hydrahead",
+      "name": "Hydra Head Records",
+      "kind": "label",
+      "note": "American extreme-music label that released Daughters' Hell Songs in 2006.",
+      "scene": "us-alt",
+      "tags": [
+        "label",
+        "noise",
+        "extreme-metal"
+      ],
+      "aliases": [
+        "Hydra Head"
+      ]
+    },
+    {
+      "id": "skint",
+      "name": "Skint Records",
+      "kind": "label",
+      "note": "Brighton dance label on which Fatboy Slim released his debut album in 1996.",
+      "scene": "uk-electronic",
+      "tags": [
+        "label",
+        "dance",
+        "uk"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "milleplateaux",
+      "name": "Mille Plateaux",
+      "kind": "label",
+      "note": "German electronic label that released Gas's first four albums between 1996 and 2000.",
+      "scene": "drone-ambient",
+      "tags": [
+        "label",
+        "electronic",
+        "germany"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "kompakt",
+      "name": "Kompakt",
+      "kind": "label",
+      "note": "Cologne dance label run by Wolfgang Voigt, Michael Mayer and Jürgen Paape, which released Narkopop in 2017.",
+      "scene": "drone-ambient",
+      "tags": [
+        "label",
+        "electronic",
+        "germany"
+      ],
+      "aliases": []
     }
   ],
   "links": [
@@ -41105,6 +41905,2269 @@
           ]
         }
       ]
+    },
+    {
+      "source": "yello",
+      "target": "stiff",
+      "reasons": [
+        {
+          "id": "r1500",
+          "type": "label",
+          "text": "Yello released records on Stiff Records, the London new-wave label.",
+          "verified": false,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Yello"
+            }
+          ]
+        }
+      ],
+      "id": "l1451"
+    },
+    {
+      "source": "yello",
+      "target": "vertigo",
+      "reasons": [
+        {
+          "id": "r1501",
+          "type": "label",
+          "text": "Yello released records on Vertigo Records.",
+          "verified": false,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Yello"
+            }
+          ]
+        }
+      ],
+      "id": "l1452"
+    },
+    {
+      "source": "yello",
+      "target": "elektra",
+      "reasons": [
+        {
+          "id": "r1502",
+          "type": "label",
+          "text": "Yello released records on Elektra Records.",
+          "verified": false,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Yello"
+            }
+          ]
+        }
+      ],
+      "id": "l1453"
+    },
+    {
+      "source": "slint",
+      "target": "touchandgo",
+      "reasons": [
+        {
+          "type": "label",
+          "text": "Spiderland, Slint's landmark second album, was released on Touch and Go Records in 1991.",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Slint"
+            }
+          ],
+          "id": "r1503"
+        }
+      ],
+      "id": "l1454"
+    },
+    {
+      "source": "slint",
+      "target": "albini",
+      "reasons": [
+        {
+          "type": "production",
+          "text": "Slint's debut album Tweez was recorded by Steve Albini in 1987.",
+          "year": "1987",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Slint"
+            }
+          ],
+          "id": "r1504"
+        }
+      ],
+      "id": "l1455"
+    },
+    {
+      "source": "slint",
+      "target": "davidpajo",
+      "reasons": [
+        {
+          "type": "member",
+          "text": "Guitarist David Pajo was a member of Slint, playing on Spiderland.",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Slint"
+            }
+          ],
+          "id": "r1505"
+        }
+      ],
+      "id": "l1456"
+    },
+    {
+      "source": "sade",
+      "target": "epicrecords",
+      "reasons": [
+        {
+          "id": "r1506",
+          "type": "label",
+          "text": "Sade's debut album Diamond Life was released through Epic Records in 1984.",
+          "year": "1984",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Diamond Life - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Diamond_Life"
+            }
+          ]
+        }
+      ],
+      "id": "l1457"
+    },
+    {
+      "source": "sadeadu",
+      "target": "sade",
+      "reasons": [
+        {
+          "type": "member",
+          "text": "Sade Adu is the lead singer and namesake of the band Sade.",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sade_(band)"
+            }
+          ],
+          "id": "r1507"
+        }
+      ],
+      "id": "l1458"
+    },
+    {
+      "source": "electricwizard",
+      "target": "blacksabbath",
+      "reasons": [
+        {
+          "id": "r1508",
+          "type": "influence",
+          "text": "Electric Wizard took their name from two Black Sabbath songs, 'Electric Funeral' and 'The Wizard'.",
+          "year": "1993",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Electric Wizard - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Electric_Wizard"
+            }
+          ]
+        }
+      ],
+      "id": "l1459"
+    },
+    {
+      "source": "electricwizard",
+      "target": "thestooges",
+      "reasons": [
+        {
+          "id": "r1509",
+          "type": "influence",
+          "text": "Oborn has cited the Stooges, Alice Cooper and Led Zeppelin among Electric Wizard's key influences.",
+          "verified": false,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Revolver",
+              "url": "https://www.revolvermag.com/music/electric-wizard-sabbath-worship-doom-domestic-bliss-death-rock/"
+            }
+          ]
+        }
+      ],
+      "id": "l1460"
+    },
+    {
+      "source": "electricwizard",
+      "target": "mbv",
+      "reasons": [
+        {
+          "id": "r1510",
+          "type": "influence",
+          "text": "Electric Wizard have named My Bloody Valentine among their influences.",
+          "verified": false,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Revolver",
+              "url": "https://www.revolvermag.com/music/electric-wizard-sabbath-worship-doom-domestic-bliss-death-rock/"
+            }
+          ]
+        }
+      ],
+      "id": "l1461"
+    },
+    {
+      "source": "sleep",
+      "target": "blacksabbath",
+      "reasons": [
+        {
+          "id": "r1511",
+          "type": "influence",
+          "text": "Sleep recorded Black Sabbath's 'Snowblind' for the Masters of Misery tribute album in 1992.",
+          "year": "1992",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Sleep (band) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sleep_(band)"
+            }
+          ]
+        }
+      ],
+      "id": "l1462"
+    },
+    {
+      "source": "sleep",
+      "target": "om",
+      "reasons": [
+        {
+          "id": "r1512",
+          "type": "member",
+          "text": "After Sleep broke up, bassist Al Cisneros and drummer Chris Hakius formed Om in 2003.",
+          "year": "2003",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Om_(band)"
+            },
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Sleep_(band)"
+            }
+          ]
+        }
+      ],
+      "id": "l1463"
+    },
+    {
+      "source": "om",
+      "target": "albini",
+      "reasons": [
+        {
+          "type": "production",
+          "text": "Om's album God Is Good was recorded by Steve Albini in 2009.",
+          "year": "2009",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Om_(band)"
+            }
+          ],
+          "id": "r1513"
+        }
+      ],
+      "id": "l1464"
+    },
+    {
+      "source": "om",
+      "target": "subpop",
+      "reasons": [
+        {
+          "type": "label",
+          "text": "Om's Gebel Barkal 7-inch appeared on the Sub Pop Singles Club in 2008.",
+          "year": "2008",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Om_(band)"
+            }
+          ],
+          "id": "r1514"
+        }
+      ],
+      "id": "l1465"
+    },
+    {
+      "source": "gorillaz",
+      "target": "virgin",
+      "reasons": [
+        {
+          "type": "label",
+          "text": "Plastic Beach was issued by Parlophone internationally and Virgin in the United States in 2010.",
+          "year": "2010",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Plastic_Beach"
+            }
+          ],
+          "id": "r1515"
+        }
+      ],
+      "id": "l1466"
+    },
+    {
+      "source": "gorillaz",
+      "target": "loureed",
+      "reasons": [
+        {
+          "type": "collaboration",
+          "text": "Lou Reed appears as a guest vocalist on Gorillaz' Plastic Beach.",
+          "year": "2010",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Plastic_Beach"
+            }
+          ],
+          "id": "r1516"
+        }
+      ],
+      "id": "l1467"
+    },
+    {
+      "source": "gorillaz",
+      "target": "thefall",
+      "reasons": [
+        {
+          "type": "collaboration",
+          "text": "The Fall's Mark E. Smith guests on Plastic Beach.",
+          "year": "2010",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Plastic_Beach"
+            }
+          ],
+          "id": "r1517"
+        }
+      ],
+      "id": "l1468"
+    },
+    {
+      "source": "gorillaz",
+      "target": "theclash",
+      "reasons": [
+        {
+          "type": "collaboration",
+          "text": "The Clash's Mick Jones and Paul Simonon play on Plastic Beach.",
+          "year": "2010",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Plastic_Beach"
+            }
+          ],
+          "id": "r1518"
+        }
+      ],
+      "id": "l1469"
+    },
+    {
+      "source": "boris",
+      "target": "melvins",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Boris were named after the Melvins song 'Boris' when the band formed in 1992.",
+          "year": "1992",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Boris_(band)"
+            }
+          ],
+          "id": "r1519"
+        }
+      ],
+      "id": "l1470"
+    },
+    {
+      "source": "boris",
+      "target": "sunn",
+      "reasons": [
+        {
+          "type": "collaboration",
+          "text": "Boris and Sunn O))) released the joint album Altar through Southern Lord on October 31, 2006.",
+          "year": "2006",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Altar_(Sunn_O)))_and_Boris_album)"
+            }
+          ],
+          "id": "r1520"
+        }
+      ],
+      "id": "l1471"
+    },
+    {
+      "source": "weyesblood",
+      "target": "subpop",
+      "reasons": [
+        {
+          "type": "label",
+          "text": "Weyes Blood's Titanic Rising was released by Sub Pop in 2019.",
+          "year": "2019",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Titanic_Rising"
+            }
+          ],
+          "id": "r1521"
+        }
+      ],
+      "id": "l1472"
+    },
+    {
+      "source": "tool",
+      "target": "kingcrimson",
+      "reasons": [
+        {
+          "id": "r1523",
+          "type": "influence",
+          "text": "In 1997 Tool named King Crimson among their influences.",
+          "year": "1997",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tool_(band)"
+            }
+          ]
+        }
+      ],
+      "id": "l1474"
+    },
+    {
+      "source": "tool",
+      "target": "melvins",
+      "reasons": [
+        {
+          "id": "r1524",
+          "type": "influence",
+          "text": "In 1997 Tool named the Melvins among their influences.",
+          "year": "1997",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tool_(band)"
+            }
+          ]
+        }
+      ],
+      "id": "l1475"
+    },
+    {
+      "source": "tool",
+      "target": "peter",
+      "reasons": [
+        {
+          "id": "r1525",
+          "type": "influence",
+          "text": "In 1997 Tool named Peter Gabriel's Passion among their influences.",
+          "year": "1997",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tool_(band)"
+            }
+          ]
+        }
+      ],
+      "id": "l1476"
+    },
+    {
+      "source": "tool",
+      "target": "rush",
+      "reasons": [
+        {
+          "id": "r1526",
+          "type": "influence",
+          "text": "Tool drummer Danny Carey has cited Rush's Neil Peart among his biggest rock influences.",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tool_(band)"
+            }
+          ]
+        }
+      ],
+      "id": "l1477"
+    },
+    {
+      "source": "tool",
+      "target": "ledzeppelin",
+      "reasons": [
+        {
+          "id": "r1527",
+          "type": "influence",
+          "text": "Tool covered Led Zeppelin's 'No Quarter' on the 2000 box set Salival.",
+          "year": "2000",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tool_(band)"
+            }
+          ]
+        }
+      ],
+      "id": "l1478"
+    },
+    {
+      "source": "arcadefire",
+      "target": "jamesmurphy",
+      "reasons": [
+        {
+          "type": "production",
+          "text": "James Murphy co-produced Arcade Fire's Reflektor in 2013.",
+          "year": "2013",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Reflektor"
+            }
+          ],
+          "id": "r1528"
+        }
+      ],
+      "id": "l1479"
+    },
+    {
+      "source": "arcadefire",
+      "target": "bowie",
+      "reasons": [
+        {
+          "type": "collaboration",
+          "text": "David Bowie sings backing vocals on Arcade Fire's Reflektor.",
+          "year": "2013",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Reflektor"
+            }
+          ],
+          "id": "r1529"
+        }
+      ],
+      "id": "l1480"
+    },
+    {
+      "source": "ironmaiden",
+      "target": "blacksabbath",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Iron Maiden founder Steve Harris has named Black Sabbath among his central influences.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Steve_Harris_(musician)"
+            },
+            {
+              "label": "Blabbermouth",
+              "url": "https://blabbermouth.net/news/iron-maiden-bassist-talks-about-his-technique-and-influences"
+            }
+          ],
+          "id": "r1530"
+        }
+      ],
+      "id": "l1481"
+    },
+    {
+      "source": "ironmaiden",
+      "target": "deeppurple",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Steve Harris has named Deep Purple among his main songwriting influences.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Steve_Harris_(musician)"
+            }
+          ],
+          "id": "r1531"
+        }
+      ],
+      "id": "l1482"
+    },
+    {
+      "source": "ironmaiden",
+      "target": "ledzeppelin",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Led Zeppelin are cited among Steve Harris's influences.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Steve_Harris_(musician)"
+            }
+          ],
+          "id": "r1532"
+        }
+      ],
+      "id": "l1483"
+    },
+    {
+      "source": "ironmaiden",
+      "target": "rush",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Harris's bass playing was influenced by Rush's Geddy Lee.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Steve_Harris_(musician)"
+            }
+          ],
+          "id": "r1533"
+        }
+      ],
+      "id": "l1484"
+    },
+    {
+      "source": "mingus",
+      "target": "columbiarecords",
+      "reasons": [
+        {
+          "type": "label",
+          "text": "Charles Mingus recorded for Columbia, releasing Mingus Ah Um in October 1959.",
+          "year": "1959",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mingus_Ah_Um"
+            }
+          ],
+          "id": "r1534"
+        }
+      ],
+      "id": "l1485"
+    },
+    {
+      "source": "radiohead",
+      "target": "mingus",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Radiohead cites Mingus as an inspiration for several songs, including 2000's 'The National Anthem' and 2001's 'Pyramid Song', modeled on Mingus's 'Freedom'.",
+          "year": "2000",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "JazzTimes",
+              "url": "https://www.jazztimes.com/archives/radioheads-jazz-frequencies/"
+            },
+            {
+              "label": "San Diego Union-Tribune",
+              "url": "https://sandiegouniontribune.com/entertainment/music/story/2022-04-17/charles-mingus-at-100-the-legacy-of-the-late-jazz-giant-also-looms-large-in-rock-hip-hop-film-and-beyond"
+            }
+          ],
+          "id": "r1535"
+        }
+      ],
+      "id": "l1486"
+    },
+    {
+      "source": "andysummers",
+      "target": "mingus",
+      "reasons": [
+        {
+          "id": "r1536",
+          "type": "influence",
+          "text": "Andy Summers recorded Peggy's Blue Skylight, an album of Charles Mingus compositions, in 2001.",
+          "year": "2001",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Charles Mingus at 100 - San Diego Union-Tribune",
+              "url": "https://sandiegouniontribune.com/entertainment/music/story/2022-04-17/charles-mingus-at-100-the-legacy-of-the-late-jazz-giant-also-looms-large-in-rock-hip-hop-film-and-beyond"
+            }
+          ]
+        }
+      ],
+      "id": "l1487"
+    },
+    {
+      "source": "orbital",
+      "target": "vinceclarke",
+      "reasons": [
+        {
+          "id": "r1537",
+          "type": "collaboration",
+          "text": "Orbital's Phil Hartnoll recorded with Vince Clarke as the duo 2Square.",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Orbital_(band)"
+            }
+          ]
+        }
+      ],
+      "id": "l1488"
+    },
+    {
+      "source": "orbital",
+      "target": "kraftwerk",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Orbital have cited Kraftwerk as a formative influence.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Orbital_(band)"
+            }
+          ],
+          "id": "r1538"
+        }
+      ],
+      "id": "l1489"
+    },
+    {
+      "source": "theorb",
+      "target": "killingjoke",
+      "reasons": [
+        {
+          "id": "r1539",
+          "type": "touring",
+          "text": "The Orb's Alex Paterson worked as a roadie for Killing Joke before founding the Orb.",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Alex Paterson - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Alex_Paterson"
+            }
+          ]
+        }
+      ],
+      "id": "l1490"
+    },
+    {
+      "source": "theorb",
+      "target": "stevereich",
+      "reasons": [
+        {
+          "id": "r1540",
+          "type": "influence",
+          "text": "The Orb's 'Little Fluffy Clouds' samples Steve Reich's Electric Counterpoint, and Reich is credited as a co-writer.",
+          "year": "1990",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Little Fluffy Clouds - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Little_Fluffy_Clouds"
+            }
+          ]
+        }
+      ],
+      "id": "l1491"
+    },
+    {
+      "source": "stevereich",
+      "target": "radiohead",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Steve Reich's 2012 composition Radio Rewrite reworks Radiohead's 'Jigsaw Falling into Place' and 'Everything in Its Right Place'.",
+          "year": "2012",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Radio_Rewrite"
+            }
+          ],
+          "id": "r1541"
+        }
+      ],
+      "id": "l1492"
+    },
+    {
+      "source": "aphextwin",
+      "target": "stevereich",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Steve Reich's influence is apparent in works by Aphex Twin.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Radio_Rewrite"
+            }
+          ],
+          "id": "r1542"
+        }
+      ],
+      "id": "l1493"
+    },
+    {
+      "source": "bowie",
+      "target": "stevereich",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Steve Reich's influence is apparent in works by David Bowie.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Radio_Rewrite"
+            }
+          ],
+          "id": "r1543"
+        }
+      ],
+      "id": "l1494"
+    },
+    {
+      "source": "brianeno",
+      "target": "stevereich",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Steve Reich's influence is apparent in works by Brian Eno.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Radio_Rewrite"
+            }
+          ],
+          "id": "r1544"
+        }
+      ],
+      "id": "l1495"
+    },
+    {
+      "source": "talkingheads",
+      "target": "stevereich",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Steve Reich's influence is apparent in works by Talking Heads.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Radio_Rewrite"
+            }
+          ],
+          "id": "r1545"
+        }
+      ],
+      "id": "l1496"
+    },
+    {
+      "source": "floatingpoints",
+      "target": "talktalk",
+      "reasons": [
+        {
+          "id": "r1546",
+          "type": "influence",
+          "text": "Sam Shepherd said he was 'particularly drawn to' Talk Talk's 1991 album Laughing Stock while making Elaenia.",
+          "year": "2015",
+          "verified": false,
+          "directed": true,
+          "sources": [
+            {
+              "label": "The Guardian",
+              "url": "https://www.theguardian.com/music/2015/oct/29/floating-points-dj-sam-shepherd-elaenia-album-interview"
+            }
+          ]
+        }
+      ],
+      "id": "l1497"
+    },
+    {
+      "source": "floatingpoints",
+      "target": "ninjatune",
+      "reasons": [
+        {
+          "type": "label",
+          "text": "Crush was released by Ninja Tune on October 18, 2019.",
+          "year": "2019",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Crush_(Floating_Points_album)"
+            },
+            {
+              "label": "Ninja Tune",
+              "url": "https://ninjatune.net/release/floating-points/crush/"
+            }
+          ],
+          "id": "r1547"
+        }
+      ],
+      "id": "l1498"
+    },
+    {
+      "source": "nomansno",
+      "target": "alttentacles",
+      "reasons": [
+        {
+          "id": "r1548",
+          "type": "label",
+          "text": "NoMeansNo's Wrong was released by Alternative Tentacles in 1989.",
+          "year": "1989",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/NoMeansNo"
+            }
+          ]
+        }
+      ],
+      "id": "l1499"
+    },
+    {
+      "source": "nomansno",
+      "target": "jellobiafra",
+      "reasons": [
+        {
+          "type": "collaboration",
+          "text": "NoMeansNo released the collaborative album The Sky Is Falling and I Want My Mommy with Jello Biafra in 1991.",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/NoMeansNo"
+            }
+          ],
+          "id": "r1549"
+        }
+      ],
+      "id": "l1500"
+    },
+    {
+      "source": "copshootcop",
+      "target": "thirlwell",
+      "reasons": [
+        {
+          "type": "production",
+          "text": "J. G. Thirlwell co-wrote and mixed tracks on Cop Shoot Cop's White Noise in 1991.",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/White_Noise_(Cop_Shoot_Cop_album)"
+            }
+          ],
+          "id": "r1550"
+        }
+      ],
+      "id": "l1501"
+    },
+    {
+      "source": "copshootcop",
+      "target": "bigcat",
+      "reasons": [
+        {
+          "type": "label",
+          "text": "White Noise was released by Big Cat in 1991.",
+          "year": "1991",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/White_Noise_(Cop_Shoot_Cop_album)"
+            }
+          ],
+          "id": "r1551"
+        }
+      ],
+      "id": "l1502"
+    },
+    {
+      "source": "rush",
+      "target": "ledzeppelin",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Rush's 1974 debut drew heavily on Led Zeppelin's first album, with critics calling it derivative of the band.",
+          "year": "1974",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Rush_(band)"
+            }
+          ],
+          "id": "r1552"
+        }
+      ],
+      "id": "l1503"
+    },
+    {
+      "source": "rush",
+      "target": "yes",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Geddy Lee and Alex Lifeson have cited Yes among their progressive-rock influences.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Rush_(band)"
+            }
+          ],
+          "id": "r1553"
+        }
+      ],
+      "id": "l1504"
+    },
+    {
+      "source": "rush",
+      "target": "kingcrimson",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Geddy Lee has said Rush were 'very inspired' by King Crimson.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Rush_(band)"
+            }
+          ],
+          "id": "r1554"
+        }
+      ],
+      "id": "l1505"
+    },
+    {
+      "source": "vangelis",
+      "target": "jonanderson",
+      "reasons": [
+        {
+          "type": "collaboration",
+          "text": "Composer Vangelis and Yes singer Jon Anderson recorded together as Jon & Vangelis, scoring European hit singles.",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Jon_and_Vangelis"
+            }
+          ],
+          "id": "r1555"
+        }
+      ],
+      "id": "l1506"
+    },
+    {
+      "source": "tearsforfears",
+      "target": "talkingheads",
+      "reasons": [
+        {
+          "id": "r1557",
+          "type": "influence",
+          "text": "Roland Orzabal and Curt Smith drew inspiration from Talking Heads in Tears for Fears' early years.",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Tears for Fears - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tears_for_Fears"
+            }
+          ]
+        }
+      ],
+      "id": "l1508"
+    },
+    {
+      "source": "tearsforfears",
+      "target": "peter",
+      "reasons": [
+        {
+          "id": "r1558",
+          "type": "influence",
+          "text": "Roland Orzabal and Curt Smith drew inspiration from Peter Gabriel in Tears for Fears' early years.",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Tears for Fears - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tears_for_Fears"
+            }
+          ]
+        }
+      ],
+      "id": "l1509"
+    },
+    {
+      "source": "beachhouse",
+      "target": "subpop",
+      "reasons": [
+        {
+          "id": "r1559",
+          "type": "label",
+          "text": "Teen Dream was Beach House's debut for Sub Pop in 2010.",
+          "year": "2010",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Teen Dream - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Teen_Dream"
+            }
+          ]
+        }
+      ],
+      "id": "l1510"
+    },
+    {
+      "source": "squid",
+      "target": "warprecords",
+      "reasons": [
+        {
+          "id": "r1561",
+          "type": "label",
+          "text": "Bright Green Field was released by Warp Records in 2021.",
+          "year": "2021",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Bright Green Field - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bright_Green_Field"
+            }
+          ]
+        }
+      ],
+      "id": "l1512"
+    },
+    {
+      "source": "fontainesdc",
+      "target": "xlrecordings",
+      "reasons": [
+        {
+          "id": "r1563",
+          "type": "label",
+          "text": "Fontaines D.C. released their fourth album, Romance, on XL Recordings in 2024.",
+          "year": "2024",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fontaines_D.C."
+            }
+          ]
+        }
+      ],
+      "id": "l1514"
+    },
+    {
+      "source": "stranglers",
+      "target": "unitedartists",
+      "reasons": [
+        {
+          "type": "label",
+          "text": "The Stranglers' debut album Rattus Norvegicus was issued by United Artists in 1977.",
+          "year": "1977",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Rattus_Norvegicus_(album)"
+            }
+          ],
+          "id": "r1565"
+        }
+      ],
+      "id": "l1516"
+    },
+    {
+      "source": "stranglers",
+      "target": "pattismith",
+      "reasons": [
+        {
+          "id": "r1566",
+          "type": "touring",
+          "text": "The Stranglers opened for Patti Smith's first British tour in 1976.",
+          "year": "1976",
+          "verified": true,
+          "sources": [
+            {
+              "label": "The Stranglers - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Stranglers"
+            }
+          ]
+        }
+      ],
+      "id": "l1517"
+    },
+    {
+      "source": "drivelikejehu",
+      "target": "interscope",
+      "reasons": [
+        {
+          "type": "label",
+          "text": "Yank Crime was released by Interscope in 1994.",
+          "year": "1994",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Yank_Crime"
+            }
+          ],
+          "id": "r1567"
+        }
+      ],
+      "id": "l1518"
+    },
+    {
+      "source": "drivelikejehu",
+      "target": "sonicyouth",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Drive Like Jehu cited Sonic Youth among their influences.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Drive_Like_Jehu"
+            }
+          ],
+          "id": "r1568"
+        }
+      ],
+      "id": "l1519"
+    },
+    {
+      "source": "drivelikejehu",
+      "target": "slint",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "The band cited Slint's Spiderland among their key influences.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Drive_Like_Jehu"
+            }
+          ],
+          "id": "r1569"
+        }
+      ],
+      "id": "l1520"
+    },
+    {
+      "source": "drivelikejehu",
+      "target": "can",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Drive Like Jehu named krautrock bands Can and Neu! among their influences.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Drive_Like_Jehu"
+            }
+          ],
+          "id": "r1570"
+        }
+      ],
+      "id": "l1521"
+    },
+    {
+      "source": "gas",
+      "target": "milleplateaux",
+      "reasons": [
+        {
+          "id": "r1573",
+          "type": "label",
+          "text": "Gas's self-titled debut was released by Mille Plateaux in 1996.",
+          "year": "1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Gas (musician) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Gas_(musician)"
+            }
+          ]
+        }
+      ],
+      "id": "l1524"
+    },
+    {
+      "source": "gas",
+      "target": "kompakt",
+      "reasons": [
+        {
+          "type": "label",
+          "text": "Narkopop was released on Kompakt in 2017.",
+          "year": "2017",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Gas_(musician)"
+            }
+          ],
+          "id": "r1574"
+        }
+      ],
+      "id": "l1525"
+    },
+    {
+      "source": "gas",
+      "target": "kraftwerk",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Wolfgang Voigt has said his musical vision was built through knowledge of Kraftwerk, Can and Stockhausen.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Telekom Electronic Beats",
+              "url": "https://www.electronicbeats.net/stefan-betke-vs-wolfgang-voigt"
+            }
+          ],
+          "id": "r1575"
+        }
+      ],
+      "id": "l1526"
+    },
+    {
+      "source": "gas",
+      "target": "can",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Voigt sees himself in the Rhineland tradition of Stockhausen and Can, artists he grew up on.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Telekom Electronic Beats",
+              "url": "https://www.electronicbeats.net/stefan-betke-vs-wolfgang-voigt"
+            }
+          ],
+          "id": "r1576"
+        }
+      ],
+      "id": "l1527"
+    },
+    {
+      "source": "fatboyslim",
+      "target": "beastieboys",
+      "reasons": [
+        {
+          "id": "r1577",
+          "type": "production",
+          "text": "Fatboy Slim remixed the Beastie Boys' 'Body Movin'' in 1998.",
+          "year": "1998",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Body_Movin'"
+            }
+          ]
+        }
+      ],
+      "id": "l1528"
+    },
+    {
+      "source": "fatboyslim",
+      "target": "skint",
+      "reasons": [
+        {
+          "type": "label",
+          "text": "Fatboy Slim released his debut album on Skint Records in 1996.",
+          "year": "1996",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fatboy_Slim"
+            }
+          ],
+          "id": "r1578"
+        }
+      ],
+      "id": "l1529"
+    },
+    {
+      "source": "sonicyouth",
+      "target": "wipers",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Thurston Moore cited the Wipers' Youth of America as an inspiration and covered 'Pushing the Extreme' for a Wipers tribute album.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Youth_of_America"
+            }
+          ],
+          "id": "r1579"
+        }
+      ],
+      "id": "l1530"
+    },
+    {
+      "source": "melvins",
+      "target": "wipers",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Melvins covered the Wipers' 'Youth of America' on Electroretard in 2001.",
+          "year": "2001",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Youth_of_America"
+            }
+          ],
+          "id": "r1580"
+        }
+      ],
+      "id": "l1531"
+    },
+    {
+      "source": "missionofburma",
+      "target": "wipers",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Mission of Burma covered the Wipers' 'Youth of America' on their live album Snapshot.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Youth_of_America"
+            }
+          ],
+          "id": "r1581"
+        }
+      ],
+      "id": "l1532"
+    },
+    {
+      "source": "nirvana",
+      "target": "wipers",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Kurt Cobain listed the Wipers' Youth of America among his top 50 albums of all time.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Youth_of_America"
+            }
+          ],
+          "id": "r1582"
+        }
+      ],
+      "id": "l1533"
+    },
+    {
+      "source": "fleetfoxes",
+      "target": "subpop",
+      "reasons": [
+        {
+          "type": "label",
+          "text": "Fleet Foxes' self-titled debut album was released by Sub Pop in 2008.",
+          "year": "2008",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fleet_Foxes"
+            }
+          ],
+          "id": "r1583"
+        }
+      ],
+      "id": "l1534"
+    },
+    {
+      "source": "fleetfoxes",
+      "target": "brianwilson",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Fleet Foxes' Robin Pecknold and Skyler Skjelset bonded over a shared love of Brian Wilson's music.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fleet_Foxes"
+            }
+          ],
+          "id": "r1584"
+        }
+      ],
+      "id": "l1535"
+    },
+    {
+      "source": "deeppurple",
+      "target": "warnerbros",
+      "reasons": [
+        {
+          "id": "r1585",
+          "type": "label",
+          "text": "Machine Head was released by Warner Bros. Records in 1972.",
+          "year": "1972",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Metal Archives",
+              "url": "https://www.metal-archives.com/albums/Deep_Purple/Machine_Head/3387"
+            }
+          ]
+        }
+      ],
+      "id": "l1536"
+    },
+    {
+      "source": "candlemass",
+      "target": "blacksabbath",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Candlemass's debut Epicus Doomicus Metallicus closes with a Black Sabbath medley in 1986.",
+          "year": "1986",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Candlemass"
+            }
+          ],
+          "id": "r1586"
+        }
+      ],
+      "id": "l1537"
+    },
+    {
+      "source": "candlemass",
+      "target": "judaspriest",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Candlemass founder Leif Edling has named Judas Priest among his key inspirations.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Candlemass"
+            }
+          ],
+          "id": "r1587"
+        }
+      ],
+      "id": "l1538"
+    },
+    {
+      "source": "starsofthelid",
+      "target": "brianeno",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Stars of the Lid cite Brian Eno among their ambient touchstones.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Stars_of_the_Lid"
+            }
+          ],
+          "id": "r1588"
+        }
+      ],
+      "id": "l1539"
+    },
+    {
+      "source": "starsofthelid",
+      "target": "talktalk",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Stars of the Lid name Talk Talk among their influences.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Stars_of_the_Lid"
+            }
+          ],
+          "id": "r1589"
+        }
+      ],
+      "id": "l1540"
+    },
+    {
+      "source": "jeffbuckley",
+      "target": "columbiarecords",
+      "reasons": [
+        {
+          "id": "r1590",
+          "type": "label",
+          "text": "Grace was released by Columbia Records in 1994.",
+          "year": "1994",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Grace (Jeff Buckley album) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Grace_(Jeff_Buckley_album)"
+            }
+          ]
+        }
+      ],
+      "id": "l1541"
+    },
+    {
+      "source": "jeffbuckley",
+      "target": "thesmiths",
+      "reasons": [
+        {
+          "id": "r1591",
+          "type": "influence",
+          "text": "Jeff Buckley covered the Smiths' 'I Know It's Over' in concert.",
+          "verified": true,
+          "directed": true,
+          "sources": [
+            {
+              "label": "Jeff Buckley - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Jeff_Buckley"
+            }
+          ]
+        }
+      ],
+      "id": "l1542"
+    },
+    {
+      "source": "daughters",
+      "target": "ipecac",
+      "reasons": [
+        {
+          "type": "label",
+          "text": "Ipecac Recordings signed Daughters in 2018.",
+          "year": "2018",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Daughters_(band)"
+            }
+          ],
+          "id": "r1592"
+        }
+      ],
+      "id": "l1543"
+    },
+    {
+      "source": "daughters",
+      "target": "hydrahead",
+      "reasons": [
+        {
+          "type": "label",
+          "text": "Hydra Head Records released Daughters' Hell Songs in 2006.",
+          "year": "2006",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Daughters_(band)"
+            }
+          ],
+          "id": "r1593"
+        }
+      ],
+      "id": "l1544"
+    },
+    {
+      "source": "pjharvey",
+      "target": "island",
+      "reasons": [
+        {
+          "type": "label",
+          "text": "Rid of Me was released by Island Records in April 1993.",
+          "year": "1993",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Rid_of_Me"
+            }
+          ],
+          "id": "r1594"
+        }
+      ],
+      "id": "l1545"
+    },
+    {
+      "source": "pjharvey",
+      "target": "albini",
+      "reasons": [
+        {
+          "type": "production",
+          "text": "PJ Harvey's Rid of Me was recorded by Steve Albini in December 1992.",
+          "year": "1992",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Rid_of_Me"
+            }
+          ],
+          "id": "r1595"
+        }
+      ],
+      "id": "l1546"
+    },
+    {
+      "source": "huskerdu",
+      "target": "sst",
+      "reasons": [
+        {
+          "type": "label",
+          "text": "Hüsker Dü's Zen Arcade was released by SST Records in 1984.",
+          "year": "1984",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/H%C3%BCsker_D%C3%BC_discography"
+            }
+          ],
+          "id": "r1596"
+        }
+      ],
+      "id": "l1547"
+    },
+    {
+      "source": "huskerdu",
+      "target": "warnerbros",
+      "reasons": [
+        {
+          "type": "label",
+          "text": "Candy Apple Grey, the band's major-label debut, was released by Warner Bros. in 1986.",
+          "year": "1986",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/H%C3%BCsker_D%C3%BC_discography"
+            }
+          ],
+          "id": "r1597"
+        }
+      ],
+      "id": "l1548"
+    },
+    {
+      "source": "huskerdu",
+      "target": "wire",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Hüsker Dü are among the artists who have cited Wire as an influence.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Wire_(band)"
+            }
+          ],
+          "id": "r1598"
+        }
+      ],
+      "id": "l1549"
+    },
+    {
+      "source": "xiuxiu",
+      "target": "gira",
+      "reasons": [
+        {
+          "id": "r1599",
+          "type": "collaboration",
+          "text": "Michael Gira duets with Jamie Stewart and Caralee McElroy on a cover of 'Under Pressure' on Xiu Xiu's Women as Lovers.",
+          "year": "2008",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Xiu Xiu - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Xiu_Xiu"
+            }
+          ]
+        }
+      ],
+      "id": "l1550"
+    },
+    {
+      "source": "xiuxiu",
+      "target": "killrockstars",
+      "reasons": [
+        {
+          "type": "label",
+          "text": "Women as Lovers was released by Kill Rock Stars in 2008.",
+          "year": "2008",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Xiu_Xiu"
+            }
+          ],
+          "id": "r1600"
+        }
+      ],
+      "id": "l1551"
+    },
+    {
+      "source": "bowie",
+      "target": "scottwalker",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "David Bowie covered Scott Walker's 'Nite Flights' on Black Tie White Noise in 1993, calling it a tribute.",
+          "year": "1993",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nite_Flights_(album)"
+            }
+          ],
+          "id": "r1601"
+        }
+      ],
+      "id": "l1552"
+    },
+    {
+      "source": "cave",
+      "target": "scottwalker",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Nick Cave's dark pop has often been traced to Scott Walker's influence, especially on The Good Son.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Trouser Press",
+              "url": "https://trouserpress.com/reviews/nick-cave-and-the-bad-seeds/"
+            }
+          ],
+          "id": "r1602"
+        }
+      ],
+      "id": "l1553"
+    },
+    {
+      "source": "xtc",
+      "target": "virgin",
+      "reasons": [
+        {
+          "type": "label",
+          "text": "XTC recorded for Virgin Records.",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/XTC"
+            }
+          ],
+          "id": "r1603"
+        }
+      ],
+      "id": "l1554"
+    },
+    {
+      "source": "annavonhausswolff",
+      "target": "swans",
+      "reasons": [
+        {
+          "type": "collaboration",
+          "text": "Anna von Hausswolff sings on Swans' Leaving Meaning in 2019.",
+          "year": "2019",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Anna_von_Hausswolff"
+            }
+          ],
+          "id": "r1605"
+        }
+      ],
+      "id": "l1556"
+    },
+    {
+      "source": "annavonhausswolff",
+      "target": "iggypop",
+      "reasons": [
+        {
+          "type": "collaboration",
+          "text": "Iggy Pop guests on Anna von Hausswolff's Iconoclasts in 2025.",
+          "year": "2025",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Anna_von_Hausswolff"
+            }
+          ],
+          "id": "r1606"
+        }
+      ],
+      "id": "l1557"
+    },
+    {
+      "source": "haveanicelife",
+      "target": "jd",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Have a Nice Life name Joy Division among their influences.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Have_a_Nice_Life"
+            }
+          ],
+          "id": "r1607"
+        }
+      ],
+      "id": "l1558"
+    },
+    {
+      "source": "haveanicelife",
+      "target": "swans",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Have a Nice Life name Swans among their influences.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Have_a_Nice_Life"
+            }
+          ],
+          "id": "r1608"
+        }
+      ],
+      "id": "l1559"
+    },
+    {
+      "source": "haveanicelife",
+      "target": "kraftwerk",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Have a Nice Life name Kraftwerk among their influences.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Have_a_Nice_Life"
+            }
+          ],
+          "id": "r1609"
+        }
+      ],
+      "id": "l1560"
+    },
+    {
+      "source": "haveanicelife",
+      "target": "mbv",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Have a Nice Life name My Bloody Valentine among their influences.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Have_a_Nice_Life"
+            }
+          ],
+          "id": "r1610"
+        }
+      ],
+      "id": "l1561"
+    },
+    {
+      "source": "queen",
+      "target": "ledzeppelin",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Queen guitarist Brian May has called Led Zeppelin 'a huge influence'.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Ultimate Classic Rock",
+              "url": "https://ultimateclassicrock.com/brian-may-queen-led-zeppelin-influence/"
+            }
+          ],
+          "id": "r1611"
+        }
+      ],
+      "id": "l1562"
+    },
+    {
+      "source": "queen",
+      "target": "beatles",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Brian May has said the Beatles 'built our bible'.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Queen_(band)"
+            }
+          ],
+          "id": "r1612"
+        }
+      ],
+      "id": "l1563"
+    },
+    {
+      "source": "wire",
+      "target": "neu",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Wire have cited Neu! and other German krautrock and kosmische bands among their influences.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Wire_(band)"
+            }
+          ],
+          "id": "r1613"
+        }
+      ],
+      "id": "l1564"
+    },
+    {
+      "source": "wire",
+      "target": "kraftwerk",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Wire have cited Kraftwerk among their influences.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Wire_(band)"
+            }
+          ],
+          "id": "r1614"
+        }
+      ],
+      "id": "l1565"
+    },
+    {
+      "source": "mikewatt",
+      "target": "wire",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Minutemen bassist Mike Watt called Wire's Pink Flag key: 'I don't know what we would have sounded like if we didn't hear it'.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Wire_(band)"
+            }
+          ],
+          "id": "r1615"
+        }
+      ],
+      "id": "l1566"
+    },
+    {
+      "source": "mbv",
+      "target": "wire",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "My Bloody Valentine covered Wire's 'Map Ref 41°N 93°W' for the tribute album Whore.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Wire_(band)"
+            }
+          ],
+          "id": "r1616"
+        }
+      ],
+      "id": "l1567"
+    },
+    {
+      "source": "bigblack",
+      "target": "wire",
+      "reasons": [
+        {
+          "type": "influence",
+          "text": "Big Black covered Wire's 'Heartbeat' as a single.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Wire_(band)"
+            }
+          ],
+          "id": "r1617"
+        }
+      ],
+      "id": "l1568"
+    },
+    {
+      "id": "l1569",
+      "source": "nomansno",
+      "target": "huskerdu",
+      "reasons": [
+        {
+          "id": "r1618",
+          "type": "influence",
+          "text": "Nomeansno's sound mapped out a new direction for hardcore built on the innovations of Hüsker Dü's Zen Arcade.",
+          "directed": true,
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Post-hardcore"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1570",
+      "source": "mikepatton",
+      "target": "ipecac",
+      "reasons": [
+        {
+          "id": "r1619",
+          "type": "label",
+          "text": "Mike Patton co-founded Ipecac Recordings in 1999.",
+          "year": "1999",
+          "verified": true,
+          "sources": [
+            {
+              "label": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Ipecac_Recordings"
+            }
+          ]
+        }
+      ]
     }
   ],
   "scenes": {
@@ -41183,6 +44246,10 @@
     "french-touch": {
       "label": "French Touch & Electro",
       "color": "#d946ef"
+    },
+    "drone-ambient": {
+      "label": "Drone & Ambient",
+      "color": "#64748b"
     }
   }
 }
